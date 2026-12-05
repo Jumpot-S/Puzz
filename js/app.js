@@ -1,0 +1,274 @@
+(() => {
+  const $ = id => document.getElementById(id);
+  const COLS = 4, ROWS = 5;
+  const COLORS = ['#ff9aa2', '#ffd166', '#8ee3a1', '#8ecbff', '#d3a8ff', '#ffb27a'];
+  const SPEED = [1.1, 1.4, 1.7, 2]; // ช่องต่อวินาที
+
+  // ---------- ค่าที่จำไว้ ----------
+  const load = (k, d) => { try { return localStorage.getItem('puzz.' + k) ?? d; } catch { return d; } };
+  const save = (k, v) => { try { localStorage.setItem('puzz.' + k, v); } catch {} };
+  let lang = load('lang', 'th') === 'en' ? 'en' : 'th';
+  let level = Math.min(3, Math.max(0, Number(load('level', 0)) || 0));
+  let score = Number(load('score', 0)) || 0;
+
+  // ---------- เสียง ----------
+  const synth = window.speechSynthesis;
+  const findVoice = code => synth?.getVoices().find(v => v.lang.replace('_', '-').toLowerCase().startsWith(code.slice(0, 2)));
+  function speak(text) {
+    if (!synth) return;
+    synth.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = DATA[lang].voice;
+    const v = findVoice(u.lang);
+    if (v) u.voice = v;
+    u.rate = 0.8;
+    synth.speak(u);
+  }
+  function voiceHint() {
+    let msg = '';
+    if (!synth) msg = 'เบราว์เซอร์นี้อ่านออกเสียงไม่ได้ ลองใช้ Chrome, Edge หรือ Safari';
+    else if (synth.getVoices().length && !findVoice(DATA[lang].voice)) {
+      msg = `เครื่องนี้ยังไม่มีเสียงอ่านภาษา${lang === 'th' ? 'ไทย' : 'อังกฤษ'} ให้เพิ่มเสียงในการตั้งค่าของเครื่อง`;
+    }
+    $('voiceHint').textContent = msg;
+    $('voiceHint').hidden = !msg;
+  }
+  if (synth) synth.onvoiceschanged = voiceHint;
+
+  // ---------- หน้าแรก ----------
+  function renderHome() {
+    document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
+    document.querySelectorAll('[data-level]').forEach(b => b.setAttribute('aria-pressed', Number(b.dataset.level) === level));
+    $('levelInfo').textContent = DATA[lang].levels[level].info;
+    voiceHint();
+  }
+  $('langs').onclick = e => {
+    const b = e.target.closest('[data-lang]');
+    if (b) { lang = b.dataset.lang; save('lang', lang); renderHome(); }
+  };
+  $('levels').onclick = e => {
+    const b = e.target.closest('[data-level]');
+    if (b) { level = Number(b.dataset.level); save('level', level); renderHome(); }
+  };
+
+  // ---------- กระดานตัวต่อ ----------
+  const well = $('well');
+  let cell = 60, grid = [], piece = null, bag = [], frame = 0, last = 0, playing = false, session = 0;
+
+  function nextItem() {
+    // ระดับตัวอักษรเรียงตามลำดับ ระดับคำสุ่มแบบไม่ซ้ำจนครบ
+    if (!bag.length) {
+      bag = DATA[lang].levels[level].items.slice();
+      const ordered = level === 0 || (lang === 'en' && level === 1);
+      if (!ordered) bag.sort(() => Math.random() - 0.5);
+    }
+    return bag.shift();
+  }
+
+  function resize() {
+    const box = $('wellWrap').getBoundingClientRect();
+    if (!box.width) return;
+    cell = Math.floor(Math.min(box.width / COLS, box.height / ROWS));
+    well.style.width = cell * COLS + 'px';
+    well.style.height = cell * ROWS + 'px';
+    grid.forEach((row, r) => row.forEach((b, c) => b && place(b, c, r)));
+    if (piece) place(piece, piece.col, piece.y);
+  }
+  window.addEventListener('resize', resize);
+
+  function place(p, col, row) {
+    const s = p.el.style;
+    s.width = s.height = cell - 6 + 'px';
+    s.left = col * cell + 3 + 'px';
+    s.top = row * cell + 3 + 'px';
+    const length = [...p.item.t.replace(/[ัิ-ฺ็-๎]/g, '')].length;
+    s.fontSize = Math.min(cell * 0.5, (cell - 14) / (length * 0.62)) + 'px';
+  }
+
+  // แถวล่างสุดที่ว่างของคอลัมน์ (-1 = เต็ม)
+  const floorOf = col => {
+    for (let r = ROWS - 1; r >= 0; r--) if (!grid[r][col]) return r;
+    return -1;
+  };
+
+  function spawn() {
+    const open = [...Array(COLS).keys()].filter(c => floorOf(c) >= 0);
+    const item = nextItem();
+    const el = document.createElement('div');
+    el.className = 'block falling';
+    el.textContent = item.t;
+    el.style.background = COLORS[Math.floor(Math.random() * COLORS.length)];
+    well.append(el);
+    piece = { el, item, col: open[Math.floor(Math.random() * open.length)], y: 0 };
+    place(piece, piece.col, 0);
+    last = performance.now();
+    cancelAnimationFrame(frame);
+    frame = requestAnimationFrame(tick);
+  }
+
+  function tick(now) {
+    if (!playing || !piece || !$('sheet').hidden) return;
+    const floor = floorOf(piece.col);
+    piece.y = Math.min(floor, piece.y + SPEED[level] * Math.min(0.05, (now - last) / 1000));
+    last = now;
+    place(piece, piece.col, piece.y);
+    if (piece.y >= floor) land();
+    else frame = requestAnimationFrame(tick);
+  }
+
+  function move(d) {
+    if (!piece || !$('sheet').hidden) return;
+    const col = piece.col + d;
+    if (col < 0 || col >= COLS || floorOf(col) < Math.ceil(piece.y)) return;
+    piece.col = col;
+    place(piece, col, piece.y);
+  }
+
+  function drop() {
+    if (!piece || !$('sheet').hidden) return;
+    cancelAnimationFrame(frame);
+    piece.y = floorOf(piece.col);
+    land();
+  }
+
+  function land() {
+    const p = piece;
+    p.y = floorOf(p.col);
+    p.el.classList.remove('falling');
+    place(p, p.col, p.y);
+    const id = session;
+    setTimeout(() => { if (id === session) openSheet(); }, 250);
+  }
+
+  // ---------- เขียนตาม ----------
+  function openSheet() {
+    const { item } = piece;
+    $('sheet').hidden = false;
+    $('prompt').textContent = `เขียนตาม  ${item.hint}`;
+    const small = item.t.length > 4 && innerWidth < 500 && innerHeight > innerWidth;
+    setMsg(small ? 'หมุนจอเป็นแนวนอน ตัวจะใหญ่ขึ้น' : 'ใช้นิ้วหรือเมาส์เขียนทับตัวสีจาง');
+    $('writeButtons').hidden = false;
+    $('next').hidden = true;
+    Trace.start(item.t, level);
+    speak(item.say);
+  }
+
+  function setMsg(text, good) {
+    $('msg').textContent = text;
+    $('msg').className = good ? 'good' : '';
+  }
+
+  $('hear').onclick = () => piece && speak(piece.item.say);
+  $('clear').onclick = () => { Trace.clear(); setMsg(''); };
+  $('check').onclick = () => {
+    const result = Trace.check();
+    if (!result.ok) {
+      setMsg({
+        empty: 'ลองเขียนก่อนนะ',
+        missing: 'ยังไม่ครบ เขียนทับให้ทั่วตัวนะ',
+        outside: 'ออกนอกเส้นเยอะไป กด “ลบ” แล้วลองใหม่นะ',
+      }[result.why]);
+      return;
+    }
+    Trace.finish();
+    score += result.stars;
+    save('score', score);
+    $('score').textContent = `⭐ ${score}`;
+    setMsg('เก่งมาก! ' + '⭐'.repeat(result.stars), true);
+    $('writeButtons').hidden = true;
+    $('next').hidden = false;
+    $('next').focus();
+    speak(piece.item.say);
+  };
+
+  function closeSheet(keep) {
+    if (!piece) return;
+    synth?.cancel();
+    $('sheet').hidden = true;
+    const p = piece;
+    piece = null;
+    if (keep) {
+      grid[p.y][p.col] = p;
+      clearRows();
+    } else {
+      p.el.remove();
+    }
+    const id = session;
+    setTimeout(() => { if (id === session) spawn(); }, 600);
+  }
+  $('next').onclick = () => closeSheet(true);
+  $('skip').onclick = () => closeSheet(false);
+
+  // แถวเต็ม: ระเบิดแถว ได้ดาวโบนัส แล้วบล็อกด้านบนเลื่อนลง
+  function clearRows() {
+    const full = grid.filter(row => row.every(Boolean));
+    if (!full.length) return;
+    score += 5 * full.length;
+    save('score', score);
+    $('score').textContent = `⭐ ${score}`;
+    full.flat().forEach(b => {
+      b.el.classList.add('pop');
+      setTimeout(() => b.el.remove(), 500);
+    });
+    grid = grid.filter(row => !full.includes(row));
+    while (grid.length < ROWS) grid.unshift(Array(COLS).fill(null));
+    const id = session;
+    setTimeout(() => { if (id === session) resize(); }, 500);
+  }
+
+  // ---------- เข้า / ออกเกม ----------
+  function start() {
+    session++;
+    playing = true;
+    bag = [];
+    grid = Array.from({ length: ROWS }, () => Array(COLS).fill(null));
+    piece = null;
+    well.textContent = '';
+    $('home').hidden = true;
+    $('game').hidden = false;
+    $('title').textContent = `${lang === 'th' ? 'ภาษาไทย' : 'English'} · ${['อนุบาล', 'ป.1', 'ป.2', 'ป.3'][level]}`;
+    $('score').textContent = `⭐ ${score}`;
+    // ปลดล็อกเสียงบน iOS ต้องพูดจากการกดปุ่มครั้งแรก
+    speak(lang === 'th' ? 'เริ่มเลย' : "Let's play");
+    resize();
+    spawn();
+  }
+  function stop() {
+    session++;
+    playing = false;
+    cancelAnimationFrame(frame);
+    synth?.cancel();
+    $('game').hidden = true;
+    $('home').hidden = false;
+  }
+  $('start').onclick = start;
+  $('back').onclick = stop;
+  $('left').onclick = () => move(-1);
+  $('right').onclick = () => move(1);
+  $('drop').onclick = drop;
+  document.addEventListener('keydown', e => {
+    if (!playing || !$('sheet').hidden) return;
+    const action = { ArrowLeft: () => move(-1), ArrowRight: () => move(1), ArrowDown: drop }[e.key];
+    if (action) { e.preventDefault(); action(); }
+  });
+
+  // ---------- ติดตั้งเป็นแอป ----------
+  let installPrompt = null;
+  window.addEventListener('beforeinstallprompt', e => {
+    e.preventDefault();
+    installPrompt = e;
+    $('install').hidden = false;
+  });
+  $('install').onclick = async () => {
+    if (!installPrompt) return;
+    installPrompt.prompt();
+    await installPrompt.userChoice;
+    installPrompt = null;
+    $('install').hidden = true;
+  };
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  $('iosHint').hidden = !ios || navigator.standalone === true;
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+
+  renderHome();
+})();
