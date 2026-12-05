@@ -85,3 +85,36 @@ body{background:radial-gradient(circle at 20% 0,#5163d6,var(--sky) 60%)}
 @media (max-height:620px){#home h1{margin-top:0;font-size:1.7rem}.petHome .petIcon{font-size:2.4rem}#controls button{height:48px}.screen{gap:8px}}
 @media (max-height:480px){#buddy{display:none}#news{font-size:.8rem}}
 @media (prefers-reduced-motion:reduce){.petIcon,#petGame.jump,#giftBox:not(:disabled),.block.gold{animation:none!important}}
+
+/* ดินสอวิเศษ */
+#modes .pick{flex:1;max-width:200px}
+#game[data-mode=magic] #wellWrap,#game[data-mode=magic] #controls,#game[data-mode=blocks] #places,#game[data-mode=blocks] #scene,#game[data-mode=blocks] #cards{display:none}
+#places{display:flex;gap:8px;flex-shrink:0}
+#places button{font-size:.95rem;padding:6px 12px}
+#places [aria-pressed=true]{background:var(--sun)}
+#scene{isolation:isolate;position:relative;z-index:0;flex:1;min-height:0;width:100%;border-radius:18px;overflow:hidden;border:3px solid rgba(255,255,255,.4)}
+#scene[data-place=farm]{background:linear-gradient(#8fd3ff 0 45%,#7ccf5a 45%,#4e9f3d)}
+#scene[data-place=sea]{background:linear-gradient(#5fd0e8,#1668a8 60%,#0b356b 90%,#d9b56b 90%)}
+#scene[data-place=space]{background:radial-gradient(#fff 1px,transparent 2px) 0 0/47px 53px,radial-gradient(#fff 1px,transparent 2px) 23px 31px/71px 67px,linear-gradient(#090b24,#2b1a55)}
+#scene p{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;font-weight:700;text-shadow:0 1px 4px #000}
+.thing{position:absolute;display:flex;flex-direction:column;align-items:center;background:none;box-shadow:none;padding:0;width:18%;color:var(--ink)}
+.thing span{font-size:clamp(1.8rem,9vw,2.8rem);line-height:1.2;animation:bob 2.4s ease-in-out infinite}
+#scene[data-place=sea] .thing span{animation:swim 4s ease-in-out infinite}
+#scene[data-place=space] .thing span{animation:float 6s ease-in-out infinite}
+.thing small{font-size:.8rem;background:rgba(255,255,255,.88);border-radius:8px;padding:0 6px;white-space:nowrap}
+.thing.golden span{filter:drop-shadow(0 0 8px #ffe14d)}
+.thing.golden small{background:var(--sun)}
+.thing.new{animation:poof .9s;z-index:1}
+#cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:100%;flex-shrink:0}
+.wordCard{display:flex;flex-direction:column;align-items:center;padding:6px 2px;min-width:0}
+.wordCard span{font-size:2.2rem;line-height:1.3}
+.wordCard b{font-size:1.2rem;max-width:100%;overflow-wrap:anywhere}
+.wordCard.gold{background:linear-gradient(135deg,#fff6a8,#ffc400,#fff6a8);animation:glow 1s ease-in-out infinite alternate}
+@keyframes poof{0%{transform:scale(0) rotate(-180deg)}60%{transform:scale(1.7) rotate(10deg)}100%{transform:scale(1)}}
+@keyframes swim{50%{transform:translateX(14px) rotate(-6deg)}}
+@keyframes float{50%{transform:translateY(-10px) rotate(14deg)}}
+@media (max-height:620px){.wordCard span{font-size:1.6rem}.wordCard b{font-size:1rem}.thing span{font-size:1.7rem}}
+@media (max-height:480px){.wordCard{flex-direction:row;justify-content:center;gap:6px;padding:2px}#places button{padding:2px 10px}}
+@media (prefers-reduced-motion:reduce){.thing,.thing span,#scene .thing span,.wordCard.gold{animation:none!important}}
+.overlay{z-index:5}
+#modes .pick{white-space:nowrap;padding:12px 8px;font-size:1.05rem}

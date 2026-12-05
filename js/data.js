@@ -9,15 +9,18 @@ const consonants =
 
 const words = s => s.split(',').map(x => {
   const [t, icon, meaning] = x.split(':');
-  return { t, say: t, hint: [icon, meaning].filter(Boolean).join(' ') };
+  // th = คำแปลไทย (เฉพาะคำภาษาอังกฤษ) ใช้อ่านต่อจากคำอังกฤษ
+  return { t, say: t, th: meaning, hint: [icon, meaning].filter(Boolean).join(' ') };
 });
 
 const animals = 'Apple:🍎,Ball:⚽,Cat:🐱,Dog:🐶,Egg:🥚,Fish:🐟,Goat:🐐,Hat:👒,Ice cream:🍦,Juice:🧃,Kite:🪁,Lion:🦁,Moon:🌙,Nest:🪺,Orange:🍊,Pig:🐷,Queen:👸,Rabbit:🐰,Sun:☀️,Tiger:🐯,Umbrella:☂️,Van:🚐,Watch:⌚,Box:📦,Yo-yo:🪀,Zebra:🦓'
   .split(',').map(x => x.split(':'));
 
+const abcThai = 'แอปเปิล,ลูกบอล,แมว,หมา,ไข่,ปลา,แพะ,หมวก,ไอศกรีม,น้ำผลไม้,ว่าว,สิงโต,ดวงจันทร์,รังนก,ส้ม,หมู,ราชินี,กระต่าย,ดวงอาทิตย์,เสือ,ร่ม,รถตู้,นาฬิกา,กล่อง,โยโย่,ม้าลาย'.split(',');
+
 const abc = upper => animals.map(([word, icon], i) => {
   const c = String.fromCharCode(65 + i);
-  return { t: upper ? c : c.toLowerCase(), say: `${c}. ${word}.`, hint: `${icon} ${word}` };
+  return { t: upper ? c : c.toLowerCase(), say: `${c}. ${word}.`, th: abcThai[i], hint: `${icon} ${word} = ${abcThai[i]}` };
 });
 
 window.DATA = {

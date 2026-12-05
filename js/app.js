@@ -12,6 +12,8 @@
   let score = Number(load('score', 0)) || 0;
   let done = Number(load('done', 0)) || 0; // จำนวนครั้งที่เขียนผ่าน (ครบ 5 ได้กล่องของขวัญ)
   let combo = 0;
+  let mode = load('mode', 'magic') === 'blocks' ? 'blocks' : 'magic';
+  let hand = []; // การ์ดคำของดินสอวิเศษ
   const GIFT_EVERY = 5;
 
   function addStars(n) {
@@ -30,21 +32,30 @@
   // ---------- เสียง ----------
   const synth = window.speechSynthesis;
   const findVoice = code => synth?.getVoices().find(v => v.lang.replace('_', '-').toLowerCase().startsWith(code.slice(0, 2)));
-  function speak(text, queue) {
+  function speak(text, queue, code = DATA[lang].voice) {
     if (!synth) return;
     if (!queue) synth.cancel();
     const u = new SpeechSynthesisUtterance(text);
-    u.lang = DATA[lang].voice;
+    u.lang = code;
     const v = findVoice(u.lang);
     if (v) u.voice = v;
     u.rate = 0.8;
     synth.speak(u);
   }
+  // อ่านคำ ถ้าเป็นภาษาอังกฤษอ่านคำแปลไทยต่อ
+  function speakItem(item, itemLang = lang) {
+    speak(item.say, false, DATA[itemLang].voice);
+    if (itemLang === 'en' && item.th) speak(item.th, true, DATA.th.voice);
+  }
   function voiceHint() {
     let msg = '';
     if (!synth) msg = 'เบราว์เซอร์นี้อ่านออกเสียงไม่ได้ ลองใช้ Chrome, Edge หรือ Safari';
-    else if (synth.getVoices().length && !findVoice(DATA[lang].voice)) {
-      msg = `เครื่องนี้ยังไม่มีเสียงอ่านภาษา${lang === 'th' ? 'ไทย' : 'อังกฤษ'} ให้เพิ่มเสียงในการตั้งค่าของเครื่อง`;
+    else if (synth.getVoices().length) {
+      // โหมดอังกฤษต้องใช้เสียงไทยอ่านคำแปลด้วย
+      const missing = (lang === 'th' ? ['th'] : ['en', 'th']).filter(l => !findVoice(DATA[l].voice));
+      if (missing.length) {
+        msg = `เครื่องนี้ยังไม่มีเสียงอ่านภาษา${missing.map(l => l === 'th' ? 'ไทย' : 'อังกฤษ').join('และ')} ให้เพิ่มเสียงในการตั้งค่าของเครื่อง`;
+      }
     }
     $('voiceHint').textContent = msg;
     $('voiceHint').hidden = !msg;
@@ -53,12 +64,17 @@
 
   // ---------- หน้าแรก ----------
   function renderHome() {
+    document.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-pressed', b.dataset.mode === mode));
     document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
     document.querySelectorAll('[data-level]').forEach(b => b.setAttribute('aria-pressed', Number(b.dataset.level) === level));
     $('levelInfo').textContent = DATA[lang].levels[level].info;
     Fun.showPet(score);
     voiceHint();
   }
+  $('modes').onclick = e => {
+    const b = e.target.closest('[data-mode]');
+    if (b) { mode = b.dataset.mode; save('mode', mode); renderHome(); }
+  };
   $('langs').onclick = e => {
     const b = e.target.closest('[data-lang]');
     if (b) { lang = b.dataset.lang; save('lang', lang); renderHome(); }
@@ -89,7 +105,7 @@
     well.style.width = cell * COLS + 'px';
     well.style.height = cell * ROWS + 'px';
     grid.forEach((row, r) => row.forEach((b, c) => b && place(b, c, r)));
-    if (piece) place(piece, piece.col, piece.y);
+    if (piece?.el) place(piece, piece.col, piece.y);
   }
   window.addEventListener('resize', resize);
 
@@ -165,6 +181,38 @@
     setTimeout(() => { if (id === session) openSheet(); }, 250);
   }
 
+  // ---------- ดินสอวิเศษ ----------
+  function drawCard() {
+    // ไม่ให้การ์ดซ้ำกับใบที่ถืออยู่
+    let item = nextItem();
+    while (hand.some(c => c && c.item.t === item.t)) item = nextItem();
+    return { item, gold: Math.random() < 1 / 6 };
+  }
+  function renderCards() {
+    $('cards').replaceChildren(...hand.map((card, i) => {
+      const b = document.createElement('button');
+      b.className = 'wordCard' + (card.gold ? ' gold' : '');
+      const icon = document.createElement('span');
+      icon.textContent = card.item.hint.split(' ')[0];
+      const word = document.createElement('b');
+      word.textContent = card.item.t;
+      b.append(icon, word);
+      b.onclick = () => {
+        if (piece) return;
+        piece = { item: card.item, gold: card.gold, slot: i };
+        openSheet();
+      };
+      return b;
+    }));
+  }
+  Magic.onTap = (itemLang, item) => speakItem(item, itemLang);
+
+  // เริ่มรอบถัดไปตามเกมที่เลือก
+  function resume() {
+    if (mode === 'blocks') spawn();
+    else Fun.say('แตะการ์ดเลย!');
+  }
+
   // ---------- เขียนตาม ----------
   function openSheet() {
     const { item } = piece;
@@ -176,7 +224,7 @@
     $('news').textContent = '';
     $('next').hidden = true;
     Trace.start(item.t, level);
-    speak(item.say);
+    speakItem(item);
   }
 
   function setMsg(text, good) {
@@ -184,7 +232,7 @@
     $('msg').className = good ? 'good' : '';
   }
 
-  $('hear').onclick = () => piece && speak(piece.item.say);
+  $('hear').onclick = () => piece && speakItem(piece.item);
   $('clear').onclick = () => { Trace.clear(); setMsg(''); };
   $('check').onclick = () => {
     const result = Trace.check();
@@ -220,8 +268,8 @@
     $('next').hidden = false;
     $('next').focus();
     // อ่านคำที่เขียนก่อน แล้วจึงชม
-    speak(item.say);
-    speak(lang === 'th' ? 'เก่งมาก' : 'Great job!', true);
+    speakItem(item);
+    speak('เก่งมาก', true, DATA.th.voice);
   };
 
   function closeSheet(keep) {
@@ -230,19 +278,27 @@
     $('sheet').hidden = true;
     const p = piece;
     piece = null;
-    if (keep) {
+    if (!keep) combo = 0;
+    if (mode === 'magic') {
+      if (keep) {
+        Magic.add(lang, level, p.item, p.gold);
+        Fun.sound('clear');
+        hand[p.slot] = null;
+        hand[p.slot] = drawCard();
+        renderCards();
+      }
+    } else if (keep) {
       grid[p.y][p.col] = p;
       clearRows();
     } else {
       p.el.remove();
-      combo = 0;
     }
     const id = session;
     setTimeout(() => {
       if (id !== session) return;
       if (keep && done % GIFT_EVERY === 0) openGift();
-      else spawn();
-    }, 600);
+      else resume();
+    }, mode === 'magic' ? 100 : 600);
   }
 
   // ---------- กล่องของขวัญ ----------
@@ -266,11 +322,11 @@
     Fun.sound('pass');
     Fun.confetti(150);
   };
-  $('giftNext').onclick = () => { $('gift').hidden = true; spawn(); };
+  $('giftNext').onclick = () => { $('gift').hidden = true; resume(); };
 
   // ---------- สมุดสติกเกอร์ ----------
   $('openAlbum').onclick = () => {
-    Fun.album(lang, level, item => speak(item.say));
+    Fun.album(lang, level, item => speakItem(item));
     $('album').hidden = false;
     $('closeAlbum').focus();
   };
@@ -311,10 +367,18 @@
     $('game').hidden = false;
     $('title').textContent = `${lang === 'th' ? 'ภาษาไทย' : 'English'} · ${['อนุบาล', 'ป.1', 'ป.2', 'ป.3'][level]}`;
     $('score').textContent = `⭐ ${score}`;
+    $('game').dataset.mode = mode;
     // ปลดล็อกเสียงบน iOS ต้องพูดจากการกดปุ่มครั้งแรก
     speak(lang === 'th' ? 'เริ่มเลย' : "Let's play");
-    resize();
-    spawn();
+    if (mode === 'magic') {
+      hand = [];
+      for (let i = 0; i < 3; i++) hand.push(drawCard());
+      renderCards();
+      Magic.render();
+    } else {
+      resize();
+    }
+    resume();
   }
   function stop() {
     session++;
