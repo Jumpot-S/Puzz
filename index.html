@@ -18,6 +18,8 @@
   <h1>ตัวต่อหัดเขียน</h1>
   <p class="sub">ต่อบล็อก เขียนตาม แล้วฟังเสียง</p>
 
+  <div class="petHome"><span class="petIcon">🥚</span><div class="petBar"><i></i></div><p id="homePet"></p></div>
+
   <h2>เลือกภาษา</h2>
   <div class="row" id="langs">
     <button class="pick" data-lang="th"><b>กขค</b>ภาษาไทย</button>
@@ -34,6 +36,10 @@
   <p id="levelInfo" class="sub"></p>
 
   <button id="start" class="big">เริ่มเล่น</button>
+  <div class="row">
+    <button id="openAlbum" class="plain">📒 สมุดสติกเกอร์</button>
+    <button id="mute" class="plain" aria-label="ปิดเสียงเอฟเฟกต์"></button>
+  </div>
   <button id="install" class="plain" hidden>ติดตั้งลงเครื่อง</button>
   <p id="iosHint" class="note" hidden>iPhone / iPad: เปิดใน Safari กดปุ่มแชร์ แล้วเลือก “เพิ่มไปยังหน้าจอโฮม”</p>
   <p id="voiceHint" class="note" hidden></p>
@@ -45,6 +51,14 @@
     <span id="title"></span>
     <span id="score" aria-live="polite">⭐ 0</span>
   </header>
+  <div id="buddy">
+    <span id="petGame" class="petIcon">🥚</span>
+    <div class="info">
+      <p id="bubble" aria-live="polite"></p>
+      <div class="petBar"><i></i></div>
+    </div>
+    <span id="giftCount" aria-label="ความคืบหน้ากล่องของขวัญ"></span>
+  </div>
   <div id="wellWrap"><div id="well"></div></div>
   <nav id="controls">
     <button id="left" aria-label="เลื่อนซ้าย">◀</button>
@@ -53,7 +67,7 @@
   </nav>
 </section>
 
-<div id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="prompt">
+<div id="sheet" class="overlay" hidden role="dialog" aria-modal="true" aria-labelledby="prompt">
   <div class="card">
     <div class="top">
       <p id="prompt"></p>
@@ -61,6 +75,7 @@
     </div>
     <div id="padWrap"><canvas id="pad" aria-label="กระดานเขียนตามรอย"></canvas></div>
     <p id="msg" aria-live="polite"></p>
+    <p id="news" aria-live="polite"></p>
     <div class="row" id="writeButtons">
       <button id="clear" class="plain">ลบ</button>
       <button id="skip" class="plain">ข้าม</button>
@@ -70,8 +85,26 @@
   </div>
 </div>
 
+<div id="gift" class="overlay" hidden role="dialog" aria-modal="true">
+  <div class="card">
+    <p id="giftText"></p>
+    <button id="giftBox" aria-label="เปิดกล่องของขวัญ">🎁</button>
+    <button id="giftNext" class="big" hidden>เล่นต่อ ▶</button>
+  </div>
+</div>
+
+<div id="album" class="overlay" hidden role="dialog" aria-modal="true" aria-labelledby="albumTitle">
+  <div class="card">
+    <div class="top"><p id="albumTitle"></p><button id="closeAlbum" class="plain">ปิด</button></div>
+    <div id="albumGrid"></div>
+  </div>
+</div>
+
+<canvas id="confetti" aria-hidden="true"></canvas>
+
 <script src="js/data.js"></script>
 <script src="js/trace.js"></script>
+<script src="js/fun.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

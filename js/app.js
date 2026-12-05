@@ -10,13 +10,29 @@
   let lang = load('lang', 'th') === 'en' ? 'en' : 'th';
   let level = Math.min(3, Math.max(0, Number(load('level', 0)) || 0));
   let score = Number(load('score', 0)) || 0;
+  let done = Number(load('done', 0)) || 0; // จำนวนครั้งที่เขียนผ่าน (ครบ 5 ได้กล่องของขวัญ)
+  let combo = 0;
+  const GIFT_EVERY = 5;
+
+  function addStars(n) {
+    const before = Fun.pet(score).stage;
+    score += n;
+    save('score', score);
+    $('score').textContent = `⭐ ${score}`;
+    Fun.showPet(score);
+    return Fun.pet(score).stage > before; // สัตว์เลี้ยงโตขึ้น
+  }
+  function showGiftCount() {
+    const n = done % GIFT_EVERY;
+    $('giftCount').textContent = `🎁 ${n}/${GIFT_EVERY}`;
+  }
 
   // ---------- เสียง ----------
   const synth = window.speechSynthesis;
   const findVoice = code => synth?.getVoices().find(v => v.lang.replace('_', '-').toLowerCase().startsWith(code.slice(0, 2)));
-  function speak(text) {
+  function speak(text, queue) {
     if (!synth) return;
-    synth.cancel();
+    if (!queue) synth.cancel();
     const u = new SpeechSynthesisUtterance(text);
     u.lang = DATA[lang].voice;
     const v = findVoice(u.lang);
@@ -40,6 +56,7 @@
     document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
     document.querySelectorAll('[data-level]').forEach(b => b.setAttribute('aria-pressed', Number(b.dataset.level) === level));
     $('levelInfo').textContent = DATA[lang].levels[level].info;
+    Fun.showPet(score);
     voiceHint();
   }
   $('langs').onclick = e => {
@@ -98,8 +115,14 @@
     el.className = 'block falling';
     el.textContent = item.t;
     el.style.background = COLORS[Math.floor(Math.random() * COLORS.length)];
+    const gold = Math.random() < 1 / 6;
+    if (gold) el.classList.add('gold');
+    const icon = document.createElement('i');
+    icon.textContent = item.hint.split(' ')[0];
+    el.append(icon);
+    Fun.say(gold ? 'บล็อกทอง! ได้ดาว 2 เท่า' : 'บล็อกมาแล้ว!');
     well.append(el);
-    piece = { el, item, col: open[Math.floor(Math.random() * open.length)], y: 0 };
+    piece = { el, item, gold, col: open[Math.floor(Math.random() * open.length)], y: 0 };
     place(piece, piece.col, 0);
     last = performance.now();
     cancelAnimationFrame(frame);
@@ -117,7 +140,7 @@
   }
 
   function move(d) {
-    if (!piece || !$('sheet').hidden) return;
+    if (!piece || piece.landed || !$('sheet').hidden) return;
     const col = piece.col + d;
     if (col < 0 || col >= COLS || floorOf(col) < Math.ceil(piece.y)) return;
     piece.col = col;
@@ -125,7 +148,7 @@
   }
 
   function drop() {
-    if (!piece || !$('sheet').hidden) return;
+    if (!piece || piece.landed || !$('sheet').hidden) return;
     cancelAnimationFrame(frame);
     piece.y = floorOf(piece.col);
     land();
@@ -134,7 +157,9 @@
   function land() {
     const p = piece;
     p.y = floorOf(p.col);
+    p.landed = true;
     p.el.classList.remove('falling');
+    Fun.sound('land');
     place(p, p.col, p.y);
     const id = session;
     setTimeout(() => { if (id === session) openSheet(); }, 250);
@@ -148,6 +173,7 @@
     const small = item.t.length > 4 && innerWidth < 500 && innerHeight > innerWidth;
     setMsg(small ? 'หมุนจอเป็นแนวนอน ตัวจะใหญ่ขึ้น' : 'ใช้นิ้วหรือเมาส์เขียนทับตัวสีจาง');
     $('writeButtons').hidden = false;
+    $('news').textContent = '';
     $('next').hidden = true;
     Trace.start(item.t, level);
     speak(item.say);
@@ -163,6 +189,7 @@
   $('check').onclick = () => {
     const result = Trace.check();
     if (!result.ok) {
+      Fun.sound('retry');
       setMsg({
         empty: 'ลองเขียนก่อนนะ',
         missing: 'ยังไม่ครบ เขียนทับให้ทั่วตัวนะ',
@@ -171,14 +198,30 @@
       return;
     }
     Trace.finish();
-    score += result.stars;
-    save('score', score);
-    $('score').textContent = `⭐ ${score}`;
-    setMsg('เก่งมาก! ' + '⭐'.repeat(result.stars), true);
+    const { item, gold } = piece;
+    combo++;
+    done++;
+    save('done', done);
+    showGiftCount();
+    const bonus = Math.min(3, combo - 1); // เขียนผ่านติดกันได้ดาวเพิ่ม
+    const stars = result.stars * (gold ? 2 : 1) + bonus;
+    const grew = addStars(stars);
+    const fresh = Fun.collect(lang, item);
+    setMsg(['เก่งมาก!', 'สุดยอด!', 'เยี่ยมไปเลย!', 'ว้าว!'][Math.floor(Math.random() * 4)] +
+      ` +${stars} ⭐` + (combo > 1 ? ` 🔥คอมโบ ${combo}` : ''), true);
+    const news = [];
+    if (fresh) news.push(`ได้สติกเกอร์ใหม่ ${item.hint.split(' ')[0]}`);
+    if (grew) news.push(`สัตว์เลี้ยงโตเป็น ${Fun.pet(score).icon}`);
+    $('news').textContent = news.join(' · ');
+    Fun.say(grew ? 'หนูโตขึ้นแล้ว!' : 'เก่งจังเลย!');
+    Fun.sound(grew ? 'gift' : 'pass');
+    Fun.confetti(grew || gold ? 160 : 70);
     $('writeButtons').hidden = true;
     $('next').hidden = false;
     $('next').focus();
-    speak(piece.item.say);
+    // อ่านคำที่เขียนก่อน แล้วจึงชม
+    speak(item.say);
+    speak(lang === 'th' ? 'เก่งมาก' : 'Great job!', true);
   };
 
   function closeSheet(keep) {
@@ -192,10 +235,46 @@
       clearRows();
     } else {
       p.el.remove();
+      combo = 0;
     }
     const id = session;
-    setTimeout(() => { if (id === session) spawn(); }, 600);
+    setTimeout(() => {
+      if (id !== session) return;
+      if (keep && done % GIFT_EVERY === 0) openGift();
+      else spawn();
+    }, 600);
   }
+
+  // ---------- กล่องของขวัญ ----------
+  function openGift() {
+    $('gift').hidden = false;
+    $('giftText').textContent = 'ได้กล่องของขวัญ! แตะเพื่อเปิด';
+    $('giftBox').textContent = '🎁';
+    $('giftBox').disabled = false;
+    $('giftNext').hidden = true;
+    Fun.sound('gift');
+    $('giftBox').focus();
+  }
+  $('giftBox').onclick = () => {
+    const n = 3 + Math.floor(Math.random() * 8);
+    const grew = addStars(n);
+    $('giftBox').textContent = ['🍭', '🍦', '🎈', '🏆', '🌈', '🚀'][Math.floor(Math.random() * 6)];
+    $('giftBox').disabled = true;
+    $('giftText').textContent = `ได้ดาวพิเศษ +${n} ⭐` + (grew ? ` และสัตว์เลี้ยงโตเป็น ${Fun.pet(score).icon}` : '');
+    $('giftNext').hidden = false;
+    $('giftNext').focus();
+    Fun.sound('pass');
+    Fun.confetti(150);
+  };
+  $('giftNext').onclick = () => { $('gift').hidden = true; spawn(); };
+
+  // ---------- สมุดสติกเกอร์ ----------
+  $('openAlbum').onclick = () => {
+    Fun.album(lang, level, item => speak(item.say));
+    $('album').hidden = false;
+    $('closeAlbum').focus();
+  };
+  $('closeAlbum').onclick = () => { synth?.cancel(); $('album').hidden = true; };
   $('next').onclick = () => closeSheet(true);
   $('skip').onclick = () => closeSheet(false);
 
@@ -203,9 +282,10 @@
   function clearRows() {
     const full = grid.filter(row => row.every(Boolean));
     if (!full.length) return;
-    score += 5 * full.length;
-    save('score', score);
-    $('score').textContent = `⭐ ${score}`;
+    const grew = addStars(5 * full.length);
+    Fun.say(grew ? 'ครบแถว! หนูโตขึ้นด้วย' : `ครบแถว! โบนัส +${5 * full.length} ⭐`);
+    Fun.sound('clear');
+    Fun.confetti(120);
     full.flat().forEach(b => {
       b.el.classList.add('pop');
       setTimeout(() => b.el.remove(), 500);
@@ -221,6 +301,9 @@
     session++;
     playing = true;
     bag = [];
+    combo = 0;
+    Fun.showPet(score);
+    showGiftCount();
     grid = Array.from({ length: ROWS }, () => Array(COLS).fill(null));
     piece = null;
     well.textContent = '';
@@ -238,7 +321,9 @@
     playing = false;
     cancelAnimationFrame(frame);
     synth?.cancel();
+    $('gift').hidden = true;
     $('game').hidden = true;
+    Fun.showPet(score);
     $('home').hidden = false;
   }
   $('start').onclick = start;
@@ -246,6 +331,13 @@
   $('left').onclick = () => move(-1);
   $('right').onclick = () => move(1);
   $('drop').onclick = drop;
+  // แตะคอลัมน์บนกระดาน: เลื่อนบล็อกไปทางนั้น แตะคอลัมน์เดิมเพื่อปล่อยลง
+  well.addEventListener('pointerdown', e => {
+    if (!piece) return;
+    const col = Math.floor((e.clientX - well.getBoundingClientRect().left) / cell);
+    if (col === piece.col) drop();
+    else move(Math.sign(col - piece.col));
+  });
   document.addEventListener('keydown', e => {
     if (!playing || !$('sheet').hidden) return;
     const action = { ArrowLeft: () => move(-1), ArrowRight: () => move(1), ArrowDown: drop }[e.key];
