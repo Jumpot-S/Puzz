@@ -1,0 +1,1166 @@
+[
+ {
+  "id": "st01",
+  "level": "P3",
+  "emoji": "🐘",
+  "title": {
+   "en": "The Little Elephant",
+   "th": "ช้างน้อย"
+  },
+  "pages": [
+   {
+    "id": "st01p1",
+    "emoji": "🐘",
+    "en": "A little elephant lives near a river.",
+    "th": "ช้างน้อยตัวหนึ่งอาศัยอยู่ใกล้แม่น้ำ"
+   },
+   {
+    "id": "st01p2",
+    "emoji": "☀️",
+    "en": "One day it is very hot.",
+    "th": "วันหนึ่งอากาศร้อนมาก"
+   },
+   {
+    "id": "st01p3",
+    "emoji": "💦",
+    "en": "He sprays water on his friends.",
+    "th": "เขาพ่นน้ำใส่เพื่อนๆ"
+   },
+   {
+    "id": "st01p4",
+    "emoji": "😀",
+    "en": "Everyone feels cool and happy.",
+    "th": "ทุกคนรู้สึกเย็นสบายและมีความสุข"
+   }
+  ],
+  "questions": [
+   {
+    "id": "st01q1",
+    "en": "Who lives near the river?",
+    "th": "ใครอาศัยอยู่ใกล้แม่น้ำ",
+    "options": [
+     {
+      "emoji": "🐘",
+      "text": "elephant"
+     },
+     {
+      "emoji": "🐯",
+      "text": "tiger"
+     },
+     {
+      "emoji": "🐒",
+      "text": "monkey"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st01q2",
+    "en": "How is the weather?",
+    "th": "อากาศเป็นอย่างไร",
+    "options": [
+     {
+      "emoji": "☀️",
+      "text": "hot"
+     },
+     {
+      "emoji": "❄️",
+      "text": "cold"
+     },
+     {
+      "emoji": "🌧️",
+      "text": "rainy"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st01q3",
+    "en": "What does he spray?",
+    "th": "เขาพ่นอะไร",
+    "options": [
+     {
+      "emoji": "💧",
+      "text": "water"
+     },
+     {
+      "emoji": "🥛",
+      "text": "milk"
+     },
+     {
+      "emoji": "🌾",
+      "text": "sand"
+     }
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "st02",
+  "level": "P3",
+  "emoji": "🥭",
+  "title": {
+   "en": "Mali and the Mango",
+   "th": "มะลิกับมะม่วง"
+  },
+  "pages": [
+   {
+    "id": "st02p1",
+    "emoji": "👧",
+    "en": "Mali has one sweet mango.",
+    "th": "มะลิมีมะม่วงหวานหนึ่งลูก"
+   },
+   {
+    "id": "st02p2",
+    "emoji": "👦",
+    "en": "Her friend Ton is hungry.",
+    "th": "ต้นเพื่อนของเธอกำลังหิว"
+   },
+   {
+    "id": "st02p3",
+    "emoji": "🔪",
+    "en": "Mali cuts the mango into two pieces.",
+    "th": "มะลิหั่นมะม่วงเป็นสองชิ้น"
+   },
+   {
+    "id": "st02p4",
+    "emoji": "🤝",
+    "en": "They eat it together under a tree.",
+    "th": "ทั้งสองกินด้วยกันใต้ต้นไม้"
+   }
+  ],
+  "questions": [
+   {
+    "id": "st02q1",
+    "en": "What fruit does Mali have?",
+    "th": "มะลิมีผลไม้อะไร",
+    "options": [
+     {
+      "emoji": "🥭",
+      "text": "mango"
+     },
+     {
+      "emoji": "🍌",
+      "text": "banana"
+     },
+     {
+      "emoji": "🍎",
+      "text": "apple"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st02q2",
+    "en": "How is Ton?",
+    "th": "ต้นเป็นอย่างไร",
+    "options": [
+     {
+      "emoji": "😋",
+      "text": "hungry"
+     },
+     {
+      "emoji": "😴",
+      "text": "sleepy"
+     },
+     {
+      "emoji": "😠",
+      "text": "angry"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st02q3",
+    "en": "Where do they eat?",
+    "th": "พวกเขากินที่ไหน",
+    "options": [
+     {
+      "emoji": "🌳",
+      "text": "under a tree"
+     },
+     {
+      "emoji": "🏫",
+      "text": "at school"
+     },
+     {
+      "emoji": "🚌",
+      "text": "on a bus"
+     }
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "st03",
+  "level": "P3",
+  "emoji": "🐢",
+  "title": {
+   "en": "The Slow Turtle",
+   "th": "เต่าที่เดินช้า"
+  },
+  "pages": [
+   {
+    "id": "st03p1",
+    "emoji": "🐢",
+    "en": "A turtle walks to the pond.",
+    "th": "เต่าตัวหนึ่งเดินไปที่สระน้ำ"
+   },
+   {
+    "id": "st03p2",
+    "emoji": "🐰",
+    "en": "A rabbit says, you are too slow.",
+    "th": "กระต่ายพูดว่า เธอช้าเกินไป"
+   },
+   {
+    "id": "st03p3",
+    "emoji": "😴",
+    "en": "The rabbit stops to sleep.",
+    "th": "กระต่ายหยุดนอนหลับ"
+   },
+   {
+    "id": "st03p4",
+    "emoji": "🏆",
+    "en": "The turtle reaches the pond first.",
+    "th": "เต่าไปถึงสระน้ำก่อน"
+   }
+  ],
+  "questions": [
+   {
+    "id": "st03q1",
+    "en": "Where is the turtle going?",
+    "th": "เต่ากำลังไปไหน",
+    "options": [
+     {
+      "emoji": "🏞️",
+      "text": "pond"
+     },
+     {
+      "emoji": "🏫",
+      "text": "school"
+     },
+     {
+      "emoji": "🏪",
+      "text": "shop"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st03q2",
+    "en": "What does the rabbit do?",
+    "th": "กระต่ายทำอะไร",
+    "options": [
+     {
+      "emoji": "😴",
+      "text": "sleep"
+     },
+     {
+      "emoji": "🏊",
+      "text": "swim"
+     },
+     {
+      "emoji": "🎶",
+      "text": "sing"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st03q3",
+    "en": "Who arrives first?",
+    "th": "ใครไปถึงก่อน",
+    "options": [
+     {
+      "emoji": "🐢",
+      "text": "turtle"
+     },
+     {
+      "emoji": "🐰",
+      "text": "rabbit"
+     },
+     {
+      "emoji": "🐸",
+      "text": "frog"
+     }
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "st04",
+  "level": "P4",
+  "emoji": "🪁",
+  "title": {
+   "en": "The Red Kite",
+   "th": "ว่าวสีแดง"
+  },
+  "pages": [
+   {
+    "id": "st04p1",
+    "emoji": "🪁",
+    "en": "Dao makes a red kite with her father.",
+    "th": "ดาวทำว่าวสีแดงกับพ่อ"
+   },
+   {
+    "id": "st04p2",
+    "emoji": "💨",
+    "en": "The wind is strong in the field.",
+    "th": "ลมในทุ่งนาแรงมาก"
+   },
+   {
+    "id": "st04p3",
+    "emoji": "🌳",
+    "en": "The kite gets stuck in a tall tree.",
+    "th": "ว่าวติดอยู่บนต้นไม้สูง"
+   },
+   {
+    "id": "st04p4",
+    "emoji": "🪜",
+    "en": "Her father uses a ladder to get it back.",
+    "th": "พ่อใช้บันไดเอาว่าวลงมา"
+   }
+  ],
+  "questions": [
+   {
+    "id": "st04q1",
+    "en": "What colour is the kite?",
+    "th": "ว่าวสีอะไร",
+    "options": [
+     {
+      "emoji": "🔴",
+      "text": "red"
+     },
+     {
+      "emoji": "🔵",
+      "text": "blue"
+     },
+     {
+      "emoji": "🟢",
+      "text": "green"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st04q2",
+    "en": "Where does the kite get stuck?",
+    "th": "ว่าวติดที่ไหน",
+    "options": [
+     {
+      "emoji": "🌳",
+      "text": "tree"
+     },
+     {
+      "emoji": "🏠",
+      "text": "roof"
+     },
+     {
+      "emoji": "🌊",
+      "text": "water"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st04q3",
+    "en": "What does her father use?",
+    "th": "พ่อใช้อะไร",
+    "options": [
+     {
+      "emoji": "🪜",
+      "text": "ladder"
+     },
+     {
+      "emoji": "🚲",
+      "text": "bicycle"
+     },
+     {
+      "emoji": "☂️",
+      "text": "umbrella"
+     }
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "st05",
+  "level": "P4",
+  "emoji": "🛶",
+  "title": {
+   "en": "At the Floating Market",
+   "th": "ที่ตลาดน้ำ"
+  },
+  "pages": [
+   {
+    "id": "st05p1",
+    "emoji": "🛶",
+    "en": "On Sunday we go to the floating market.",
+    "th": "วันอาทิตย์เราไปตลาดน้ำ"
+   },
+   {
+    "id": "st05p2",
+    "emoji": "🍜",
+    "en": "A woman sells noodles from her boat.",
+    "th": "แม่ค้าขายก๋วยเตี๋ยวจากเรือ"
+   },
+   {
+    "id": "st05p3",
+    "emoji": "🥥",
+    "en": "My sister buys coconut ice cream.",
+    "th": "น้องสาวซื้อไอศกรีมกะทิ"
+   },
+   {
+    "id": "st05p4",
+    "emoji": "📷",
+    "en": "We take a photo before going home.",
+    "th": "เราถ่ายรูปก่อนกลับบ้าน"
+   }
+  ],
+  "questions": [
+   {
+    "id": "st05q1",
+    "en": "When do they go?",
+    "th": "พวกเขาไปวันไหน",
+    "options": [
+     {
+      "emoji": "📅",
+      "text": "Sunday"
+     },
+     {
+      "emoji": "📅",
+      "text": "Monday"
+     },
+     {
+      "emoji": "📅",
+      "text": "Friday"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st05q2",
+    "en": "What does the woman sell?",
+    "th": "แม่ค้าขายอะไร",
+    "options": [
+     {
+      "emoji": "🍜",
+      "text": "noodles"
+     },
+     {
+      "emoji": "🍕",
+      "text": "pizza"
+     },
+     {
+      "emoji": "🍞",
+      "text": "bread"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st05q3",
+    "en": "What do they do before going home?",
+    "th": "ก่อนกลับบ้านทำอะไร",
+    "options": [
+     {
+      "emoji": "📷",
+      "text": "take a photo"
+     },
+     {
+      "emoji": "😴",
+      "text": "sleep"
+     },
+     {
+      "emoji": "🏊",
+      "text": "swim"
+     }
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "st06",
+  "level": "P4",
+  "emoji": "🐕",
+  "title": {
+   "en": "The Lost Puppy",
+   "th": "ลูกหมาหลงทาง"
+  },
+  "pages": [
+   {
+    "id": "st06p1",
+    "emoji": "🐕",
+    "en": "Niran finds a small puppy near school.",
+    "th": "นิรันดร์พบลูกหมาตัวเล็กใกล้โรงเรียน"
+   },
+   {
+    "id": "st06p2",
+    "emoji": "🌧️",
+    "en": "It is raining and the puppy is cold.",
+    "th": "ฝนตกและลูกหมาหนาว"
+   },
+   {
+    "id": "st06p3",
+    "emoji": "📣",
+    "en": "He asks the neighbours about its owner.",
+    "th": "เขาถามเพื่อนบ้านหาเจ้าของ"
+   },
+   {
+    "id": "st06p4",
+    "emoji": "👵",
+    "en": "An old woman thanks him with a big smile.",
+    "th": "คุณยายขอบคุณเขาด้วยรอยยิ้มกว้าง"
+   }
+  ],
+  "questions": [
+   {
+    "id": "st06q1",
+    "en": "Where is the puppy found?",
+    "th": "พบลูกหมาที่ไหน",
+    "options": [
+     {
+      "emoji": "🏫",
+      "text": "near school"
+     },
+     {
+      "emoji": "🏖️",
+      "text": "beach"
+     },
+     {
+      "emoji": "🛒",
+      "text": "market"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st06q2",
+    "en": "What is the weather?",
+    "th": "อากาศเป็นอย่างไร",
+    "options": [
+     {
+      "emoji": "🌧️",
+      "text": "rainy"
+     },
+     {
+      "emoji": "☀️",
+      "text": "sunny"
+     },
+     {
+      "emoji": "❄️",
+      "text": "snowy"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st06q3",
+    "en": "Who is the owner?",
+    "th": "ใครเป็นเจ้าของ",
+    "options": [
+     {
+      "emoji": "👵",
+      "text": "an old woman"
+     },
+     {
+      "emoji": "👮",
+      "text": "a police officer"
+     },
+     {
+      "emoji": "👦",
+      "text": "a boy"
+     }
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "st07",
+  "level": "P5",
+  "emoji": "🌱",
+  "title": {
+   "en": "The School Garden",
+   "th": "สวนผักโรงเรียน"
+  },
+  "pages": [
+   {
+    "id": "st07p1",
+    "emoji": "🌱",
+    "en": "Our class planted vegetables last month.",
+    "th": "เดือนที่แล้วห้องเราปลูกผัก"
+   },
+   {
+    "id": "st07p2",
+    "emoji": "💧",
+    "en": "We watered them every morning.",
+    "th": "เรารดน้ำทุกเช้า"
+   },
+   {
+    "id": "st07p3",
+    "emoji": "🐛",
+    "en": "Some worms started eating the leaves.",
+    "th": "หนอนบางตัวเริ่มกินใบ"
+   },
+   {
+    "id": "st07p4",
+    "emoji": "🥬",
+    "en": "We removed them by hand and saved our plants.",
+    "th": "เราเก็บหนอนออกด้วยมือและรักษาผักไว้ได้"
+   }
+  ],
+  "questions": [
+   {
+    "id": "st07q1",
+    "en": "When did they plant?",
+    "th": "ปลูกเมื่อไร",
+    "options": [
+     {
+      "emoji": "📆",
+      "text": "last month"
+     },
+     {
+      "emoji": "📆",
+      "text": "yesterday"
+     },
+     {
+      "emoji": "📆",
+      "text": "last year"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st07q2",
+    "en": "What was the problem?",
+    "th": "ปัญหาคืออะไร",
+    "options": [
+     {
+      "emoji": "🐛",
+      "text": "worms"
+     },
+     {
+      "emoji": "🔥",
+      "text": "fire"
+     },
+     {
+      "emoji": "🐘",
+      "text": "elephants"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st07q3",
+    "en": "How did they solve it?",
+    "th": "แก้ปัญหาอย่างไร",
+    "options": [
+     {
+      "emoji": "✋",
+      "text": "removed by hand"
+     },
+     {
+      "emoji": "🧯",
+      "text": "used chemicals"
+     },
+     {
+      "emoji": "✂️",
+      "text": "cut all plants"
+     }
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "st08",
+  "level": "P5",
+  "emoji": "🏝️",
+  "title": {
+   "en": "A Trip to the Island",
+   "th": "เที่ยวเกาะ"
+  },
+  "pages": [
+   {
+    "id": "st08p1",
+    "emoji": "⛵",
+    "en": "My family travelled to an island by boat.",
+    "th": "ครอบครัวของฉันนั่งเรือไปเกาะ"
+   },
+   {
+    "id": "st08p2",
+    "emoji": "🐠",
+    "en": "We saw colourful fish in the clear water.",
+    "th": "เราเห็นปลาหลากสีในน้ำใส"
+   },
+   {
+    "id": "st08p3",
+    "emoji": "🗑️",
+    "en": "There was some plastic on the beach.",
+    "th": "บนชายหาดมีพลาสติกอยู่บ้าง"
+   },
+   {
+    "id": "st08p4",
+    "emoji": "🧤",
+    "en": "We collected it all before we left.",
+    "th": "เราเก็บทั้งหมดก่อนกลับ"
+   }
+  ],
+  "questions": [
+   {
+    "id": "st08q1",
+    "en": "How did they get there?",
+    "th": "ไปอย่างไร",
+    "options": [
+     {
+      "emoji": "⛵",
+      "text": "by boat"
+     },
+     {
+      "emoji": "✈️",
+      "text": "by plane"
+     },
+     {
+      "emoji": "🚂",
+      "text": "by train"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st08q2",
+    "en": "What did they see?",
+    "th": "เห็นอะไร",
+    "options": [
+     {
+      "emoji": "🐠",
+      "text": "colourful fish"
+     },
+     {
+      "emoji": "🐻",
+      "text": "bears"
+     },
+     {
+      "emoji": "❄️",
+      "text": "snow"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st08q3",
+    "en": "What did they collect?",
+    "th": "เก็บอะไร",
+    "options": [
+     {
+      "emoji": "🗑️",
+      "text": "plastic"
+     },
+     {
+      "emoji": "🐚",
+      "text": "only shells"
+     },
+     {
+      "emoji": "🥥",
+      "text": "coconuts"
+     }
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "st09",
+  "level": "P5",
+  "emoji": "📚",
+  "title": {
+   "en": "The Library Mystery",
+   "th": "ปริศนาห้องสมุด"
+  },
+  "pages": [
+   {
+    "id": "st09p1",
+    "emoji": "📚",
+    "en": "A storybook was missing from the library.",
+    "th": "หนังสือนิทานหายไปจากห้องสมุด"
+   },
+   {
+    "id": "st09p2",
+    "emoji": "🔍",
+    "en": "Pim looked under every table.",
+    "th": "พิมหาใต้โต๊ะทุกตัว"
+   },
+   {
+    "id": "st09p3",
+    "emoji": "🐈",
+    "en": "She noticed the library cat sitting on a box.",
+    "th": "เธอสังเกตเห็นแมวห้องสมุดนั่งบนกล่อง"
+   },
+   {
+    "id": "st09p4",
+    "emoji": "📦",
+    "en": "The book was inside the box.",
+    "th": "หนังสืออยู่ในกล่องนั่นเอง"
+   }
+  ],
+  "questions": [
+   {
+    "id": "st09q1",
+    "en": "What was missing?",
+    "th": "อะไรหายไป",
+    "options": [
+     {
+      "emoji": "📘",
+      "text": "a storybook"
+     },
+     {
+      "emoji": "✏️",
+      "text": "a pencil"
+     },
+     {
+      "emoji": "🔑",
+      "text": "a key"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st09q2",
+    "en": "Who sat on the box?",
+    "th": "ใครนั่งบนกล่อง",
+    "options": [
+     {
+      "emoji": "🐈",
+      "text": "a cat"
+     },
+     {
+      "emoji": "🐕",
+      "text": "a dog"
+     },
+     {
+      "emoji": "👧",
+      "text": "Pim"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st09q3",
+    "en": "Where was the book?",
+    "th": "หนังสืออยู่ที่ไหน",
+    "options": [
+     {
+      "emoji": "📦",
+      "text": "in the box"
+     },
+     {
+      "emoji": "🪑",
+      "text": "on a chair"
+     },
+     {
+      "emoji": "👜",
+      "text": "in a bag"
+     }
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "st10",
+  "level": "P6",
+  "emoji": "🚀",
+  "title": {
+   "en": "Dreaming of Space",
+   "th": "ฝันถึงอวกาศ"
+  },
+  "pages": [
+   {
+    "id": "st10p1",
+    "emoji": "🔭",
+    "en": "Kit loved watching the stars through his telescope.",
+    "th": "กิตชอบดูดาวผ่านกล้องโทรทรรศน์"
+   },
+   {
+    "id": "st10p2",
+    "emoji": "📖",
+    "en": "He read many books about planets.",
+    "th": "เขาอ่านหนังสือเกี่ยวกับดาวเคราะห์หลายเล่ม"
+   },
+   {
+    "id": "st10p3",
+    "emoji": "🧮",
+    "en": "Although mathematics was hard, he practised daily.",
+    "th": "แม้คณิตศาสตร์จะยาก เขาก็ฝึกทุกวัน"
+   },
+   {
+    "id": "st10p4",
+    "emoji": "🧑‍🚀",
+    "en": "One day he hopes to become an astronaut.",
+    "th": "วันหนึ่งเขาหวังว่าจะได้เป็นนักบินอวกาศ"
+   }
+  ],
+  "questions": [
+   {
+    "id": "st10q1",
+    "en": "What did Kit use to watch stars?",
+    "th": "กิตใช้อะไรดูดาว",
+    "options": [
+     {
+      "emoji": "🔭",
+      "text": "telescope"
+     },
+     {
+      "emoji": "📷",
+      "text": "camera"
+     },
+     {
+      "emoji": "🔦",
+      "text": "torch"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st10q2",
+    "en": "What was hard for him?",
+    "th": "อะไรยากสำหรับเขา",
+    "options": [
+     {
+      "emoji": "🧮",
+      "text": "mathematics"
+     },
+     {
+      "emoji": "🎨",
+      "text": "art"
+     },
+     {
+      "emoji": "🏃",
+      "text": "running"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st10q3",
+    "en": "What does he want to be?",
+    "th": "เขาอยากเป็นอะไร",
+    "options": [
+     {
+      "emoji": "🧑‍🚀",
+      "text": "astronaut"
+     },
+     {
+      "emoji": "👨‍🍳",
+      "text": "cook"
+     },
+     {
+      "emoji": "👮",
+      "text": "police officer"
+     }
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "st11",
+  "level": "P6",
+  "emoji": "🏮",
+  "title": {
+   "en": "The Loy Krathong Night",
+   "th": "คืนลอยกระทง"
+  },
+  "pages": [
+   {
+    "id": "st11p1",
+    "emoji": "🌕",
+    "en": "The full moon was bright on Loy Krathong night.",
+    "th": "คืนลอยกระทงพระจันทร์เต็มดวงสว่างไสว"
+   },
+   {
+    "id": "st11p2",
+    "emoji": "🍃",
+    "en": "Grandmother taught us to fold banana leaves.",
+    "th": "คุณยายสอนเราพับใบตอง"
+   },
+   {
+    "id": "st11p3",
+    "emoji": "🪷",
+    "en": "We decorated our krathong with flowers.",
+    "th": "เราตกแต่งกระทงด้วยดอกไม้"
+   },
+   {
+    "id": "st11p4",
+    "emoji": "🏞️",
+    "en": "We floated it gently on the river and made a wish.",
+    "th": "เราลอยกระทงลงแม่น้ำเบาๆ แล้วอธิษฐาน"
+   }
+  ],
+  "questions": [
+   {
+    "id": "st11q1",
+    "en": "What was bright?",
+    "th": "อะไรสว่าง",
+    "options": [
+     {
+      "emoji": "🌕",
+      "text": "the full moon"
+     },
+     {
+      "emoji": "☀️",
+      "text": "the sun"
+     },
+     {
+      "emoji": "💡",
+      "text": "a lamp"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st11q2",
+    "en": "What did they fold?",
+    "th": "พวกเขาพับอะไร",
+    "options": [
+     {
+      "emoji": "🍃",
+      "text": "banana leaves"
+     },
+     {
+      "emoji": "📄",
+      "text": "paper"
+     },
+     {
+      "emoji": "👕",
+      "text": "shirts"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st11q3",
+    "en": "Where did they float it?",
+    "th": "ลอยที่ไหน",
+    "options": [
+     {
+      "emoji": "🏞️",
+      "text": "river"
+     },
+     {
+      "emoji": "🛁",
+      "text": "bathtub"
+     },
+     {
+      "emoji": "🌊",
+      "text": "sea"
+     }
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "st12",
+  "level": "P6",
+  "emoji": "🤖",
+  "title": {
+   "en": "Grandpa and the Computer",
+   "th": "คุณตากับคอมพิวเตอร์"
+  },
+  "pages": [
+   {
+    "id": "st12p1",
+    "emoji": "👴",
+    "en": "Grandpa had never used a computer before.",
+    "th": "คุณตาไม่เคยใช้คอมพิวเตอร์มาก่อน"
+   },
+   {
+    "id": "st12p2",
+    "emoji": "👧",
+    "en": "Fon patiently showed him how to send a message.",
+    "th": "ฝนค่อยๆ สอนวิธีส่งข้อความอย่างใจเย็น"
+   },
+   {
+    "id": "st12p3",
+    "emoji": "🔒",
+    "en": "She also warned him not to share passwords.",
+    "th": "เธอเตือนด้วยว่าอย่าบอกรหัสผ่านใคร"
+   },
+   {
+    "id": "st12p4",
+    "emoji": "📨",
+    "en": "Now Grandpa writes to his old friends every week.",
+    "th": "ตอนนี้คุณตาเขียนหาเพื่อนเก่าทุกสัปดาห์"
+   }
+  ],
+  "questions": [
+   {
+    "id": "st12q1",
+    "en": "Who taught Grandpa?",
+    "th": "ใครสอนคุณตา",
+    "options": [
+     {
+      "emoji": "👧",
+      "text": "Fon"
+     },
+     {
+      "emoji": "👨",
+      "text": "father"
+     },
+     {
+      "emoji": "👩‍🏫",
+      "text": "teacher"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st12q2",
+    "en": "What should he not share?",
+    "th": "อะไรที่ไม่ควรบอกใคร",
+    "options": [
+     {
+      "emoji": "🔒",
+      "text": "passwords"
+     },
+     {
+      "emoji": "🍚",
+      "text": "food"
+     },
+     {
+      "emoji": "📖",
+      "text": "stories"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "st12q3",
+    "en": "How often does he write?",
+    "th": "เขาเขียนบ่อยแค่ไหน",
+    "options": [
+     {
+      "emoji": "📅",
+      "text": "every week"
+     },
+     {
+      "emoji": "📅",
+      "text": "every year"
+     },
+     {
+      "emoji": "📅",
+      "text": "never"
+     }
+    ],
+    "answer": 0
+   }
+  ]
+ }
+]

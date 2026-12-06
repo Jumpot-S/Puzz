@@ -1,0 +1,97 @@
+# =level|emoji|title en|title th  then 4 pages "emoji|en|th", then 3 questions "?en|th|right|wrong|wrong"
+=P3|🐘|The Little Elephant|ช้างน้อย
+🐘|A little elephant lives near a river.|ช้างน้อยตัวหนึ่งอาศัยอยู่ใกล้แม่น้ำ
+☀️|One day it is very hot.|วันหนึ่งอากาศร้อนมาก
+💦|He sprays water on his friends.|เขาพ่นน้ำใส่เพื่อนๆ
+😀|Everyone feels cool and happy.|ทุกคนรู้สึกเย็นสบายและมีความสุข
+?Who lives near the river?|ใครอาศัยอยู่ใกล้แม่น้ำ|🐘 elephant|🐯 tiger|🐒 monkey
+?How is the weather?|อากาศเป็นอย่างไร|☀️ hot|❄️ cold|🌧️ rainy
+?What does he spray?|เขาพ่นอะไร|💧 water|🥛 milk|🌾 sand
+=P3|🥭|Mali and the Mango|มะลิกับมะม่วง
+👧|Mali has one sweet mango.|มะลิมีมะม่วงหวานหนึ่งลูก
+👦|Her friend Ton is hungry.|ต้นเพื่อนของเธอกำลังหิว
+🔪|Mali cuts the mango into two pieces.|มะลิหั่นมะม่วงเป็นสองชิ้น
+🤝|They eat it together under a tree.|ทั้งสองกินด้วยกันใต้ต้นไม้
+?What fruit does Mali have?|มะลิมีผลไม้อะไร|🥭 mango|🍌 banana|🍎 apple
+?How is Ton?|ต้นเป็นอย่างไร|😋 hungry|😴 sleepy|😠 angry
+?Where do they eat?|พวกเขากินที่ไหน|🌳 under a tree|🏫 at school|🚌 on a bus
+=P3|🐢|The Slow Turtle|เต่าที่เดินช้า
+🐢|A turtle walks to the pond.|เต่าตัวหนึ่งเดินไปที่สระน้ำ
+🐰|A rabbit says, you are too slow.|กระต่ายพูดว่า เธอช้าเกินไป
+😴|The rabbit stops to sleep.|กระต่ายหยุดนอนหลับ
+🏆|The turtle reaches the pond first.|เต่าไปถึงสระน้ำก่อน
+?Where is the turtle going?|เต่ากำลังไปไหน|🏞️ pond|🏫 school|🏪 shop
+?What does the rabbit do?|กระต่ายทำอะไร|😴 sleep|🏊 swim|🎶 sing
+?Who arrives first?|ใครไปถึงก่อน|🐢 turtle|🐰 rabbit|🐸 frog
+=P4|🪁|The Red Kite|ว่าวสีแดง
+🪁|Dao makes a red kite with her father.|ดาวทำว่าวสีแดงกับพ่อ
+💨|The wind is strong in the field.|ลมในทุ่งนาแรงมาก
+🌳|The kite gets stuck in a tall tree.|ว่าวติดอยู่บนต้นไม้สูง
+🪜|Her father uses a ladder to get it back.|พ่อใช้บันไดเอาว่าวลงมา
+?What colour is the kite?|ว่าวสีอะไร|🔴 red|🔵 blue|🟢 green
+?Where does the kite get stuck?|ว่าวติดที่ไหน|🌳 tree|🏠 roof|🌊 water
+?What does her father use?|พ่อใช้อะไร|🪜 ladder|🚲 bicycle|☂️ umbrella
+=P4|🛶|At the Floating Market|ที่ตลาดน้ำ
+🛶|On Sunday we go to the floating market.|วันอาทิตย์เราไปตลาดน้ำ
+🍜|A woman sells noodles from her boat.|แม่ค้าขายก๋วยเตี๋ยวจากเรือ
+🥥|My sister buys coconut ice cream.|น้องสาวซื้อไอศกรีมกะทิ
+📷|We take a photo before going home.|เราถ่ายรูปก่อนกลับบ้าน
+?When do they go?|พวกเขาไปวันไหน|📅 Sunday|📅 Monday|📅 Friday
+?What does the woman sell?|แม่ค้าขายอะไร|🍜 noodles|🍕 pizza|🍞 bread
+?What do they do before going home?|ก่อนกลับบ้านทำอะไร|📷 take a photo|😴 sleep|🏊 swim
+=P4|🐕|The Lost Puppy|ลูกหมาหลงทาง
+🐕|Niran finds a small puppy near school.|นิรันดร์พบลูกหมาตัวเล็กใกล้โรงเรียน
+🌧️|It is raining and the puppy is cold.|ฝนตกและลูกหมาหนาว
+📣|He asks the neighbours about its owner.|เขาถามเพื่อนบ้านหาเจ้าของ
+👵|An old woman thanks him with a big smile.|คุณยายขอบคุณเขาด้วยรอยยิ้มกว้าง
+?Where is the puppy found?|พบลูกหมาที่ไหน|🏫 near school|🏖️ beach|🛒 market
+?What is the weather?|อากาศเป็นอย่างไร|🌧️ rainy|☀️ sunny|❄️ snowy
+?Who is the owner?|ใครเป็นเจ้าของ|👵 an old woman|👮 a police officer|👦 a boy
+=P5|🌱|The School Garden|สวนผักโรงเรียน
+🌱|Our class planted vegetables last month.|เดือนที่แล้วห้องเราปลูกผัก
+💧|We watered them every morning.|เรารดน้ำทุกเช้า
+🐛|Some worms started eating the leaves.|หนอนบางตัวเริ่มกินใบ
+🥬|We removed them by hand and saved our plants.|เราเก็บหนอนออกด้วยมือและรักษาผักไว้ได้
+?When did they plant?|ปลูกเมื่อไร|📆 last month|📆 yesterday|📆 last year
+?What was the problem?|ปัญหาคืออะไร|🐛 worms|🔥 fire|🐘 elephants
+?How did they solve it?|แก้ปัญหาอย่างไร|✋ removed by hand|🧯 used chemicals|✂️ cut all plants
+=P5|🏝️|A Trip to the Island|เที่ยวเกาะ
+⛵|My family travelled to an island by boat.|ครอบครัวของฉันนั่งเรือไปเกาะ
+🐠|We saw colourful fish in the clear water.|เราเห็นปลาหลากสีในน้ำใส
+🗑️|There was some plastic on the beach.|บนชายหาดมีพลาสติกอยู่บ้าง
+🧤|We collected it all before we left.|เราเก็บทั้งหมดก่อนกลับ
+?How did they get there?|ไปอย่างไร|⛵ by boat|✈️ by plane|🚂 by train
+?What did they see?|เห็นอะไร|🐠 colourful fish|🐻 bears|❄️ snow
+?What did they collect?|เก็บอะไร|🗑️ plastic|🐚 only shells|🥥 coconuts
+=P5|📚|The Library Mystery|ปริศนาห้องสมุด
+📚|A storybook was missing from the library.|หนังสือนิทานหายไปจากห้องสมุด
+🔍|Pim looked under every table.|พิมหาใต้โต๊ะทุกตัว
+🐈|She noticed the library cat sitting on a box.|เธอสังเกตเห็นแมวห้องสมุดนั่งบนกล่อง
+📦|The book was inside the box.|หนังสืออยู่ในกล่องนั่นเอง
+?What was missing?|อะไรหายไป|📘 a storybook|✏️ a pencil|🔑 a key
+?Who sat on the box?|ใครนั่งบนกล่อง|🐈 a cat|🐕 a dog|👧 Pim
+?Where was the book?|หนังสืออยู่ที่ไหน|📦 in the box|🪑 on a chair|👜 in a bag
+=P6|🚀|Dreaming of Space|ฝันถึงอวกาศ
+🔭|Kit loved watching the stars through his telescope.|กิตชอบดูดาวผ่านกล้องโทรทรรศน์
+📖|He read many books about planets.|เขาอ่านหนังสือเกี่ยวกับดาวเคราะห์หลายเล่ม
+🧮|Although mathematics was hard, he practised daily.|แม้คณิตศาสตร์จะยาก เขาก็ฝึกทุกวัน
+🧑‍🚀|One day he hopes to become an astronaut.|วันหนึ่งเขาหวังว่าจะได้เป็นนักบินอวกาศ
+?What did Kit use to watch stars?|กิตใช้อะไรดูดาว|🔭 telescope|📷 camera|🔦 torch
+?What was hard for him?|อะไรยากสำหรับเขา|🧮 mathematics|🎨 art|🏃 running
+?What does he want to be?|เขาอยากเป็นอะไร|🧑‍🚀 astronaut|👨‍🍳 cook|👮 police officer
+=P6|🏮|The Loy Krathong Night|คืนลอยกระทง
+🌕|The full moon was bright on Loy Krathong night.|คืนลอยกระทงพระจันทร์เต็มดวงสว่างไสว
+🍃|Grandmother taught us to fold banana leaves.|คุณยายสอนเราพับใบตอง
+🪷|We decorated our krathong with flowers.|เราตกแต่งกระทงด้วยดอกไม้
+🏞️|We floated it gently on the river and made a wish.|เราลอยกระทงลงแม่น้ำเบาๆ แล้วอธิษฐาน
+?What was bright?|อะไรสว่าง|🌕 the full moon|☀️ the sun|💡 a lamp
+?What did they fold?|พวกเขาพับอะไร|🍃 banana leaves|📄 paper|👕 shirts
+?Where did they float it?|ลอยที่ไหน|🏞️ river|🛁 bathtub|🌊 sea
+=P6|🤖|Grandpa and the Computer|คุณตากับคอมพิวเตอร์
+👴|Grandpa had never used a computer before.|คุณตาไม่เคยใช้คอมพิวเตอร์มาก่อน
+👧|Fon patiently showed him how to send a message.|ฝนค่อยๆ สอนวิธีส่งข้อความอย่างใจเย็น
+🔒|She also warned him not to share passwords.|เธอเตือนด้วยว่าอย่าบอกรหัสผ่านใคร
+📨|Now Grandpa writes to his old friends every week.|ตอนนี้คุณตาเขียนหาเพื่อนเก่าทุกสัปดาห์
+?Who taught Grandpa?|ใครสอนคุณตา|👧 Fon|👨 father|👩‍🏫 teacher
+?What should he not share?|อะไรที่ไม่ควรบอกใคร|🔒 passwords|🍚 food|📖 stories
+?How often does he write?|เขาเขียนบ่อยแค่ไหน|📅 every week|📅 every year|📅 never

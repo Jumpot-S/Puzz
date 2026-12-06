@@ -1,0 +1,2542 @@
+[
+ {
+  "id": "s001",
+  "level": "P2",
+  "en": "I am happy.",
+  "th": "ฉันดีใจ",
+  "tiles": {
+   "en": [
+    "I",
+    "am",
+    "happy."
+   ],
+   "th": [
+    "ฉัน",
+    "ดีใจ"
+   ]
+  }
+ },
+ {
+  "id": "s002",
+  "level": "P2",
+  "en": "I like cats.",
+  "th": "ฉันชอบแมว",
+  "tiles": {
+   "en": [
+    "I",
+    "like",
+    "cats."
+   ],
+   "th": [
+    "ฉัน",
+    "ชอบ",
+    "แมว"
+   ]
+  }
+ },
+ {
+  "id": "s003",
+  "level": "P2",
+  "en": "The dog is big.",
+  "th": "หมาตัวใหญ่",
+  "tiles": {
+   "en": [
+    "The",
+    "dog",
+    "is",
+    "big."
+   ],
+   "th": [
+    "หมา",
+    "ตัว",
+    "ใหญ่"
+   ]
+  }
+ },
+ {
+  "id": "s004",
+  "level": "P2",
+  "en": "This is my book.",
+  "th": "นี่คือหนังสือของฉัน",
+  "tiles": {
+   "en": [
+    "This",
+    "is",
+    "my",
+    "book."
+   ],
+   "th": [
+    "นี่",
+    "คือ",
+    "หนังสือ",
+    "ของฉัน"
+   ]
+  }
+ },
+ {
+  "id": "s005",
+  "level": "P2",
+  "en": "I can run.",
+  "th": "ฉันวิ่งได้",
+  "tiles": {
+   "en": [
+    "I",
+    "can",
+    "run."
+   ],
+   "th": [
+    "ฉัน",
+    "วิ่ง",
+    "ได้"
+   ]
+  }
+ },
+ {
+  "id": "s006",
+  "level": "P2",
+  "en": "She is my mother.",
+  "th": "เธอคือแม่ของฉัน",
+  "tiles": {
+   "en": [
+    "She",
+    "is",
+    "my",
+    "mother."
+   ],
+   "th": [
+    "เธอ",
+    "คือ",
+    "แม่",
+    "ของฉัน"
+   ]
+  }
+ },
+ {
+  "id": "s007",
+  "level": "P2",
+  "en": "He is my father.",
+  "th": "เขาคือพ่อของฉัน",
+  "tiles": {
+   "en": [
+    "He",
+    "is",
+    "my",
+    "father."
+   ],
+   "th": [
+    "เขา",
+    "คือ",
+    "พ่อ",
+    "ของฉัน"
+   ]
+  }
+ },
+ {
+  "id": "s008",
+  "level": "P2",
+  "en": "The sun is hot.",
+  "th": "แดดร้อน",
+  "tiles": {
+   "en": [
+    "The",
+    "sun",
+    "is",
+    "hot."
+   ],
+   "th": [
+    "แดด",
+    "ร้อน"
+   ]
+  }
+ },
+ {
+  "id": "s009",
+  "level": "P2",
+  "en": "I drink milk.",
+  "th": "ฉันดื่มนม",
+  "tiles": {
+   "en": [
+    "I",
+    "drink",
+    "milk."
+   ],
+   "th": [
+    "ฉัน",
+    "ดื่ม",
+    "นม"
+   ]
+  }
+ },
+ {
+  "id": "s010",
+  "level": "P2",
+  "en": "I eat rice.",
+  "th": "ฉันกินข้าว",
+  "tiles": {
+   "en": [
+    "I",
+    "eat",
+    "rice."
+   ],
+   "th": [
+    "ฉัน",
+    "กิน",
+    "ข้าว"
+   ]
+  }
+ },
+ {
+  "id": "s011",
+  "level": "P2",
+  "en": "The fish can swim.",
+  "th": "ปลาว่ายน้ำได้",
+  "tiles": {
+   "en": [
+    "The",
+    "fish",
+    "can",
+    "swim."
+   ],
+   "th": [
+    "ปลา",
+    "ว่ายน้ำ",
+    "ได้"
+   ]
+  }
+ },
+ {
+  "id": "s012",
+  "level": "P2",
+  "en": "The bird can fly.",
+  "th": "นกบินได้",
+  "tiles": {
+   "en": [
+    "The",
+    "bird",
+    "can",
+    "fly."
+   ],
+   "th": [
+    "นก",
+    "บิน",
+    "ได้"
+   ]
+  }
+ },
+ {
+  "id": "s013",
+  "level": "P2",
+  "en": "I see a red car.",
+  "th": "ฉันเห็นรถสีแดง",
+  "tiles": {
+   "en": [
+    "I",
+    "see",
+    "a",
+    "red",
+    "car."
+   ],
+   "th": [
+    "ฉัน",
+    "เห็น",
+    "รถ",
+    "สีแดง"
+   ]
+  }
+ },
+ {
+  "id": "s014",
+  "level": "P2",
+  "en": "The cat is on the bed.",
+  "th": "แมวอยู่บนเตียง",
+  "tiles": {
+   "en": [
+    "The",
+    "cat",
+    "is",
+    "on",
+    "the",
+    "bed."
+   ],
+   "th": [
+    "แมว",
+    "อยู่",
+    "บน",
+    "เตียง"
+   ]
+  }
+ },
+ {
+  "id": "s015",
+  "level": "P2",
+  "en": "It is a yellow banana.",
+  "th": "มันคือกล้วยสีเหลือง",
+  "tiles": {
+   "en": [
+    "It",
+    "is",
+    "a",
+    "yellow",
+    "banana."
+   ],
+   "th": [
+    "มัน",
+    "คือ",
+    "กล้วย",
+    "สีเหลือง"
+   ]
+  }
+ },
+ {
+  "id": "s016",
+  "level": "P2",
+  "en": "I love my family.",
+  "th": "ฉันรักครอบครัวของฉัน",
+  "tiles": {
+   "en": [
+    "I",
+    "love",
+    "my",
+    "family."
+   ],
+   "th": [
+    "ฉัน",
+    "รัก",
+    "ครอบครัว",
+    "ของฉัน"
+   ]
+  }
+ },
+ {
+  "id": "s017",
+  "level": "P2",
+  "en": "Stand up, please.",
+  "th": "กรุณายืนขึ้น",
+  "tiles": {
+   "en": [
+    "Stand",
+    "up,",
+    "please."
+   ],
+   "th": [
+    "กรุณา",
+    "ยืน",
+    "ขึ้น"
+   ]
+  }
+ },
+ {
+  "id": "s018",
+  "level": "P2",
+  "en": "Sit down, please.",
+  "th": "กรุณานั่งลง",
+  "tiles": {
+   "en": [
+    "Sit",
+    "down,",
+    "please."
+   ],
+   "th": [
+    "กรุณา",
+    "นั่ง",
+    "ลง"
+   ]
+  }
+ },
+ {
+  "id": "s019",
+  "level": "P2",
+  "en": "Open your book.",
+  "th": "เปิดหนังสือของเธอ",
+  "tiles": {
+   "en": [
+    "Open",
+    "your",
+    "book."
+   ],
+   "th": [
+    "เปิด",
+    "หนังสือ",
+    "ของเธอ"
+   ]
+  }
+ },
+ {
+  "id": "s020",
+  "level": "P2",
+  "en": "Close the door.",
+  "th": "ปิดประตู",
+  "tiles": {
+   "en": [
+    "Close",
+    "the",
+    "door."
+   ],
+   "th": [
+    "ปิด",
+    "ประตู"
+   ]
+  }
+ },
+ {
+  "id": "s021",
+  "level": "P2",
+  "en": "My bag is blue.",
+  "th": "กระเป๋าของฉันสีน้ำเงิน",
+  "tiles": {
+   "en": [
+    "My",
+    "bag",
+    "is",
+    "blue."
+   ],
+   "th": [
+    "กระเป๋า",
+    "ของฉัน",
+    "สีน้ำเงิน"
+   ]
+  }
+ },
+ {
+  "id": "s022",
+  "level": "P2",
+  "en": "The egg is white.",
+  "th": "ไข่สีขาว",
+  "tiles": {
+   "en": [
+    "The",
+    "egg",
+    "is",
+    "white."
+   ],
+   "th": [
+    "ไข่",
+    "สีขาว"
+   ]
+  }
+ },
+ {
+  "id": "s023",
+  "level": "P2",
+  "en": "I have two hands.",
+  "th": "ฉันมีมือสองข้าง",
+  "tiles": {
+   "en": [
+    "I",
+    "have",
+    "two",
+    "hands."
+   ],
+   "th": [
+    "ฉัน",
+    "มี",
+    "มือ",
+    "สองข้าง"
+   ]
+  }
+ },
+ {
+  "id": "s024",
+  "level": "P2",
+  "en": "The baby can sleep.",
+  "th": "ทารกนอนหลับได้",
+  "tiles": {
+   "en": [
+    "The",
+    "baby",
+    "can",
+    "sleep."
+   ],
+   "th": [
+    "ทารก",
+    "นอน",
+    "หลับ",
+    "ได้"
+   ]
+  }
+ },
+ {
+  "id": "s025",
+  "level": "P2",
+  "en": "We go to school.",
+  "th": "เราไปโรงเรียน",
+  "tiles": {
+   "en": [
+    "We",
+    "go",
+    "to",
+    "school."
+   ],
+   "th": [
+    "เรา",
+    "ไป",
+    "โรงเรียน"
+   ]
+  }
+ },
+ {
+  "id": "s026",
+  "level": "P2",
+  "en": "I wash my face.",
+  "th": "ฉันล้างหน้า",
+  "tiles": {
+   "en": [
+    "I",
+    "wash",
+    "my",
+    "face."
+   ],
+   "th": [
+    "ฉัน",
+    "ล้าง",
+    "หน้า"
+   ]
+  }
+ },
+ {
+  "id": "s027",
+  "level": "P2",
+  "en": "The elephant is big.",
+  "th": "ช้างตัวใหญ่",
+  "tiles": {
+   "en": [
+    "The",
+    "elephant",
+    "is",
+    "big."
+   ],
+   "th": [
+    "ช้าง",
+    "ตัว",
+    "ใหญ่"
+   ]
+  }
+ },
+ {
+  "id": "s028",
+  "level": "P2",
+  "en": "The ant is small.",
+  "th": "มดตัวเล็ก",
+  "tiles": {
+   "en": [
+    "The",
+    "ant",
+    "is",
+    "small."
+   ],
+   "th": [
+    "มด",
+    "ตัว",
+    "เล็ก"
+   ]
+  }
+ },
+ {
+  "id": "s029",
+  "level": "P2",
+  "en": "I like mangoes.",
+  "th": "ฉันชอบมะม่วง",
+  "tiles": {
+   "en": [
+    "I",
+    "like",
+    "mangoes."
+   ],
+   "th": [
+    "ฉัน",
+    "ชอบ",
+    "มะม่วง"
+   ]
+  }
+ },
+ {
+  "id": "s030",
+  "level": "P2",
+  "en": "Good morning, teacher.",
+  "th": "สวัสดีตอนเช้าคุณครู",
+  "tiles": {
+   "en": [
+    "Good",
+    "morning,",
+    "teacher."
+   ],
+   "th": [
+    "สวัสดี",
+    "ตอนเช้า",
+    "คุณครู"
+   ]
+  }
+ },
+ {
+  "id": "s031",
+  "level": "P3",
+  "en": "What is your name?",
+  "th": "เธอชื่ออะไร",
+  "tiles": {
+   "en": [
+    "What",
+    "is",
+    "your",
+    "name?"
+   ],
+   "th": [
+    "เธอ",
+    "ชื่อ",
+    "อะไร"
+   ]
+  }
+ },
+ {
+  "id": "s032",
+  "level": "P3",
+  "en": "I am nine years old.",
+  "th": "ฉันอายุเก้าขวบ",
+  "tiles": {
+   "en": [
+    "I",
+    "am",
+    "nine",
+    "years",
+    "old."
+   ],
+   "th": [
+    "ฉัน",
+    "อายุ",
+    "เก้า",
+    "ขวบ"
+   ]
+  }
+ },
+ {
+  "id": "s033",
+  "level": "P3",
+  "en": "I get up at six.",
+  "th": "ฉันตื่นนอนตอนหกโมง",
+  "tiles": {
+   "en": [
+    "I",
+    "get",
+    "up",
+    "at",
+    "six."
+   ],
+   "th": [
+    "ฉัน",
+    "ตื่นนอน",
+    "ตอน",
+    "หกโมง"
+   ]
+  }
+ },
+ {
+  "id": "s034",
+  "level": "P3",
+  "en": "I brush my teeth every day.",
+  "th": "ฉันแปรงฟันทุกวัน",
+  "tiles": {
+   "en": [
+    "I",
+    "brush",
+    "my",
+    "teeth",
+    "every",
+    "day."
+   ],
+   "th": [
+    "ฉัน",
+    "แปรงฟัน",
+    "ทุก",
+    "วัน"
+   ]
+  }
+ },
+ {
+  "id": "s035",
+  "level": "P3",
+  "en": "My school is near the temple.",
+  "th": "โรงเรียนของฉันอยู่ใกล้วัด",
+  "tiles": {
+   "en": [
+    "My",
+    "school",
+    "is",
+    "near",
+    "the",
+    "temple."
+   ],
+   "th": [
+    "โรงเรียน",
+    "ของฉัน",
+    "อยู่",
+    "ใกล้",
+    "วัด"
+   ]
+  }
+ },
+ {
+  "id": "s036",
+  "level": "P3",
+  "en": "She reads a book in the library.",
+  "th": "เธออ่านหนังสือในห้องสมุด",
+  "tiles": {
+   "en": [
+    "She",
+    "reads",
+    "a",
+    "book",
+    "in",
+    "the",
+    "library."
+   ],
+   "th": [
+    "เธอ",
+    "อ่าน",
+    "หนังสือ",
+    "ใน",
+    "ห้องสมุด"
+   ]
+  }
+ },
+ {
+  "id": "s037",
+  "level": "P3",
+  "en": "We play football after school.",
+  "th": "เราเล่นฟุตบอลหลังเลิกเรียน",
+  "tiles": {
+   "en": [
+    "We",
+    "play",
+    "football",
+    "after",
+    "school."
+   ],
+   "th": [
+    "เรา",
+    "เล่น",
+    "ฟุตบอล",
+    "หลัง",
+    "เลิกเรียน"
+   ]
+  }
+ },
+ {
+  "id": "s038",
+  "level": "P3",
+  "en": "My mother cooks in the kitchen.",
+  "th": "แม่ทำอาหารในครัว",
+  "tiles": {
+   "en": [
+    "My",
+    "mother",
+    "cooks",
+    "in",
+    "the",
+    "kitchen."
+   ],
+   "th": [
+    "แม่",
+    "ทำอาหาร",
+    "ใน",
+    "ครัว"
+   ]
+  }
+ },
+ {
+  "id": "s039",
+  "level": "P3",
+  "en": "The children are playing in the park.",
+  "th": "เด็กๆกำลังเล่นในสวน",
+  "tiles": {
+   "en": [
+    "The",
+    "children",
+    "are",
+    "playing",
+    "in",
+    "the",
+    "park."
+   ],
+   "th": [
+    "เด็ก",
+    "ๆ",
+    "กำลัง",
+    "เล่น",
+    "ใน",
+    "สวน"
+   ]
+  }
+ },
+ {
+  "id": "s040",
+  "level": "P3",
+  "en": "I help my father wash the car.",
+  "th": "ฉันช่วยพ่อล้างรถ",
+  "tiles": {
+   "en": [
+    "I",
+    "help",
+    "my",
+    "father",
+    "wash",
+    "the",
+    "car."
+   ],
+   "th": [
+    "ฉัน",
+    "ช่วย",
+    "พ่อ",
+    "ล้าง",
+    "รถ"
+   ]
+  }
+ },
+ {
+  "id": "s041",
+  "level": "P3",
+  "en": "It is raining today.",
+  "th": "วันนี้ฝนตก",
+  "tiles": {
+   "en": [
+    "It",
+    "is",
+    "raining",
+    "today."
+   ],
+   "th": [
+    "วันนี้",
+    "ฝน",
+    "ตก"
+   ]
+  }
+ },
+ {
+  "id": "s042",
+  "level": "P3",
+  "en": "Can I borrow your pencil?",
+  "th": "ขอยืมดินสอได้ไหม",
+  "tiles": {
+   "en": [
+    "Can",
+    "I",
+    "borrow",
+    "your",
+    "pencil?"
+   ],
+   "th": [
+    "ขอ",
+    "ยืม",
+    "ดินสอ",
+    "ได้ไหม"
+   ]
+  }
+ },
+ {
+  "id": "s043",
+  "level": "P3",
+  "en": "The market opens in the morning.",
+  "th": "ตลาดเปิดในตอนเช้า",
+  "tiles": {
+   "en": [
+    "The",
+    "market",
+    "opens",
+    "in",
+    "the",
+    "morning."
+   ],
+   "th": [
+    "ตลาด",
+    "เปิด",
+    "ใน",
+    "ตอนเช้า"
+   ]
+  }
+ },
+ {
+  "id": "s044",
+  "level": "P3",
+  "en": "I would like some water.",
+  "th": "ฉันขอน้ำหน่อย",
+  "tiles": {
+   "en": [
+    "I",
+    "would",
+    "like",
+    "some",
+    "water."
+   ],
+   "th": [
+    "ฉัน",
+    "ขอ",
+    "น้ำ",
+    "หน่อย"
+   ]
+  }
+ },
+ {
+  "id": "s045",
+  "level": "P3",
+  "en": "The rabbit eats a carrot.",
+  "th": "กระต่ายกินแครอต",
+  "tiles": {
+   "en": [
+    "The",
+    "rabbit",
+    "eats",
+    "a",
+    "carrot."
+   ],
+   "th": [
+    "กระต่าย",
+    "กิน",
+    "แครอต"
+   ]
+  }
+ },
+ {
+  "id": "s046",
+  "level": "P3",
+  "en": "Today is Monday.",
+  "th": "วันนี้เป็นวันจันทร์",
+  "tiles": {
+   "en": [
+    "Today",
+    "is",
+    "Monday."
+   ],
+   "th": [
+    "วันนี้",
+    "เป็น",
+    "วันจันทร์"
+   ]
+  }
+ },
+ {
+  "id": "s047",
+  "level": "P3",
+  "en": "My favourite colour is green.",
+  "th": "สีที่ฉันชอบคือสีเขียว",
+  "tiles": {
+   "en": [
+    "My",
+    "favourite",
+    "colour",
+    "is",
+    "green."
+   ],
+   "th": [
+    "สี",
+    "ที่ฉันชอบ",
+    "คือ",
+    "สีเขียว"
+   ]
+  }
+ },
+ {
+  "id": "s048",
+  "level": "P3",
+  "en": "The frog jumps into the water.",
+  "th": "กบกระโดดลงน้ำ",
+  "tiles": {
+   "en": [
+    "The",
+    "frog",
+    "jumps",
+    "into",
+    "the",
+    "water."
+   ],
+   "th": [
+    "กบ",
+    "กระโดด",
+    "ลง",
+    "น้ำ"
+   ]
+  }
+ },
+ {
+  "id": "s049",
+  "level": "P3",
+  "en": "He rides a bicycle to school.",
+  "th": "เขาขี่จักรยานไปโรงเรียน",
+  "tiles": {
+   "en": [
+    "He",
+    "rides",
+    "a",
+    "bicycle",
+    "to",
+    "school."
+   ],
+   "th": [
+    "เขา",
+    "ขี่",
+    "จักรยาน",
+    "ไป",
+    "โรงเรียน"
+   ]
+  }
+ },
+ {
+  "id": "s050",
+  "level": "P3",
+  "en": "Please line up here.",
+  "th": "กรุณาเข้าแถวตรงนี้",
+  "tiles": {
+   "en": [
+    "Please",
+    "line",
+    "up",
+    "here."
+   ],
+   "th": [
+    "กรุณา",
+    "เข้าแถว",
+    "ตรงนี้"
+   ]
+  }
+ },
+ {
+  "id": "s051",
+  "level": "P3",
+  "en": "I have a sore throat.",
+  "th": "ฉันเจ็บคอ",
+  "tiles": {
+   "en": [
+    "I",
+    "have",
+    "a",
+    "sore",
+    "throat."
+   ],
+   "th": [
+    "ฉัน",
+    "เจ็บ",
+    "คอ"
+   ]
+  }
+ },
+ {
+  "id": "s052",
+  "level": "P3",
+  "en": "We sing a song together.",
+  "th": "เราร้องเพลงด้วยกัน",
+  "tiles": {
+   "en": [
+    "We",
+    "sing",
+    "a",
+    "song",
+    "together."
+   ],
+   "th": [
+    "เรา",
+    "ร้องเพลง",
+    "ด้วยกัน"
+   ]
+  }
+ },
+ {
+  "id": "s053",
+  "level": "P3",
+  "en": "The moon shines at night.",
+  "th": "ดวงจันทร์ส่องแสงตอนกลางคืน",
+  "tiles": {
+   "en": [
+    "The",
+    "moon",
+    "shines",
+    "at",
+    "night."
+   ],
+   "th": [
+    "ดวงจันทร์",
+    "ส่องแสง",
+    "ตอน",
+    "กลางคืน"
+   ]
+  }
+ },
+ {
+  "id": "s054",
+  "level": "P3",
+  "en": "My grandmother grows flowers.",
+  "th": "คุณยายปลูกดอกไม้",
+  "tiles": {
+   "en": [
+    "My",
+    "grandmother",
+    "grows",
+    "flowers."
+   ],
+   "th": [
+    "คุณยาย",
+    "ปลูก",
+    "ดอกไม้"
+   ]
+  }
+ },
+ {
+  "id": "s055",
+  "level": "P3",
+  "en": "The students wai the teacher.",
+  "th": "นักเรียนไหว้คุณครู",
+  "tiles": {
+   "en": [
+    "The",
+    "students",
+    "wai",
+    "the",
+    "teacher."
+   ],
+   "th": [
+    "นักเรียน",
+    "ไหว้",
+    "คุณครู"
+   ]
+  }
+ },
+ {
+  "id": "s056",
+  "level": "P3",
+  "en": "I put my shoes under the chair.",
+  "th": "ฉันวางรองเท้าไว้ใต้เก้าอี้",
+  "tiles": {
+   "en": [
+    "I",
+    "put",
+    "my",
+    "shoes",
+    "under",
+    "the",
+    "chair."
+   ],
+   "th": [
+    "ฉัน",
+    "วาง",
+    "รองเท้า",
+    "ไว้",
+    "ใต้",
+    "เก้าอี้"
+   ]
+  }
+ },
+ {
+  "id": "s057",
+  "level": "P3",
+  "en": "The soup is very hot.",
+  "th": "แกงร้อนมาก",
+  "tiles": {
+   "en": [
+    "The",
+    "soup",
+    "is",
+    "very",
+    "hot."
+   ],
+   "th": [
+    "แกง",
+    "ร้อน",
+    "มาก"
+   ]
+  }
+ },
+ {
+  "id": "s058",
+  "level": "P3",
+  "en": "There are five apples.",
+  "th": "มีแอปเปิลห้าผล",
+  "tiles": {
+   "en": [
+    "There",
+    "are",
+    "five",
+    "apples."
+   ],
+   "th": [
+    "มี",
+    "แอปเปิล",
+    "ห้า",
+    "ผล"
+   ]
+  }
+ },
+ {
+  "id": "s059",
+  "level": "P3",
+  "en": "Where is the toilet?",
+  "th": "ห้องน้ำอยู่ที่ไหน",
+  "tiles": {
+   "en": [
+    "Where",
+    "is",
+    "the",
+    "toilet?"
+   ],
+   "th": [
+    "ห้องน้ำ",
+    "อยู่",
+    "ที่ไหน"
+   ]
+  }
+ },
+ {
+  "id": "s060",
+  "level": "P3",
+  "en": "Thank you for your help.",
+  "th": "ขอบคุณที่ช่วยเหลือ",
+  "tiles": {
+   "en": [
+    "Thank",
+    "you",
+    "for",
+    "your",
+    "help."
+   ],
+   "th": [
+    "ขอบคุณ",
+    "ที่",
+    "ช่วยเหลือ"
+   ]
+  }
+ },
+ {
+  "id": "s061",
+  "level": "P4",
+  "en": "I usually walk to school with my friends.",
+  "th": "ปกติฉันเดินไปโรงเรียนกับเพื่อน",
+  "tiles": {
+   "en": [
+    "I",
+    "usually",
+    "walk",
+    "to",
+    "school",
+    "with",
+    "my",
+    "friends."
+   ],
+   "th": [
+    "ปกติ",
+    "ฉัน",
+    "เดิน",
+    "ไป",
+    "โรงเรียน",
+    "กับ",
+    "เพื่อน"
+   ]
+  }
+ },
+ {
+  "id": "s062",
+  "level": "P4",
+  "en": "The post office is next to the bank.",
+  "th": "ไปรษณีย์อยู่ติดกับธนาคาร",
+  "tiles": {
+   "en": [
+    "The",
+    "post",
+    "office",
+    "is",
+    "next",
+    "to",
+    "the",
+    "bank."
+   ],
+   "th": [
+    "ไปรษณีย์",
+    "อยู่",
+    "ติดกับ",
+    "ธนาคาร"
+   ]
+  }
+ },
+ {
+  "id": "s063",
+  "level": "P4",
+  "en": "What time does the train leave?",
+  "th": "รถไฟออกกี่โมง",
+  "tiles": {
+   "en": [
+    "What",
+    "time",
+    "does",
+    "the",
+    "train",
+    "leave?"
+   ],
+   "th": [
+    "รถไฟ",
+    "ออก",
+    "กี่โมง"
+   ]
+  }
+ },
+ {
+  "id": "s064",
+  "level": "P4",
+  "en": "She finishes her homework before dinner.",
+  "th": "เธอทำการบ้านเสร็จก่อนอาหารเย็น",
+  "tiles": {
+   "en": [
+    "She",
+    "finishes",
+    "her",
+    "homework",
+    "before",
+    "dinner."
+   ],
+   "th": [
+    "เธอ",
+    "ทำการบ้าน",
+    "เสร็จ",
+    "ก่อน",
+    "อาหารเย็น"
+   ]
+  }
+ },
+ {
+  "id": "s065",
+  "level": "P4",
+  "en": "Turn left at the traffic light.",
+  "th": "เลี้ยวซ้ายที่ไฟจราจร",
+  "tiles": {
+   "en": [
+    "Turn",
+    "left",
+    "at",
+    "the",
+    "traffic",
+    "light."
+   ],
+   "th": [
+    "เลี้ยวซ้าย",
+    "ที่",
+    "ไฟจราจร"
+   ]
+  }
+ },
+ {
+  "id": "s066",
+  "level": "P4",
+  "en": "We should drink clean water.",
+  "th": "เราควรดื่มน้ำสะอาด",
+  "tiles": {
+   "en": [
+    "We",
+    "should",
+    "drink",
+    "clean",
+    "water."
+   ],
+   "th": [
+    "เรา",
+    "ควร",
+    "ดื่ม",
+    "น้ำสะอาด"
+   ]
+  }
+ },
+ {
+  "id": "s067",
+  "level": "P4",
+  "en": "My brother wants to be a pilot.",
+  "th": "พี่ชายอยากเป็นนักบิน",
+  "tiles": {
+   "en": [
+    "My",
+    "brother",
+    "wants",
+    "to",
+    "be",
+    "a",
+    "pilot."
+   ],
+   "th": [
+    "พี่ชาย",
+    "อยาก",
+    "เป็น",
+    "นักบิน"
+   ]
+  }
+ },
+ {
+  "id": "s068",
+  "level": "P4",
+  "en": "The farmer works in the rice field.",
+  "th": "ชาวนาทำงานในทุ่งนา",
+  "tiles": {
+   "en": [
+    "The",
+    "farmer",
+    "works",
+    "in",
+    "the",
+    "rice",
+    "field."
+   ],
+   "th": [
+    "ชาวนา",
+    "ทำงาน",
+    "ใน",
+    "ทุ่งนา"
+   ]
+  }
+ },
+ {
+  "id": "s069",
+  "level": "P4",
+  "en": "How much is this shirt?",
+  "th": "เสื้อตัวนี้ราคาเท่าไร",
+  "tiles": {
+   "en": [
+    "How",
+    "much",
+    "is",
+    "this",
+    "shirt?"
+   ],
+   "th": [
+    "เสื้อ",
+    "ตัวนี้",
+    "ราคา",
+    "เท่าไร"
+   ]
+  }
+ },
+ {
+  "id": "s070",
+  "level": "P4",
+  "en": "I am going to visit my uncle.",
+  "th": "ฉันจะไปเยี่ยมลุง",
+  "tiles": {
+   "en": [
+    "I",
+    "am",
+    "going",
+    "to",
+    "visit",
+    "my",
+    "uncle."
+   ],
+   "th": [
+    "ฉัน",
+    "จะ",
+    "ไป",
+    "เยี่ยม",
+    "ลุง"
+   ]
+  }
+ },
+ {
+  "id": "s071",
+  "level": "P4",
+  "en": "Always look both ways before crossing.",
+  "th": "มองซ้ายขวาทุกครั้งก่อนข้ามถนน",
+  "tiles": {
+   "en": [
+    "Always",
+    "look",
+    "both",
+    "ways",
+    "before",
+    "crossing."
+   ],
+   "th": [
+    "มองซ้ายขวา",
+    "ทุกครั้ง",
+    "ก่อน",
+    "ข้ามถนน"
+   ]
+  }
+ },
+ {
+  "id": "s072",
+  "level": "P4",
+  "en": "The museum is closed on Monday.",
+  "th": "พิพิธภัณฑ์ปิดในวันจันทร์",
+  "tiles": {
+   "en": [
+    "The",
+    "museum",
+    "is",
+    "closed",
+    "on",
+    "Monday."
+   ],
+   "th": [
+    "พิพิธภัณฑ์",
+    "ปิด",
+    "ใน",
+    "วันจันทร์"
+   ]
+  }
+ },
+ {
+  "id": "s073",
+  "level": "P4",
+  "en": "Butterflies like bright flowers.",
+  "th": "ผีเสื้อชอบดอกไม้สีสด",
+  "tiles": {
+   "en": [
+    "Butterflies",
+    "like",
+    "bright",
+    "flowers."
+   ],
+   "th": [
+    "ผีเสื้อ",
+    "ชอบ",
+    "ดอกไม้",
+    "สีสด"
+   ]
+  }
+ },
+ {
+  "id": "s074",
+  "level": "P4",
+  "en": "We celebrate Songkran in April.",
+  "th": "เราฉลองสงกรานต์ในเดือนเมษายน",
+  "tiles": {
+   "en": [
+    "We",
+    "celebrate",
+    "Songkran",
+    "in",
+    "April."
+   ],
+   "th": [
+    "เรา",
+    "ฉลอง",
+    "สงกรานต์",
+    "ใน",
+    "เดือนเมษายน"
+   ]
+  }
+ },
+ {
+  "id": "s075",
+  "level": "P4",
+  "en": "Please speak a little more slowly.",
+  "th": "กรุณาพูดช้าลงอีกนิด",
+  "tiles": {
+   "en": [
+    "Please",
+    "speak",
+    "a",
+    "little",
+    "more",
+    "slowly."
+   ],
+   "th": [
+    "กรุณา",
+    "พูด",
+    "ช้าลง",
+    "อีกนิด"
+   ]
+  }
+ },
+ {
+  "id": "s076",
+  "level": "P4",
+  "en": "He feels tired after running.",
+  "th": "เขารู้สึกเหนื่อยหลังจากวิ่ง",
+  "tiles": {
+   "en": [
+    "He",
+    "feels",
+    "tired",
+    "after",
+    "running."
+   ],
+   "th": [
+    "เขา",
+    "รู้สึก",
+    "เหนื่อย",
+    "หลังจาก",
+    "วิ่ง"
+   ]
+  }
+ },
+ {
+  "id": "s077",
+  "level": "P4",
+  "en": "The library has many storybooks.",
+  "th": "ห้องสมุดมีหนังสือนิทานมากมาย",
+  "tiles": {
+   "en": [
+    "The",
+    "library",
+    "has",
+    "many",
+    "storybooks."
+   ],
+   "th": [
+    "ห้องสมุด",
+    "มี",
+    "หนังสือนิทาน",
+    "มากมาย"
+   ]
+  }
+ },
+ {
+  "id": "s078",
+  "level": "P4",
+  "en": "I feed my dog twice a day.",
+  "th": "ฉันให้อาหารหมาวันละสองครั้ง",
+  "tiles": {
+   "en": [
+    "I",
+    "feed",
+    "my",
+    "dog",
+    "twice",
+    "a",
+    "day."
+   ],
+   "th": [
+    "ฉัน",
+    "ให้อาหาร",
+    "หมา",
+    "วันละ",
+    "สองครั้ง"
+   ]
+  }
+ },
+ {
+  "id": "s079",
+  "level": "P4",
+  "en": "Our team won the game yesterday.",
+  "th": "เมื่อวานทีมของเราชนะการแข่งขัน",
+  "tiles": {
+   "en": [
+    "Our",
+    "team",
+    "won",
+    "the",
+    "game",
+    "yesterday."
+   ],
+   "th": [
+    "เมื่อวาน",
+    "ทีมของเรา",
+    "ชนะ",
+    "การแข่งขัน"
+   ]
+  }
+ },
+ {
+  "id": "s080",
+  "level": "P4",
+  "en": "Don't forget your umbrella.",
+  "th": "อย่าลืมร่มของเธอ",
+  "tiles": {
+   "en": [
+    "Don't",
+    "forget",
+    "your",
+    "umbrella."
+   ],
+   "th": [
+    "อย่า",
+    "ลืม",
+    "ร่ม",
+    "ของเธอ"
+   ]
+  }
+ },
+ {
+  "id": "s081",
+  "level": "P4",
+  "en": "The doctor told me to rest.",
+  "th": "หมอบอกให้ฉันพักผ่อน",
+  "tiles": {
+   "en": [
+    "The",
+    "doctor",
+    "told",
+    "me",
+    "to",
+    "rest."
+   ],
+   "th": [
+    "หมอ",
+    "บอก",
+    "ให้ฉัน",
+    "พักผ่อน"
+   ]
+  }
+ },
+ {
+  "id": "s082",
+  "level": "P4",
+  "en": "There is a bridge over the river.",
+  "th": "มีสะพานข้ามแม่น้ำ",
+  "tiles": {
+   "en": [
+    "There",
+    "is",
+    "a",
+    "bridge",
+    "over",
+    "the",
+    "river."
+   ],
+   "th": [
+    "มี",
+    "สะพาน",
+    "ข้าม",
+    "แม่น้ำ"
+   ]
+  }
+ },
+ {
+  "id": "s083",
+  "level": "P4",
+  "en": "She can play the piano well.",
+  "th": "เธอเล่นเปียโนเก่ง",
+  "tiles": {
+   "en": [
+    "She",
+    "can",
+    "play",
+    "the",
+    "piano",
+    "well."
+   ],
+   "th": [
+    "เธอ",
+    "เล่น",
+    "เปียโน",
+    "เก่ง"
+   ]
+  }
+ },
+ {
+  "id": "s084",
+  "level": "P4",
+  "en": "May I go out, please?",
+  "th": "ขออนุญาตออกไปข้างนอกได้ไหม",
+  "tiles": {
+   "en": [
+    "May",
+    "I",
+    "go",
+    "out,",
+    "please?"
+   ],
+   "th": [
+    "ขออนุญาต",
+    "ออกไป",
+    "ข้างนอก",
+    "ได้ไหม"
+   ]
+  }
+ },
+ {
+  "id": "s085",
+  "level": "P4",
+  "en": "We planted a tree at school.",
+  "th": "เราปลูกต้นไม้ที่โรงเรียน",
+  "tiles": {
+   "en": [
+    "We",
+    "planted",
+    "a",
+    "tree",
+    "at",
+    "school."
+   ],
+   "th": [
+    "เรา",
+    "ปลูก",
+    "ต้นไม้",
+    "ที่",
+    "โรงเรียน"
+   ]
+  }
+ },
+ {
+  "id": "s086",
+  "level": "P4",
+  "en": "The shop sells fresh fruit.",
+  "th": "ร้านค้าขายผลไม้สด",
+  "tiles": {
+   "en": [
+    "The",
+    "shop",
+    "sells",
+    "fresh",
+    "fruit."
+   ],
+   "th": [
+    "ร้านค้า",
+    "ขาย",
+    "ผลไม้สด"
+   ]
+  }
+ },
+ {
+  "id": "s087",
+  "level": "P4",
+  "en": "My birthday is in December.",
+  "th": "วันเกิดของฉันอยู่ในเดือนธันวาคม",
+  "tiles": {
+   "en": [
+    "My",
+    "birthday",
+    "is",
+    "in",
+    "December."
+   ],
+   "th": [
+    "วันเกิด",
+    "ของฉัน",
+    "อยู่ใน",
+    "เดือนธันวาคม"
+   ]
+  }
+ },
+ {
+  "id": "s088",
+  "level": "P4",
+  "en": "It takes ten minutes by bus.",
+  "th": "นั่งรถเมล์ใช้เวลาสิบนาที",
+  "tiles": {
+   "en": [
+    "It",
+    "takes",
+    "ten",
+    "minutes",
+    "by",
+    "bus."
+   ],
+   "th": [
+    "นั่งรถเมล์",
+    "ใช้เวลา",
+    "สิบนาที"
+   ]
+  }
+ },
+ {
+  "id": "s089",
+  "level": "P4",
+  "en": "Elephants use their trunks to drink.",
+  "th": "ช้างใช้งวงดื่มน้ำ",
+  "tiles": {
+   "en": [
+    "Elephants",
+    "use",
+    "their",
+    "trunks",
+    "to",
+    "drink."
+   ],
+   "th": [
+    "ช้าง",
+    "ใช้",
+    "งวง",
+    "ดื่มน้ำ"
+   ]
+  }
+ },
+ {
+  "id": "s090",
+  "level": "P4",
+  "en": "I wear a helmet when I ride.",
+  "th": "ฉันสวมหมวกกันน็อกเวลาขี่รถ",
+  "tiles": {
+   "en": [
+    "I",
+    "wear",
+    "a",
+    "helmet",
+    "when",
+    "I",
+    "ride."
+   ],
+   "th": [
+    "ฉัน",
+    "สวม",
+    "หมวกกันน็อก",
+    "เวลา",
+    "ขี่รถ"
+   ]
+  }
+ },
+ {
+  "id": "s091",
+  "level": "P5",
+  "en": "Last weekend we visited the floating market.",
+  "th": "สุดสัปดาห์ที่แล้วเราไปเที่ยวตลาดน้ำ",
+  "tiles": {
+   "en": [
+    "Last",
+    "weekend",
+    "we",
+    "visited",
+    "the",
+    "floating",
+    "market."
+   ],
+   "th": [
+    "สุดสัปดาห์ที่แล้ว",
+    "เรา",
+    "ไปเที่ยว",
+    "ตลาดน้ำ"
+   ]
+  }
+ },
+ {
+  "id": "s092",
+  "level": "P5",
+  "en": "I saw a beautiful rainbow after the rain.",
+  "th": "ฉันเห็นรุ้งสวยหลังฝนตก",
+  "tiles": {
+   "en": [
+    "I",
+    "saw",
+    "a",
+    "beautiful",
+    "rainbow",
+    "after",
+    "the",
+    "rain."
+   ],
+   "th": [
+    "ฉัน",
+    "เห็น",
+    "รุ้ง",
+    "สวย",
+    "หลังฝนตก"
+   ]
+  }
+ },
+ {
+  "id": "s093",
+  "level": "P5",
+  "en": "The students cleaned the classroom yesterday.",
+  "th": "เมื่อวานนักเรียนทำความสะอาดห้องเรียน",
+  "tiles": {
+   "en": [
+    "The",
+    "students",
+    "cleaned",
+    "the",
+    "classroom",
+    "yesterday."
+   ],
+   "th": [
+    "เมื่อวาน",
+    "นักเรียน",
+    "ทำความสะอาด",
+    "ห้องเรียน"
+   ]
+  }
+ },
+ {
+  "id": "s094",
+  "level": "P5",
+  "en": "If it rains, we will stay inside.",
+  "th": "ถ้าฝนตกเราจะอยู่ในบ้าน",
+  "tiles": {
+   "en": [
+    "If",
+    "it",
+    "rains,",
+    "we",
+    "will",
+    "stay",
+    "inside."
+   ],
+   "th": [
+    "ถ้า",
+    "ฝนตก",
+    "เรา",
+    "จะอยู่",
+    "ในบ้าน"
+   ]
+  }
+ },
+ {
+  "id": "s095",
+  "level": "P5",
+  "en": "My sister is taller than me.",
+  "th": "พี่สาวสูงกว่าฉัน",
+  "tiles": {
+   "en": [
+    "My",
+    "sister",
+    "is",
+    "taller",
+    "than",
+    "me."
+   ],
+   "th": [
+    "พี่สาว",
+    "สูงกว่า",
+    "ฉัน"
+   ]
+  }
+ },
+ {
+  "id": "s096",
+  "level": "P5",
+  "en": "He forgot to bring his lunch box.",
+  "th": "เขาลืมเอากล่องข้าวมา",
+  "tiles": {
+   "en": [
+    "He",
+    "forgot",
+    "to",
+    "bring",
+    "his",
+    "lunch",
+    "box."
+   ],
+   "th": [
+    "เขา",
+    "ลืม",
+    "เอา",
+    "กล่องข้าว",
+    "มา"
+   ]
+  }
+ },
+ {
+  "id": "s097",
+  "level": "P5",
+  "en": "We must save water and electricity.",
+  "th": "เราต้องประหยัดน้ำและไฟ",
+  "tiles": {
+   "en": [
+    "We",
+    "must",
+    "save",
+    "water",
+    "and",
+    "electricity."
+   ],
+   "th": [
+    "เรา",
+    "ต้อง",
+    "ประหยัด",
+    "น้ำและไฟ"
+   ]
+  }
+ },
+ {
+  "id": "s098",
+  "level": "P5",
+  "en": "The astronaut travelled into space.",
+  "th": "นักบินอวกาศเดินทางไปอวกาศ",
+  "tiles": {
+   "en": [
+    "The",
+    "astronaut",
+    "travelled",
+    "into",
+    "space."
+   ],
+   "th": [
+    "นักบินอวกาศ",
+    "เดินทาง",
+    "ไป",
+    "อวกาศ"
+   ]
+  }
+ },
+ {
+  "id": "s099",
+  "level": "P5",
+  "en": "Reading every day helps you learn.",
+  "th": "การอ่านทุกวันช่วยให้เรียนรู้",
+  "tiles": {
+   "en": [
+    "Reading",
+    "every",
+    "day",
+    "helps",
+    "you",
+    "learn."
+   ],
+   "th": [
+    "การอ่าน",
+    "ทุกวัน",
+    "ช่วยให้",
+    "เรียนรู้"
+   ]
+  }
+ },
+ {
+  "id": "s100",
+  "level": "P5",
+  "en": "She was worried about the test.",
+  "th": "เธอกังวลเรื่องการสอบ",
+  "tiles": {
+   "en": [
+    "She",
+    "was",
+    "worried",
+    "about",
+    "the",
+    "test."
+   ],
+   "th": [
+    "เธอ",
+    "กังวล",
+    "เรื่อง",
+    "การสอบ"
+   ]
+  }
+ },
+ {
+  "id": "s101",
+  "level": "P5",
+  "en": "Go straight and cross the bridge.",
+  "th": "เดินตรงไปแล้วข้ามสะพาน",
+  "tiles": {
+   "en": [
+    "Go",
+    "straight",
+    "and",
+    "cross",
+    "the",
+    "bridge."
+   ],
+   "th": [
+    "เดินตรงไป",
+    "แล้ว",
+    "ข้าม",
+    "สะพาน"
+   ]
+  }
+ },
+ {
+  "id": "s102",
+  "level": "P5",
+  "en": "They built a house with bamboo.",
+  "th": "พวกเขาสร้างบ้านด้วยไม้ไผ่",
+  "tiles": {
+   "en": [
+    "They",
+    "built",
+    "a",
+    "house",
+    "with",
+    "bamboo."
+   ],
+   "th": [
+    "พวกเขา",
+    "สร้าง",
+    "บ้าน",
+    "ด้วยไม้ไผ่"
+   ]
+  }
+ },
+ {
+  "id": "s103",
+  "level": "P5",
+  "en": "I have never been to the island.",
+  "th": "ฉันไม่เคยไปเกาะนั้น",
+  "tiles": {
+   "en": [
+    "I",
+    "have",
+    "never",
+    "been",
+    "to",
+    "the",
+    "island."
+   ],
+   "th": [
+    "ฉัน",
+    "ไม่เคย",
+    "ไป",
+    "เกาะนั้น"
+   ]
+  }
+ },
+ {
+  "id": "s104",
+  "level": "P5",
+  "en": "The festival was crowded and fun.",
+  "th": "งานเทศกาลคนเยอะและสนุก",
+  "tiles": {
+   "en": [
+    "The",
+    "festival",
+    "was",
+    "crowded",
+    "and",
+    "fun."
+   ],
+   "th": [
+    "งานเทศกาล",
+    "คนเยอะ",
+    "และ",
+    "สนุก"
+   ]
+  }
+ },
+ {
+  "id": "s105",
+  "level": "P5",
+  "en": "Could you show me the way?",
+  "th": "ช่วยบอกทางฉันได้ไหม",
+  "tiles": {
+   "en": [
+    "Could",
+    "you",
+    "show",
+    "me",
+    "the",
+    "way?"
+   ],
+   "th": [
+    "ช่วย",
+    "บอกทาง",
+    "ฉัน",
+    "ได้ไหม"
+   ]
+  }
+ },
+ {
+  "id": "s106",
+  "level": "P5",
+  "en": "Plants need sunlight to grow.",
+  "th": "พืชต้องการแสงแดดเพื่อเติบโต",
+  "tiles": {
+   "en": [
+    "Plants",
+    "need",
+    "sunlight",
+    "to",
+    "grow."
+   ],
+   "th": [
+    "พืช",
+    "ต้องการ",
+    "แสงแดด",
+    "เพื่อเติบโต"
+   ]
+  }
+ },
+ {
+  "id": "s107",
+  "level": "P5",
+  "en": "My father drove us to the airport.",
+  "th": "พ่อขับรถพาเราไปสนามบิน",
+  "tiles": {
+   "en": [
+    "My",
+    "father",
+    "drove",
+    "us",
+    "to",
+    "the",
+    "airport."
+   ],
+   "th": [
+    "พ่อ",
+    "ขับรถ",
+    "พาเรา",
+    "ไป",
+    "สนามบิน"
+   ]
+  }
+ },
+ {
+  "id": "s108",
+  "level": "P5",
+  "en": "We watched a masked dance performance.",
+  "th": "เราชมการแสดงโขน",
+  "tiles": {
+   "en": [
+    "We",
+    "watched",
+    "a",
+    "masked",
+    "dance",
+    "performance."
+   ],
+   "th": [
+    "เรา",
+    "ชม",
+    "การแสดง",
+    "โขน"
+   ]
+  }
+ },
+ {
+  "id": "s109",
+  "level": "P5",
+  "en": "He apologised for being late.",
+  "th": "เขาขอโทษที่มาสาย",
+  "tiles": {
+   "en": [
+    "He",
+    "apologised",
+    "for",
+    "being",
+    "late."
+   ],
+   "th": [
+    "เขา",
+    "ขอโทษ",
+    "ที่",
+    "มาสาย"
+   ]
+  }
+ },
+ {
+  "id": "s110",
+  "level": "P5",
+  "en": "The weather is cooler in winter.",
+  "th": "อากาศเย็นกว่าในฤดูหนาว",
+  "tiles": {
+   "en": [
+    "The",
+    "weather",
+    "is",
+    "cooler",
+    "in",
+    "winter."
+   ],
+   "th": [
+    "อากาศ",
+    "เย็นกว่า",
+    "ใน",
+    "ฤดูหนาว"
+   ]
+  }
+ },
+ {
+  "id": "s111",
+  "level": "P6",
+  "en": "Although he was tired, he kept practising.",
+  "th": "แม้ว่าจะเหนื่อยเขาก็ยังฝึกซ้อม",
+  "tiles": {
+   "en": [
+    "Although",
+    "he",
+    "was",
+    "tired,",
+    "he",
+    "kept",
+    "practising."
+   ],
+   "th": [
+    "แม้ว่า",
+    "จะเหนื่อย",
+    "เขา",
+    "ก็ยัง",
+    "ฝึกซ้อม"
+   ]
+  }
+ },
+ {
+  "id": "s112",
+  "level": "P6",
+  "en": "Recycling can reduce the amount of rubbish.",
+  "th": "การรีไซเคิลช่วยลดปริมาณขยะ",
+  "tiles": {
+   "en": [
+    "Recycling",
+    "can",
+    "reduce",
+    "the",
+    "amount",
+    "of",
+    "rubbish."
+   ],
+   "th": [
+    "การรีไซเคิล",
+    "ช่วย",
+    "ลดปริมาณ",
+    "ขยะ"
+   ]
+  }
+ },
+ {
+  "id": "s113",
+  "level": "P6",
+  "en": "The scientist explained how volcanoes erupt.",
+  "th": "นักวิทยาศาสตร์อธิบายการระเบิดของภูเขาไฟ",
+  "tiles": {
+   "en": [
+    "The",
+    "scientist",
+    "explained",
+    "how",
+    "volcanoes",
+    "erupt."
+   ],
+   "th": [
+    "นักวิทยาศาสตร์",
+    "อธิบาย",
+    "การระเบิด",
+    "ของภูเขาไฟ"
+   ]
+  }
+ },
+ {
+  "id": "s114",
+  "level": "P6",
+  "en": "She has been learning English for years.",
+  "th": "เธอเรียนภาษาอังกฤษมาหลายปีแล้ว",
+  "tiles": {
+   "en": [
+    "She",
+    "has",
+    "been",
+    "learning",
+    "English",
+    "for",
+    "years."
+   ],
+   "th": [
+    "เธอ",
+    "เรียน",
+    "ภาษาอังกฤษ",
+    "มาหลายปี",
+    "แล้ว"
+   ]
+  }
+ },
+ {
+  "id": "s115",
+  "level": "P6",
+  "en": "We should be careful with online friends.",
+  "th": "เราควรระวังเพื่อนในโลกออนไลน์",
+  "tiles": {
+   "en": [
+    "We",
+    "should",
+    "be",
+    "careful",
+    "with",
+    "online",
+    "friends."
+   ],
+   "th": [
+    "เรา",
+    "ควร",
+    "ระวัง",
+    "เพื่อน",
+    "ในโลกออนไลน์"
+   ]
+  }
+ },
+ {
+  "id": "s116",
+  "level": "P6",
+  "en": "The old temple was built long ago.",
+  "th": "วัดเก่าแก่แห่งนี้สร้างขึ้นนานมาแล้ว",
+  "tiles": {
+   "en": [
+    "The",
+    "old",
+    "temple",
+    "was",
+    "built",
+    "long",
+    "ago."
+   ],
+   "th": [
+    "วัดเก่าแก่",
+    "แห่งนี้",
+    "สร้างขึ้น",
+    "นานมาแล้ว"
+   ]
+  }
+ },
+ {
+  "id": "s117",
+  "level": "P6",
+  "en": "If I had wings, I would fly.",
+  "th": "ถ้าฉันมีปีกฉันจะบิน",
+  "tiles": {
+   "en": [
+    "If",
+    "I",
+    "had",
+    "wings,",
+    "I",
+    "would",
+    "fly."
+   ],
+   "th": [
+    "ถ้า",
+    "ฉันมีปีก",
+    "ฉัน",
+    "จะบิน"
+   ]
+  }
+ },
+ {
+  "id": "s118",
+  "level": "P6",
+  "en": "Everyone helped to clean up the beach.",
+  "th": "ทุกคนช่วยกันเก็บขยะที่ชายหาด",
+  "tiles": {
+   "en": [
+    "Everyone",
+    "helped",
+    "to",
+    "clean",
+    "up",
+    "the",
+    "beach."
+   ],
+   "th": [
+    "ทุกคน",
+    "ช่วยกัน",
+    "เก็บขยะ",
+    "ที่ชายหาด"
+   ]
+  }
+ },
+ {
+  "id": "s119",
+  "level": "P6",
+  "en": "Being honest is very important.",
+  "th": "ความซื่อสัตย์เป็นสิ่งสำคัญมาก",
+  "tiles": {
+   "en": [
+    "Being",
+    "honest",
+    "is",
+    "very",
+    "important."
+   ],
+   "th": [
+    "ความซื่อสัตย์",
+    "เป็นสิ่ง",
+    "สำคัญมาก"
+   ]
+  }
+ },
+ {
+  "id": "s120",
+  "level": "P6",
+  "en": "The story teaches us to be kind.",
+  "th": "นิทานเรื่องนี้สอนให้เรามีน้ำใจ",
+  "tiles": {
+   "en": [
+    "The",
+    "story",
+    "teaches",
+    "us",
+    "to",
+    "be",
+    "kind."
+   ],
+   "th": [
+    "นิทานเรื่องนี้",
+    "สอนให้เรา",
+    "มีน้ำใจ"
+   ]
+  }
+ }
+]

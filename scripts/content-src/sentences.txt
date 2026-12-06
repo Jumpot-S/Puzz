@@ -1,0 +1,120 @@
+P2|I am happy.|ฉัน ดีใจ
+P2|I like cats.|ฉัน ชอบ แมว
+P2|The dog is big.|หมา ตัว ใหญ่
+P2|This is my book.|นี่ คือ หนังสือ ของฉัน
+P2|I can run.|ฉัน วิ่ง ได้
+P2|She is my mother.|เธอ คือ แม่ ของฉัน
+P2|He is my father.|เขา คือ พ่อ ของฉัน
+P2|The sun is hot.|แดด ร้อน
+P2|I drink milk.|ฉัน ดื่ม นม
+P2|I eat rice.|ฉัน กิน ข้าว
+P2|The fish can swim.|ปลา ว่ายน้ำ ได้
+P2|The bird can fly.|นก บิน ได้
+P2|I see a red car.|ฉัน เห็น รถ สีแดง
+P2|The cat is on the bed.|แมว อยู่ บน เตียง
+P2|It is a yellow banana.|มัน คือ กล้วย สีเหลือง
+P2|I love my family.|ฉัน รัก ครอบครัว ของฉัน
+P2|Stand up, please.|กรุณา ยืน ขึ้น
+P2|Sit down, please.|กรุณา นั่ง ลง
+P2|Open your book.|เปิด หนังสือ ของเธอ
+P2|Close the door.|ปิด ประตู
+P2|My bag is blue.|กระเป๋า ของฉัน สีน้ำเงิน
+P2|The egg is white.|ไข่ สีขาว
+P2|I have two hands.|ฉัน มี มือ สองข้าง
+P2|The baby can sleep.|ทารก นอน หลับ ได้
+P2|We go to school.|เรา ไป โรงเรียน
+P2|I wash my face.|ฉัน ล้าง หน้า
+P2|The elephant is big.|ช้าง ตัว ใหญ่
+P2|The ant is small.|มด ตัว เล็ก
+P2|I like mangoes.|ฉัน ชอบ มะม่วง
+P2|Good morning, teacher.|สวัสดี ตอนเช้า คุณครู
+P3|What is your name?|เธอ ชื่อ อะไร
+P3|I am nine years old.|ฉัน อายุ เก้า ขวบ
+P3|I get up at six.|ฉัน ตื่นนอน ตอน หกโมง
+P3|I brush my teeth every day.|ฉัน แปรงฟัน ทุก วัน
+P3|My school is near the temple.|โรงเรียน ของฉัน อยู่ ใกล้ วัด
+P3|She reads a book in the library.|เธอ อ่าน หนังสือ ใน ห้องสมุด
+P3|We play football after school.|เรา เล่น ฟุตบอล หลัง เลิกเรียน
+P3|My mother cooks in the kitchen.|แม่ ทำอาหาร ใน ครัว
+P3|The children are playing in the park.|เด็ก ๆ กำลัง เล่น ใน สวน
+P3|I help my father wash the car.|ฉัน ช่วย พ่อ ล้าง รถ
+P3|It is raining today.|วันนี้ ฝน ตก
+P3|Can I borrow your pencil?|ขอ ยืม ดินสอ ได้ไหม
+P3|The market opens in the morning.|ตลาด เปิด ใน ตอนเช้า
+P3|I would like some water.|ฉัน ขอ น้ำ หน่อย
+P3|The rabbit eats a carrot.|กระต่าย กิน แครอต
+P3|Today is Monday.|วันนี้ เป็น วันจันทร์
+P3|My favourite colour is green.|สี ที่ฉันชอบ คือ สีเขียว
+P3|The frog jumps into the water.|กบ กระโดด ลง น้ำ
+P3|He rides a bicycle to school.|เขา ขี่ จักรยาน ไป โรงเรียน
+P3|Please line up here.|กรุณา เข้าแถว ตรงนี้
+P3|I have a sore throat.|ฉัน เจ็บ คอ
+P3|We sing a song together.|เรา ร้องเพลง ด้วยกัน
+P3|The moon shines at night.|ดวงจันทร์ ส่องแสง ตอน กลางคืน
+P3|My grandmother grows flowers.|คุณยาย ปลูก ดอกไม้
+P3|The students wai the teacher.|นักเรียน ไหว้ คุณครู
+P3|I put my shoes under the chair.|ฉัน วาง รองเท้า ไว้ ใต้ เก้าอี้
+P3|The soup is very hot.|แกง ร้อน มาก
+P3|There are five apples.|มี แอปเปิล ห้า ผล
+P3|Where is the toilet?|ห้องน้ำ อยู่ ที่ไหน
+P3|Thank you for your help.|ขอบคุณ ที่ ช่วยเหลือ
+P4|I usually walk to school with my friends.|ปกติ ฉัน เดิน ไป โรงเรียน กับ เพื่อน
+P4|The post office is next to the bank.|ไปรษณีย์ อยู่ ติดกับ ธนาคาร
+P4|What time does the train leave?|รถไฟ ออก กี่โมง
+P4|She finishes her homework before dinner.|เธอ ทำการบ้าน เสร็จ ก่อน อาหารเย็น
+P4|Turn left at the traffic light.|เลี้ยวซ้าย ที่ ไฟจราจร
+P4|We should drink clean water.|เรา ควร ดื่ม น้ำสะอาด
+P4|My brother wants to be a pilot.|พี่ชาย อยาก เป็น นักบิน
+P4|The farmer works in the rice field.|ชาวนา ทำงาน ใน ทุ่งนา
+P4|How much is this shirt?|เสื้อ ตัวนี้ ราคา เท่าไร
+P4|I am going to visit my uncle.|ฉัน จะ ไป เยี่ยม ลุง
+P4|Always look both ways before crossing.|มองซ้ายขวา ทุกครั้ง ก่อน ข้ามถนน
+P4|The museum is closed on Monday.|พิพิธภัณฑ์ ปิด ใน วันจันทร์
+P4|Butterflies like bright flowers.|ผีเสื้อ ชอบ ดอกไม้ สีสด
+P4|We celebrate Songkran in April.|เรา ฉลอง สงกรานต์ ใน เดือนเมษายน
+P4|Please speak a little more slowly.|กรุณา พูด ช้าลง อีกนิด
+P4|He feels tired after running.|เขา รู้สึก เหนื่อย หลังจาก วิ่ง
+P4|The library has many storybooks.|ห้องสมุด มี หนังสือนิทาน มากมาย
+P4|I feed my dog twice a day.|ฉัน ให้อาหาร หมา วันละ สองครั้ง
+P4|Our team won the game yesterday.|เมื่อวาน ทีมของเรา ชนะ การแข่งขัน
+P4|Don't forget your umbrella.|อย่า ลืม ร่ม ของเธอ
+P4|The doctor told me to rest.|หมอ บอก ให้ฉัน พักผ่อน
+P4|There is a bridge over the river.|มี สะพาน ข้าม แม่น้ำ
+P4|She can play the piano well.|เธอ เล่น เปียโน เก่ง
+P4|May I go out, please?|ขออนุญาต ออกไป ข้างนอก ได้ไหม
+P4|We planted a tree at school.|เรา ปลูก ต้นไม้ ที่ โรงเรียน
+P4|The shop sells fresh fruit.|ร้านค้า ขาย ผลไม้สด
+P4|My birthday is in December.|วันเกิด ของฉัน อยู่ใน เดือนธันวาคม
+P4|It takes ten minutes by bus.|นั่งรถเมล์ ใช้เวลา สิบนาที
+P4|Elephants use their trunks to drink.|ช้าง ใช้ งวง ดื่มน้ำ
+P4|I wear a helmet when I ride.|ฉัน สวม หมวกกันน็อก เวลา ขี่รถ
+P5|Last weekend we visited the floating market.|สุดสัปดาห์ที่แล้ว เรา ไปเที่ยว ตลาดน้ำ
+P5|I saw a beautiful rainbow after the rain.|ฉัน เห็น รุ้ง สวย หลังฝนตก
+P5|The students cleaned the classroom yesterday.|เมื่อวาน นักเรียน ทำความสะอาด ห้องเรียน
+P5|If it rains, we will stay inside.|ถ้า ฝนตก เรา จะอยู่ ในบ้าน
+P5|My sister is taller than me.|พี่สาว สูงกว่า ฉัน
+P5|He forgot to bring his lunch box.|เขา ลืม เอา กล่องข้าว มา
+P5|We must save water and electricity.|เรา ต้อง ประหยัด น้ำและไฟ
+P5|The astronaut travelled into space.|นักบินอวกาศ เดินทาง ไป อวกาศ
+P5|Reading every day helps you learn.|การอ่าน ทุกวัน ช่วยให้ เรียนรู้
+P5|She was worried about the test.|เธอ กังวล เรื่อง การสอบ
+P5|Go straight and cross the bridge.|เดินตรงไป แล้ว ข้าม สะพาน
+P5|They built a house with bamboo.|พวกเขา สร้าง บ้าน ด้วยไม้ไผ่
+P5|I have never been to the island.|ฉัน ไม่เคย ไป เกาะนั้น
+P5|The festival was crowded and fun.|งานเทศกาล คนเยอะ และ สนุก
+P5|Could you show me the way?|ช่วย บอกทาง ฉัน ได้ไหม
+P5|Plants need sunlight to grow.|พืช ต้องการ แสงแดด เพื่อเติบโต
+P5|My father drove us to the airport.|พ่อ ขับรถ พาเรา ไป สนามบิน
+P5|We watched a masked dance performance.|เรา ชม การแสดง โขน
+P5|He apologised for being late.|เขา ขอโทษ ที่ มาสาย
+P5|The weather is cooler in winter.|อากาศ เย็นกว่า ใน ฤดูหนาว
+P6|Although he was tired, he kept practising.|แม้ว่า จะเหนื่อย เขา ก็ยัง ฝึกซ้อม
+P6|Recycling can reduce the amount of rubbish.|การรีไซเคิล ช่วย ลดปริมาณ ขยะ
+P6|The scientist explained how volcanoes erupt.|นักวิทยาศาสตร์ อธิบาย การระเบิด ของภูเขาไฟ
+P6|She has been learning English for years.|เธอ เรียน ภาษาอังกฤษ มาหลายปี แล้ว
+P6|We should be careful with online friends.|เรา ควร ระวัง เพื่อน ในโลกออนไลน์
+P6|The old temple was built long ago.|วัดเก่าแก่ แห่งนี้ สร้างขึ้น นานมาแล้ว
+P6|If I had wings, I would fly.|ถ้า ฉันมีปีก ฉัน จะบิน
+P6|Everyone helped to clean up the beach.|ทุกคน ช่วยกัน เก็บขยะ ที่ชายหาด
+P6|Being honest is very important.|ความซื่อสัตย์ เป็นสิ่ง สำคัญมาก
+P6|The story teaches us to be kind.|นิทานเรื่องนี้ สอนให้เรา มีน้ำใจ

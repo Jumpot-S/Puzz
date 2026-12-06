@@ -1,0 +1,8682 @@
+[
+ {
+  "id": "w_dog",
+  "en": "dog",
+  "th": "หมา",
+  "emoji": "🐶",
+  "category": "animals",
+  "level": "K",
+  "phonics": {
+   "initial": "d",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_cat",
+  "en": "cat",
+  "th": "แมว",
+  "emoji": "🐱",
+  "category": "animals",
+  "level": "K",
+  "phonics": {
+   "initial": "c",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_chicken",
+  "en": "chicken",
+  "th": "ไก่",
+  "emoji": "🐔",
+  "category": "animals",
+  "level": "K",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "่",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_fish",
+  "en": "fish",
+  "th": "ปลา",
+  "emoji": "🐟",
+  "category": "animals",
+  "level": "K",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ป",
+   "class": "กลาง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_bird",
+  "en": "bird",
+  "th": "นก",
+  "emoji": "🐦",
+  "category": "animals",
+  "level": "K",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "น",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_pig",
+  "en": "pig",
+  "th": "หมู",
+  "emoji": "🐷",
+  "category": "animals",
+  "level": "K",
+  "phonics": {
+   "initial": "p",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_cow",
+  "en": "cow",
+  "th": "วัว",
+  "emoji": "🐮",
+  "category": "animals",
+  "level": "K",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ว",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_elephant",
+  "en": "elephant",
+  "th": "ช้าง",
+  "emoji": "🐘",
+  "category": "animals",
+  "level": "K",
+  "phonics": {
+   "initial": "e",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ช",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_monkey",
+  "en": "monkey",
+  "th": "ลิง",
+  "emoji": "🐒",
+  "category": "animals",
+  "level": "K",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ล",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_snake",
+  "en": "snake",
+  "th": "งู",
+  "emoji": "🐍",
+  "category": "animals",
+  "level": "K",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ง",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_ant",
+  "en": "ant",
+  "th": "มด",
+  "emoji": "🐜",
+  "category": "animals",
+  "level": "K",
+  "phonics": {
+   "initial": "a",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_crab",
+  "en": "crab",
+  "th": "ปู",
+  "emoji": "🦀",
+  "category": "animals",
+  "level": "P1",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ป",
+   "class": "กลาง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_tiger",
+  "en": "tiger",
+  "th": "เสือ",
+  "emoji": "🐯",
+  "category": "animals",
+  "level": "P1",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_horse",
+  "en": "horse",
+  "th": "ม้า",
+  "emoji": "🐴",
+  "category": "animals",
+  "level": "P1",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_duck",
+  "en": "duck",
+  "th": "เป็ด",
+  "emoji": "🦆",
+  "category": "animals",
+  "level": "P1",
+  "phonics": {
+   "initial": "d",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ป",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_frog",
+  "en": "frog",
+  "th": "กบ",
+  "emoji": "🐸",
+  "category": "animals",
+  "level": "P1",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กบ",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_bee",
+  "en": "bee",
+  "th": "ผึ้ง",
+  "emoji": "🐝",
+  "category": "animals",
+  "level": "P1",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ผ",
+   "class": "สูง",
+   "tone": "้",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_rat",
+  "en": "rat",
+  "th": "หนู",
+  "emoji": "🐀",
+  "category": "animals",
+  "level": "P1",
+  "phonics": {
+   "initial": "r",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_rabbit",
+  "en": "rabbit",
+  "th": "กระต่าย",
+  "emoji": "🐰",
+  "category": "animals",
+  "level": "P2",
+  "phonics": {
+   "initial": "r",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "่",
+   "final": "เกย",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_turtle",
+  "en": "turtle",
+  "th": "เต่า",
+  "emoji": "🐢",
+  "category": "animals",
+  "level": "P2",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ต",
+   "class": "กลาง",
+   "tone": "่",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_buffalo",
+  "en": "buffalo",
+  "th": "ควาย",
+  "emoji": "🐃",
+  "category": "animals",
+  "level": "P2",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ค",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "เกย",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_butterfly",
+  "en": "butterfly",
+  "th": "ผีเสื้อ",
+  "emoji": "🦋",
+  "category": "animals",
+  "level": "P2",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ผ",
+   "class": "สูง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_crocodile",
+  "en": "crocodile",
+  "th": "จระเข้",
+  "emoji": "🐊",
+  "category": "animals",
+  "level": "P3",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "จ",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_whale",
+  "en": "whale",
+  "th": "ปลาวาฬ",
+  "emoji": "🐳",
+  "category": "animals",
+  "level": "P3",
+  "phonics": {
+   "initial": "w",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ป",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กน",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_bear",
+  "en": "bear",
+  "th": "หมี",
+  "emoji": "🐻",
+  "category": "animals",
+  "level": "P3",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_lion",
+  "en": "lion",
+  "th": "สิงโต",
+  "emoji": "🦁",
+  "category": "animals",
+  "level": "P3",
+  "phonics": {
+   "initial": "l",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_giraffe",
+  "en": "giraffe",
+  "th": "ยีราฟ",
+  "emoji": "🦒",
+  "category": "animals",
+  "level": "P4",
+  "phonics": {
+   "initial": "g",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ย",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กบ",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_dolphin",
+  "en": "dolphin",
+  "th": "โลมา",
+  "emoji": "🐬",
+  "category": "animals",
+  "level": "P4",
+  "phonics": {
+   "initial": "d",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ล",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_octopus",
+  "en": "octopus",
+  "th": "ปลาหมึก",
+  "emoji": "🐙",
+  "category": "animals",
+  "level": "P4",
+  "phonics": {
+   "initial": "o",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ป",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กก",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_kangaroo",
+  "en": "kangaroo",
+  "th": "จิงโจ้",
+  "emoji": "🦘",
+  "category": "animals",
+  "level": "P5",
+  "phonics": {
+   "initial": "k",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "จ",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_penguin",
+  "en": "penguin",
+  "th": "เพนกวิน",
+  "emoji": "🐧",
+  "category": "animals",
+  "level": "P5",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "พ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_hedgehog",
+  "en": "hedgehog",
+  "th": "เม่น",
+  "emoji": "🦔",
+  "category": "animals",
+  "level": "P6",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_banana",
+  "en": "banana",
+  "th": "กล้วย",
+  "emoji": "🍌",
+  "category": "fruits",
+  "level": "K",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "เกย",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_apple",
+  "en": "apple",
+  "th": "แอปเปิล",
+  "emoji": "🍎",
+  "category": "fruits",
+  "level": "K",
+  "phonics": {
+   "initial": "a",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "อ",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_orange",
+  "en": "orange",
+  "th": "ส้ม",
+  "emoji": "🍊",
+  "category": "fruits",
+  "level": "K",
+  "phonics": {
+   "initial": "o",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "้",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_mango",
+  "en": "mango",
+  "th": "มะม่วง",
+  "emoji": "🥭",
+  "category": "fruits",
+  "level": "K",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_watermelon",
+  "en": "watermelon",
+  "th": "แตงโม",
+  "emoji": "🍉",
+  "category": "fruits",
+  "level": "K",
+  "phonics": {
+   "initial": "w",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ต",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_grapes",
+  "en": "grapes",
+  "th": "องุ่น",
+  "emoji": "🍇",
+  "category": "fruits",
+  "level": "P1",
+  "phonics": {
+   "initial": "g",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "อ",
+   "class": "กลาง",
+   "tone": "่",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_coconut",
+  "en": "coconut",
+  "th": "มะพร้าว",
+  "emoji": "🥥",
+  "category": "fruits",
+  "level": "P1",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_pineapple",
+  "en": "pineapple",
+  "th": "สับปะรด",
+  "emoji": "🍍",
+  "category": "fruits",
+  "level": "P2",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_strawberry",
+  "en": "strawberry",
+  "th": "สตรอว์เบอร์รี",
+  "emoji": "🍓",
+  "category": "fruits",
+  "level": "P2",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_lemon",
+  "en": "lemon",
+  "th": "มะนาว",
+  "emoji": "🍋",
+  "category": "fruits",
+  "level": "P2",
+  "phonics": {
+   "initial": "l",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_melon",
+  "en": "melon",
+  "th": "เมลอน",
+  "emoji": "🍈",
+  "category": "fruits",
+  "level": "P3",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_peach",
+  "en": "peach",
+  "th": "ลูกพีช",
+  "emoji": "🍑",
+  "category": "fruits",
+  "level": "P3",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ล",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_pear",
+  "en": "pear",
+  "th": "สาลี่",
+  "emoji": "🍐",
+  "category": "fruits",
+  "level": "P3",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "่",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_cherry",
+  "en": "cherry",
+  "th": "เชอร์รี",
+  "emoji": "🍒",
+  "category": "fruits",
+  "level": "P4",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ช",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_kiwi",
+  "en": "kiwi",
+  "th": "กีวี",
+  "emoji": "🥝",
+  "category": "fruits",
+  "level": "P4",
+  "phonics": {
+   "initial": "k",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_tomato",
+  "en": "tomato",
+  "th": "มะเขือเทศ",
+  "emoji": "🍅",
+  "category": "fruits",
+  "level": "P4",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_avocado",
+  "en": "avocado",
+  "th": "อะโวคาโด",
+  "emoji": "🥑",
+  "category": "fruits",
+  "level": "P5",
+  "phonics": {
+   "initial": "a",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "อ",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_blueberry",
+  "en": "blueberry",
+  "th": "บลูเบอร์รี",
+  "emoji": "🫐",
+  "category": "fruits",
+  "level": "P5",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "บ",
+   "class": "กลาง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_chestnut",
+  "en": "chestnut",
+  "th": "เกาลัด",
+  "emoji": "🌰",
+  "category": "fruits",
+  "level": "P6",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_olive",
+  "en": "olive",
+  "th": "มะกอก",
+  "emoji": "🫒",
+  "category": "fruits",
+  "level": "P6",
+  "phonics": {
+   "initial": "o",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_rice",
+  "en": "rice",
+  "th": "ข้าว",
+  "emoji": "🍚",
+  "category": "food",
+  "level": "K",
+  "phonics": {
+   "initial": "r",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ข",
+   "class": "สูง",
+   "tone": "้",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_egg",
+  "en": "egg",
+  "th": "ไข่",
+  "emoji": "🥚",
+  "category": "food",
+  "level": "K",
+  "phonics": {
+   "initial": "e",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ข",
+   "class": "สูง",
+   "tone": "่",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_milk",
+  "en": "milk",
+  "th": "นม",
+  "emoji": "🥛",
+  "category": "food",
+  "level": "K",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "น",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_water",
+  "en": "water",
+  "th": "น้ำ",
+  "emoji": "💧",
+  "category": "food",
+  "level": "K",
+  "phonics": {
+   "initial": "w",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "น",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_bread",
+  "en": "bread",
+  "th": "ขนมปัง",
+  "emoji": "🍞",
+  "category": "food",
+  "level": "K",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ข",
+   "class": "สูง",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_soup",
+  "en": "soup",
+  "th": "แกง",
+  "emoji": "🍲",
+  "category": "food",
+  "level": "P1",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_noodles",
+  "en": "noodles",
+  "th": "ก๋วยเตี๋ยว",
+  "emoji": "🍜",
+  "category": "food",
+  "level": "P1",
+  "phonics": {
+   "initial": "n",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "๋",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_cake",
+  "en": "cake",
+  "th": "เค้ก",
+  "emoji": "🍰",
+  "category": "food",
+  "level": "P1",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ค",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_candy",
+  "en": "candy",
+  "th": "ลูกอม",
+  "emoji": "🍬",
+  "category": "food",
+  "level": "P1",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ล",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_ice-cream",
+  "en": "ice cream",
+  "th": "ไอศกรีม",
+  "emoji": "🍦",
+  "category": "food",
+  "level": "P2",
+  "phonics": {
+   "initial": "i",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "อ",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_cheese",
+  "en": "cheese",
+  "th": "ชีส",
+  "emoji": "🧀",
+  "category": "food",
+  "level": "P2",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ช",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_pizza",
+  "en": "pizza",
+  "th": "พิซซ่า",
+  "emoji": "🍕",
+  "category": "food",
+  "level": "P2",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "พ",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_carrot",
+  "en": "carrot",
+  "th": "แครอต",
+  "emoji": "🥕",
+  "category": "food",
+  "level": "P2",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ค",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_corn",
+  "en": "corn",
+  "th": "ข้าวโพด",
+  "emoji": "🌽",
+  "category": "food",
+  "level": "P3",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ข",
+   "class": "สูง",
+   "tone": "้",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_cucumber",
+  "en": "cucumber",
+  "th": "แตงกวา",
+  "emoji": "🥒",
+  "category": "food",
+  "level": "P3",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ต",
+   "class": "กลาง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_mushroom",
+  "en": "mushroom",
+  "th": "เห็ด",
+  "emoji": "🍄",
+  "category": "food",
+  "level": "P3",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_salt",
+  "en": "salt",
+  "th": "เกลือ",
+  "emoji": "🧂",
+  "category": "food",
+  "level": "P3",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_vegetable",
+  "en": "vegetable",
+  "th": "ผัก",
+  "emoji": "🥬",
+  "category": "food",
+  "level": "P4",
+  "phonics": {
+   "initial": "v",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ผ",
+   "class": "สูง",
+   "tone": "",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_honey",
+  "en": "honey",
+  "th": "น้ำผึ้ง",
+  "emoji": "🍯",
+  "category": "food",
+  "level": "P4",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "น",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_shrimp",
+  "en": "shrimp",
+  "th": "กุ้ง",
+  "emoji": "🍤",
+  "category": "food",
+  "level": "P4",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_peanut",
+  "en": "peanut",
+  "th": "ถั่วลิสง",
+  "emoji": "🥜",
+  "category": "food",
+  "level": "P5",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ถ",
+   "class": "สูง",
+   "tone": "่",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_garlic",
+  "en": "garlic",
+  "th": "กระเทียม",
+  "emoji": "🧄",
+  "category": "food",
+  "level": "P5",
+  "phonics": {
+   "initial": "g",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กม",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_onion",
+  "en": "onion",
+  "th": "หัวหอม",
+  "emoji": "🧅",
+  "category": "food",
+  "level": "P5",
+  "phonics": {
+   "initial": "o",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_recipe",
+  "en": "recipe",
+  "th": "สูตรอาหาร",
+  "emoji": "🥘",
+  "category": "food",
+  "level": "P6",
+  "phonics": {
+   "initial": "r",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_breakfast",
+  "en": "breakfast",
+  "th": "อาหารเช้า",
+  "emoji": "🍽️",
+  "category": "food",
+  "level": "P6",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "อ",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_red",
+  "en": "red",
+  "th": "สีแดง",
+  "emoji": "🔴",
+  "category": "colours",
+  "level": "K",
+  "phonics": {
+   "initial": "r",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_blue",
+  "en": "blue",
+  "th": "สีน้ำเงิน",
+  "emoji": "🔵",
+  "category": "colours",
+  "level": "K",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "้",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_yellow",
+  "en": "yellow",
+  "th": "สีเหลือง",
+  "emoji": "🟡",
+  "category": "colours",
+  "level": "K",
+  "phonics": {
+   "initial": "y",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_green",
+  "en": "green",
+  "th": "สีเขียว",
+  "emoji": "🟢",
+  "category": "colours",
+  "level": "K",
+  "phonics": {
+   "initial": "g",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_black",
+  "en": "black",
+  "th": "สีดำ",
+  "emoji": "⚫",
+  "category": "colours",
+  "level": "K",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_white",
+  "en": "white",
+  "th": "สีขาว",
+  "emoji": "⚪",
+  "category": "colours",
+  "level": "K",
+  "phonics": {
+   "initial": "w",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_orange-colour",
+  "en": "orange colour",
+  "th": "สีส้ม",
+  "emoji": "🟠",
+  "category": "colours",
+  "level": "P1",
+  "phonics": {
+   "initial": "o",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "้",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_purple",
+  "en": "purple",
+  "th": "สีม่วง",
+  "emoji": "🟣",
+  "category": "colours",
+  "level": "P1",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "่",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_brown",
+  "en": "brown",
+  "th": "สีน้ำตาล",
+  "emoji": "🟤",
+  "category": "colours",
+  "level": "P1",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "้",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_pink",
+  "en": "pink",
+  "th": "สีชมพู",
+  "emoji": "🌸",
+  "category": "colours",
+  "level": "P1",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_grey",
+  "en": "grey",
+  "th": "สีเทา",
+  "emoji": "🌫️",
+  "category": "colours",
+  "level": "P2",
+  "phonics": {
+   "initial": "g",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_rainbow",
+  "en": "rainbow",
+  "th": "สายรุ้ง",
+  "emoji": "🌈",
+  "category": "colours",
+  "level": "P2",
+  "phonics": {
+   "initial": "r",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "้",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_gold",
+  "en": "gold",
+  "th": "สีทอง",
+  "emoji": "🥇",
+  "category": "colours",
+  "level": "P3",
+  "phonics": {
+   "initial": "g",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_silver",
+  "en": "silver",
+  "th": "สีเงิน",
+  "emoji": "🥈",
+  "category": "colours",
+  "level": "P3",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_bright",
+  "en": "bright",
+  "th": "สว่าง",
+  "emoji": "💡",
+  "category": "colours",
+  "level": "P4",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "่",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_dark",
+  "en": "dark",
+  "th": "มืด",
+  "emoji": "🌑",
+  "category": "colours",
+  "level": "P4",
+  "phonics": {
+   "initial": "d",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_paint",
+  "en": "paint",
+  "th": "ระบายสี",
+  "emoji": "🎨",
+  "category": "colours",
+  "level": "P5",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_brush",
+  "en": "brush",
+  "th": "พู่กัน",
+  "emoji": "🖌️",
+  "category": "colours",
+  "level": "P5",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "พ",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_picture",
+  "en": "picture",
+  "th": "รูปภาพ",
+  "emoji": "🖼️",
+  "category": "colours",
+  "level": "P6",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กบ",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_pattern",
+  "en": "pattern",
+  "th": "ลวดลาย",
+  "emoji": "🧵",
+  "category": "colours",
+  "level": "P6",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ล",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_one",
+  "en": "one",
+  "th": "หนึ่ง",
+  "emoji": "1️⃣",
+  "category": "numbers",
+  "level": "K",
+  "phonics": {
+   "initial": "o",
+   "cvc": false,
+   "sight": true
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "่",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_two",
+  "en": "two",
+  "th": "สอง",
+  "emoji": "2️⃣",
+  "category": "numbers",
+  "level": "K",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": true
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_three",
+  "en": "three",
+  "th": "สาม",
+  "emoji": "3️⃣",
+  "category": "numbers",
+  "level": "K",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_four",
+  "en": "four",
+  "th": "สี่",
+  "emoji": "4️⃣",
+  "category": "numbers",
+  "level": "K",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "่",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_five",
+  "en": "five",
+  "th": "ห้า",
+  "emoji": "5️⃣",
+  "category": "numbers",
+  "level": "K",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_six",
+  "en": "six",
+  "th": "หก",
+  "emoji": "6️⃣",
+  "category": "numbers",
+  "level": "K",
+  "phonics": {
+   "initial": "s",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_seven",
+  "en": "seven",
+  "th": "เจ็ด",
+  "emoji": "7️⃣",
+  "category": "numbers",
+  "level": "K",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "จ",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_eight",
+  "en": "eight",
+  "th": "แปด",
+  "emoji": "8️⃣",
+  "category": "numbers",
+  "level": "K",
+  "phonics": {
+   "initial": "e",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ป",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_nine",
+  "en": "nine",
+  "th": "เก้า",
+  "emoji": "9️⃣",
+  "category": "numbers",
+  "level": "K",
+  "phonics": {
+   "initial": "n",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_ten",
+  "en": "ten",
+  "th": "สิบ",
+  "emoji": "🔟",
+  "category": "numbers",
+  "level": "K",
+  "phonics": {
+   "initial": "t",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กบ",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_eleven",
+  "en": "eleven",
+  "th": "สิบเอ็ด",
+  "emoji": "🕚",
+  "category": "numbers",
+  "level": "K",
+  "phonics": {
+   "initial": "e",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_twelve",
+  "en": "twelve",
+  "th": "สิบสอง",
+  "emoji": "🕛",
+  "category": "numbers",
+  "level": "K",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_thirteen",
+  "en": "thirteen",
+  "th": "สิบสาม",
+  "emoji": "🔢",
+  "category": "numbers",
+  "level": "K",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_fourteen",
+  "en": "fourteen",
+  "th": "สิบสี่",
+  "emoji": "📅",
+  "category": "numbers",
+  "level": "K",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "่",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_fifteen",
+  "en": "fifteen",
+  "th": "สิบห้า",
+  "emoji": "🌕",
+  "category": "numbers",
+  "level": "K",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_sixteen",
+  "en": "sixteen",
+  "th": "สิบหก",
+  "emoji": "🍭",
+  "category": "numbers",
+  "level": "K",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_seventeen",
+  "en": "seventeen",
+  "th": "สิบเจ็ด",
+  "emoji": "🎲",
+  "category": "numbers",
+  "level": "K",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_eighteen",
+  "en": "eighteen",
+  "th": "สิบแปด",
+  "emoji": "🔞",
+  "category": "numbers",
+  "level": "K",
+  "phonics": {
+   "initial": "e",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_nineteen",
+  "en": "nineteen",
+  "th": "สิบเก้า",
+  "emoji": "🧮",
+  "category": "numbers",
+  "level": "K",
+  "phonics": {
+   "initial": "n",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_twenty",
+  "en": "twenty",
+  "th": "ยี่สิบ",
+  "emoji": "🎯",
+  "category": "numbers",
+  "level": "K",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ย",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กบ",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_hundred",
+  "en": "hundred",
+  "th": "หนึ่งร้อย",
+  "emoji": "💯",
+  "category": "numbers",
+  "level": "P3",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "่",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_first",
+  "en": "first",
+  "th": "ที่หนึ่ง",
+  "emoji": "🏅",
+  "category": "numbers",
+  "level": "P4",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ท",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_half",
+  "en": "half",
+  "th": "ครึ่ง",
+  "emoji": "➗",
+  "category": "numbers",
+  "level": "P5",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ค",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กง",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_thousand",
+  "en": "thousand",
+  "th": "หนึ่งพัน",
+  "emoji": "💰",
+  "category": "numbers",
+  "level": "P6",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "่",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_mother",
+  "en": "mother",
+  "th": "แม่",
+  "emoji": "👩",
+  "category": "family",
+  "level": "K",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_father",
+  "en": "father",
+  "th": "พ่อ",
+  "emoji": "👨",
+  "category": "family",
+  "level": "K",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "พ",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_baby",
+  "en": "baby",
+  "th": "ทารก",
+  "emoji": "👶",
+  "category": "family",
+  "level": "K",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ท",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_brother",
+  "en": "brother",
+  "th": "พี่ชาย",
+  "emoji": "👦",
+  "category": "family",
+  "level": "P1",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "พ",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_sister",
+  "en": "sister",
+  "th": "พี่สาว",
+  "emoji": "👧",
+  "category": "family",
+  "level": "P1",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "พ",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_grandmother",
+  "en": "grandmother",
+  "th": "ยาย",
+  "emoji": "👵",
+  "category": "family",
+  "level": "P1",
+  "phonics": {
+   "initial": "g",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ย",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_grandfather",
+  "en": "grandfather",
+  "th": "ตา",
+  "emoji": "👴",
+  "category": "family",
+  "level": "P1",
+  "phonics": {
+   "initial": "g",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ต",
+   "class": "กลาง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_family",
+  "en": "family",
+  "th": "ครอบครัว",
+  "emoji": "👪",
+  "category": "family",
+  "level": "P2",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ค",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "เกอว",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_child",
+  "en": "child",
+  "th": "เด็ก",
+  "emoji": "🧒",
+  "category": "family",
+  "level": "P2",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ด",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_friend",
+  "en": "friend",
+  "th": "เพื่อน",
+  "emoji": "🧑",
+  "category": "family",
+  "level": "P2",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "พ",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_aunt",
+  "en": "aunt",
+  "th": "ป้า",
+  "emoji": "👩‍🦰",
+  "category": "family",
+  "level": "P3",
+  "phonics": {
+   "initial": "a",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ป",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_uncle",
+  "en": "uncle",
+  "th": "ลุง",
+  "emoji": "👨‍🦱",
+  "category": "family",
+  "level": "P3",
+  "phonics": {
+   "initial": "u",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ล",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_neighbour",
+  "en": "neighbour",
+  "th": "เพื่อนบ้าน",
+  "emoji": "🏘️",
+  "category": "family",
+  "level": "P3",
+  "phonics": {
+   "initial": "n",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "พ",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_cousin",
+  "en": "cousin",
+  "th": "ลูกพี่ลูกน้อง",
+  "emoji": "👫",
+  "category": "family",
+  "level": "P4",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ล",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_bride",
+  "en": "bride",
+  "th": "เจ้าสาว",
+  "emoji": "👰",
+  "category": "family",
+  "level": "P4",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "จ",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_groom",
+  "en": "groom",
+  "th": "เจ้าบ่าว",
+  "emoji": "🤵",
+  "category": "family",
+  "level": "P5",
+  "phonics": {
+   "initial": "g",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "จ",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_twins",
+  "en": "twins",
+  "th": "ฝาแฝด",
+  "emoji": "👯",
+  "category": "family",
+  "level": "P5",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ฝ",
+   "class": "สูง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_elder",
+  "en": "elder",
+  "th": "ผู้สูงอายุ",
+  "emoji": "🧓",
+  "category": "family",
+  "level": "P6",
+  "phonics": {
+   "initial": "e",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ผ",
+   "class": "สูง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_relative",
+  "en": "relative",
+  "th": "ญาติ",
+  "emoji": "🤝",
+  "category": "family",
+  "level": "P6",
+  "phonics": {
+   "initial": "r",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ญ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_couple",
+  "en": "couple",
+  "th": "คู่รัก",
+  "emoji": "💑",
+  "category": "family",
+  "level": "P6",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ค",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_eye",
+  "en": "eye",
+  "th": "ตา",
+  "emoji": "👁️",
+  "category": "body",
+  "level": "K",
+  "phonics": {
+   "initial": "e",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ต",
+   "class": "กลาง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_ear",
+  "en": "ear",
+  "th": "หู",
+  "emoji": "👂",
+  "category": "body",
+  "level": "K",
+  "phonics": {
+   "initial": "e",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_nose",
+  "en": "nose",
+  "th": "จมูก",
+  "emoji": "👃",
+  "category": "body",
+  "level": "K",
+  "phonics": {
+   "initial": "n",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "จ",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_mouth",
+  "en": "mouth",
+  "th": "ปาก",
+  "emoji": "👄",
+  "category": "body",
+  "level": "K",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ป",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_hand",
+  "en": "hand",
+  "th": "มือ",
+  "emoji": "✋",
+  "category": "body",
+  "level": "K",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_foot",
+  "en": "foot",
+  "th": "เท้า",
+  "emoji": "🦶",
+  "category": "body",
+  "level": "K",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ท",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_leg",
+  "en": "leg",
+  "th": "ขา",
+  "emoji": "🦵",
+  "category": "body",
+  "level": "P1",
+  "phonics": {
+   "initial": "l",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ข",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_tooth",
+  "en": "tooth",
+  "th": "ฟัน",
+  "emoji": "🦷",
+  "category": "body",
+  "level": "P1",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ฟ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_tongue",
+  "en": "tongue",
+  "th": "ลิ้น",
+  "emoji": "👅",
+  "category": "body",
+  "level": "P1",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ล",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_hair",
+  "en": "hair",
+  "th": "ผม",
+  "emoji": "💇",
+  "category": "body",
+  "level": "P1",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ผ",
+   "class": "สูง",
+   "tone": "",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_arm",
+  "en": "arm",
+  "th": "แขน",
+  "emoji": "💪",
+  "category": "body",
+  "level": "P2",
+  "phonics": {
+   "initial": "a",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ข",
+   "class": "สูง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_finger",
+  "en": "finger",
+  "th": "นิ้ว",
+  "emoji": "👆",
+  "category": "body",
+  "level": "P2",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "น",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_face",
+  "en": "face",
+  "th": "ใบหน้า",
+  "emoji": "🙂",
+  "category": "body",
+  "level": "P2",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "บ",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_head",
+  "en": "head",
+  "th": "หัว",
+  "emoji": "🗣️",
+  "category": "body",
+  "level": "P2",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_bone",
+  "en": "bone",
+  "th": "กระดูก",
+  "emoji": "🦴",
+  "category": "body",
+  "level": "P3",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กก",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_heart",
+  "en": "heart",
+  "th": "หัวใจ",
+  "emoji": "❤️",
+  "category": "body",
+  "level": "P3",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_brain",
+  "en": "brain",
+  "th": "สมอง",
+  "emoji": "🧠",
+  "category": "body",
+  "level": "P4",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_nail",
+  "en": "nail",
+  "th": "เล็บ",
+  "emoji": "💅",
+  "category": "body",
+  "level": "P4",
+  "phonics": {
+   "initial": "n",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ล",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กบ",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_lung",
+  "en": "lung",
+  "th": "ปอด",
+  "emoji": "🫁",
+  "category": "body",
+  "level": "P5",
+  "phonics": {
+   "initial": "l",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ป",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_blood",
+  "en": "blood",
+  "th": "เลือด",
+  "emoji": "🩸",
+  "category": "body",
+  "level": "P6",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ล",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_book",
+  "en": "book",
+  "th": "หนังสือ",
+  "emoji": "📘",
+  "category": "school",
+  "level": "K",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_pencil",
+  "en": "pencil",
+  "th": "ดินสอ",
+  "emoji": "✏️",
+  "category": "school",
+  "level": "K",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ด",
+   "class": "กลาง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_school",
+  "en": "school",
+  "th": "โรงเรียน",
+  "emoji": "🏫",
+  "category": "school",
+  "level": "K",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_bag",
+  "en": "bag",
+  "th": "กระเป๋า",
+  "emoji": "👜",
+  "category": "school",
+  "level": "K",
+  "phonics": {
+   "initial": "b",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "๋",
+   "final": "ก กา",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_pen",
+  "en": "pen",
+  "th": "ปากกา",
+  "emoji": "🖊️",
+  "category": "school",
+  "level": "P1",
+  "phonics": {
+   "initial": "p",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ป",
+   "class": "กลาง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_ruler",
+  "en": "ruler",
+  "th": "ไม้บรรทัด",
+  "emoji": "📏",
+  "category": "school",
+  "level": "P1",
+  "phonics": {
+   "initial": "r",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_teacher",
+  "en": "teacher",
+  "th": "คุณครู",
+  "emoji": "👩‍🏫",
+  "category": "school",
+  "level": "P1",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ค",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_eraser",
+  "en": "eraser",
+  "th": "ยางลบ",
+  "emoji": "🧽",
+  "category": "school",
+  "level": "P1",
+  "phonics": {
+   "initial": "e",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ย",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กบ",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_notebook",
+  "en": "notebook",
+  "th": "สมุด",
+  "emoji": "📓",
+  "category": "school",
+  "level": "P2",
+  "phonics": {
+   "initial": "n",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_scissors",
+  "en": "scissors",
+  "th": "กรรไกร",
+  "emoji": "✂️",
+  "category": "school",
+  "level": "P2",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กน",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_crayon",
+  "en": "crayon",
+  "th": "สีเทียน",
+  "emoji": "🖍️",
+  "category": "school",
+  "level": "P2",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_paper",
+  "en": "paper",
+  "th": "กระดาษ",
+  "emoji": "📄",
+  "category": "school",
+  "level": "P2",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กด",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_library",
+  "en": "library",
+  "th": "ห้องสมุด",
+  "emoji": "📚",
+  "category": "school",
+  "level": "P3",
+  "phonics": {
+   "initial": "l",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "้",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_student",
+  "en": "student",
+  "th": "นักเรียน",
+  "emoji": "🧑‍🎓",
+  "category": "school",
+  "level": "P3",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "น",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_homework",
+  "en": "homework",
+  "th": "การบ้าน",
+  "emoji": "📝",
+  "category": "school",
+  "level": "P3",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_map",
+  "en": "map",
+  "th": "แผนที่",
+  "emoji": "🗺️",
+  "category": "school",
+  "level": "P4",
+  "phonics": {
+   "initial": "m",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ผ",
+   "class": "สูง",
+   "tone": "่",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_computer",
+  "en": "computer",
+  "th": "คอมพิวเตอร์",
+  "emoji": "💻",
+  "category": "school",
+  "level": "P4",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ค",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_science",
+  "en": "science",
+  "th": "วิทยาศาสตร์",
+  "emoji": "🔬",
+  "category": "school",
+  "level": "P4",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ว",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_mathematics",
+  "en": "mathematics",
+  "th": "คณิตศาสตร์",
+  "emoji": "📐",
+  "category": "school",
+  "level": "P5",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ค",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_history",
+  "en": "history",
+  "th": "ประวัติศาสตร์",
+  "emoji": "📜",
+  "category": "school",
+  "level": "P5",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ป",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กน",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_geography",
+  "en": "geography",
+  "th": "ภูมิศาสตร์",
+  "emoji": "🌍",
+  "category": "school",
+  "level": "P6",
+  "phonics": {
+   "initial": "g",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ภ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_dictionary",
+  "en": "dictionary",
+  "th": "พจนานุกรม",
+  "emoji": "📖",
+  "category": "school",
+  "level": "P6",
+  "phonics": {
+   "initial": "d",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "พ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_house",
+  "en": "house",
+  "th": "บ้าน",
+  "emoji": "🏠",
+  "category": "home",
+  "level": "K",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "บ",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_bed",
+  "en": "bed",
+  "th": "เตียง",
+  "emoji": "🛏️",
+  "category": "home",
+  "level": "K",
+  "phonics": {
+   "initial": "b",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ต",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_chair",
+  "en": "chair",
+  "th": "เก้าอี้",
+  "emoji": "🪑",
+  "category": "home",
+  "level": "K",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_door",
+  "en": "door",
+  "th": "ประตู",
+  "emoji": "🚪",
+  "category": "home",
+  "level": "K",
+  "phonics": {
+   "initial": "d",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ป",
+   "class": "กลาง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_spoon",
+  "en": "spoon",
+  "th": "ช้อน",
+  "emoji": "🥄",
+  "category": "home",
+  "level": "P1",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ช",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_fork",
+  "en": "fork",
+  "th": "ส้อม",
+  "emoji": "🍴",
+  "category": "home",
+  "level": "P1",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "้",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_bowl",
+  "en": "bowl",
+  "th": "ชาม",
+  "emoji": "🥣",
+  "category": "home",
+  "level": "P1",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ช",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_window",
+  "en": "window",
+  "th": "หน้าต่าง",
+  "emoji": "🪟",
+  "category": "home",
+  "level": "P1",
+  "phonics": {
+   "initial": "w",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "้",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_television",
+  "en": "television",
+  "th": "โทรทัศน์",
+  "emoji": "📺",
+  "category": "home",
+  "level": "P2",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ท",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_bathtub",
+  "en": "bathtub",
+  "th": "อ่างอาบน้ำ",
+  "emoji": "🛁",
+  "category": "home",
+  "level": "P2",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "อ",
+   "class": "กลาง",
+   "tone": "่",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_key",
+  "en": "key",
+  "th": "กุญแจ",
+  "emoji": "🔑",
+  "category": "home",
+  "level": "P2",
+  "phonics": {
+   "initial": "k",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_candle",
+  "en": "candle",
+  "th": "เทียน",
+  "emoji": "🕯️",
+  "category": "home",
+  "level": "P2",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ท",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_broom",
+  "en": "broom",
+  "th": "ไม้กวาด",
+  "emoji": "🧹",
+  "category": "home",
+  "level": "P3",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_mirror",
+  "en": "mirror",
+  "th": "กระจก",
+  "emoji": "🪞",
+  "category": "home",
+  "level": "P3",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กก",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_soap",
+  "en": "soap",
+  "th": "สบู่",
+  "emoji": "🧼",
+  "category": "home",
+  "level": "P3",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "่",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_sofa",
+  "en": "sofa",
+  "th": "โซฟา",
+  "emoji": "🛋️",
+  "category": "home",
+  "level": "P4",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ซ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_toothbrush",
+  "en": "toothbrush",
+  "th": "แปรงสีฟัน",
+  "emoji": "🪥",
+  "category": "home",
+  "level": "P4",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ป",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กน",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_telephone",
+  "en": "telephone",
+  "th": "โทรศัพท์",
+  "emoji": "☎️",
+  "category": "home",
+  "level": "P4",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ท",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_basket",
+  "en": "basket",
+  "th": "ตะกร้า",
+  "emoji": "🧺",
+  "category": "home",
+  "level": "P5",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ต",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_ladder",
+  "en": "ladder",
+  "th": "บันได",
+  "emoji": "🪜",
+  "category": "home",
+  "level": "P5",
+  "phonics": {
+   "initial": "l",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "บ",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_extinguisher",
+  "en": "extinguisher",
+  "th": "ถังดับเพลิง",
+  "emoji": "🧯",
+  "category": "home",
+  "level": "P6",
+  "phonics": {
+   "initial": "e",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ถ",
+   "class": "สูง",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_shirt",
+  "en": "shirt",
+  "th": "เสื้อ",
+  "emoji": "👕",
+  "category": "clothes",
+  "level": "K",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_shoes",
+  "en": "shoes",
+  "th": "รองเท้า",
+  "emoji": "👟",
+  "category": "clothes",
+  "level": "K",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_hat",
+  "en": "hat",
+  "th": "หมวก",
+  "emoji": "👒",
+  "category": "clothes",
+  "level": "K",
+  "phonics": {
+   "initial": "h",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_trousers",
+  "en": "trousers",
+  "th": "กางเกง",
+  "emoji": "👖",
+  "category": "clothes",
+  "level": "P1",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_socks",
+  "en": "socks",
+  "th": "ถุงเท้า",
+  "emoji": "🧦",
+  "category": "clothes",
+  "level": "P1",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ถ",
+   "class": "สูง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_dress",
+  "en": "dress",
+  "th": "ชุดกระโปรง",
+  "emoji": "👗",
+  "category": "clothes",
+  "level": "P1",
+  "phonics": {
+   "initial": "d",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ช",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_glasses",
+  "en": "glasses",
+  "th": "แว่นตา",
+  "emoji": "👓",
+  "category": "clothes",
+  "level": "P2",
+  "phonics": {
+   "initial": "g",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ว",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_gloves",
+  "en": "gloves",
+  "th": "ถุงมือ",
+  "emoji": "🧤",
+  "category": "clothes",
+  "level": "P2",
+  "phonics": {
+   "initial": "g",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ถ",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_scarf",
+  "en": "scarf",
+  "th": "ผ้าพันคอ",
+  "emoji": "🧣",
+  "category": "clothes",
+  "level": "P2",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ผ",
+   "class": "สูง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_coat",
+  "en": "coat",
+  "th": "เสื้อคลุม",
+  "emoji": "🧥",
+  "category": "clothes",
+  "level": "P3",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "้",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_tie",
+  "en": "tie",
+  "th": "เนคไท",
+  "emoji": "👔",
+  "category": "clothes",
+  "level": "P3",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "น",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_shorts",
+  "en": "shorts",
+  "th": "กางเกงขาสั้น",
+  "emoji": "🩳",
+  "category": "clothes",
+  "level": "P3",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_crown",
+  "en": "crown",
+  "th": "มงกุฎ",
+  "emoji": "👑",
+  "category": "clothes",
+  "level": "P4",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_ring",
+  "en": "ring",
+  "th": "แหวน",
+  "emoji": "💍",
+  "category": "clothes",
+  "level": "P4",
+  "phonics": {
+   "initial": "r",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_watch",
+  "en": "watch",
+  "th": "นาฬิกาข้อมือ",
+  "emoji": "⌚",
+  "category": "clothes",
+  "level": "P4",
+  "phonics": {
+   "initial": "w",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "น",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_boots",
+  "en": "boots",
+  "th": "รองเท้าบูต",
+  "emoji": "🥾",
+  "category": "clothes",
+  "level": "P5",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_sandals",
+  "en": "sandals",
+  "th": "รองเท้าแตะ",
+  "emoji": "🩴",
+  "category": "clothes",
+  "level": "P5",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_backpack",
+  "en": "backpack",
+  "th": "กระเป๋าเป้",
+  "emoji": "🎒",
+  "category": "clothes",
+  "level": "P5",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "๋",
+   "final": "กบ",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_goggles",
+  "en": "goggles",
+  "th": "แว่นกันน้ำ",
+  "emoji": "🥽",
+  "category": "clothes",
+  "level": "P6",
+  "phonics": {
+   "initial": "g",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ว",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_vest",
+  "en": "vest",
+  "th": "เสื้อกั๊ก",
+  "emoji": "🦺",
+  "category": "clothes",
+  "level": "P6",
+  "phonics": {
+   "initial": "v",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "้",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_car",
+  "en": "car",
+  "th": "รถยนต์",
+  "emoji": "🚗",
+  "category": "transport",
+  "level": "K",
+  "phonics": {
+   "initial": "c",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_bus",
+  "en": "bus",
+  "th": "รถเมล์",
+  "emoji": "🚌",
+  "category": "transport",
+  "level": "K",
+  "phonics": {
+   "initial": "b",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_boat",
+  "en": "boat",
+  "th": "เรือ",
+  "emoji": "🚤",
+  "category": "transport",
+  "level": "K",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_plane",
+  "en": "plane",
+  "th": "เครื่องบิน",
+  "emoji": "✈️",
+  "category": "transport",
+  "level": "K",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ค",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กน",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_bicycle",
+  "en": "bicycle",
+  "th": "จักรยาน",
+  "emoji": "🚲",
+  "category": "transport",
+  "level": "P1",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "จ",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_train",
+  "en": "train",
+  "th": "รถไฟ",
+  "emoji": "🚂",
+  "category": "transport",
+  "level": "P1",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กบ",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_tuk-tuk",
+  "en": "tuk-tuk",
+  "th": "รถตุ๊กตุ๊ก",
+  "emoji": "🛺",
+  "category": "transport",
+  "level": "P1",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "๊",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_motorcycle",
+  "en": "motorcycle",
+  "th": "รถจักรยานยนต์",
+  "emoji": "🏍️",
+  "category": "transport",
+  "level": "P2",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_truck",
+  "en": "truck",
+  "th": "รถบรรทุก",
+  "emoji": "🚚",
+  "category": "transport",
+  "level": "P2",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_rocket",
+  "en": "rocket",
+  "th": "จรวด",
+  "emoji": "🚀",
+  "category": "transport",
+  "level": "P2",
+  "phonics": {
+   "initial": "r",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "จ",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_ambulance",
+  "en": "ambulance",
+  "th": "รถพยาบาล",
+  "emoji": "🚑",
+  "category": "transport",
+  "level": "P3",
+  "phonics": {
+   "initial": "a",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_fire-engine",
+  "en": "fire engine",
+  "th": "รถดับเพลิง",
+  "emoji": "🚒",
+  "category": "transport",
+  "level": "P3",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_police-car",
+  "en": "police car",
+  "th": "รถตำรวจ",
+  "emoji": "🚓",
+  "category": "transport",
+  "level": "P3",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_helicopter",
+  "en": "helicopter",
+  "th": "เฮลิคอปเตอร์",
+  "emoji": "🚁",
+  "category": "transport",
+  "level": "P4",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ฮ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_tractor",
+  "en": "tractor",
+  "th": "รถไถ",
+  "emoji": "🚜",
+  "category": "transport",
+  "level": "P4",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_ship",
+  "en": "ship",
+  "th": "เรือใหญ่",
+  "emoji": "🚢",
+  "category": "transport",
+  "level": "P4",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_subway",
+  "en": "subway",
+  "th": "รถไฟใต้ดิน",
+  "emoji": "🚇",
+  "category": "transport",
+  "level": "P5",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_sailboat",
+  "en": "sailboat",
+  "th": "เรือใบ",
+  "emoji": "⛵",
+  "category": "transport",
+  "level": "P5",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กบ",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_traffic-light",
+  "en": "traffic light",
+  "th": "ไฟจราจร",
+  "emoji": "🚦",
+  "category": "transport",
+  "level": "P6",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ฟ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_highway",
+  "en": "highway",
+  "th": "ทางหลวง",
+  "emoji": "🛣️",
+  "category": "transport",
+  "level": "P6",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ท",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_sun",
+  "en": "sun",
+  "th": "ดวงอาทิตย์",
+  "emoji": "☀️",
+  "category": "weather",
+  "level": "K",
+  "phonics": {
+   "initial": "s",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ด",
+   "class": "กลาง",
+   "tone": "",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_rain",
+  "en": "rain",
+  "th": "ฝน",
+  "emoji": "🌧️",
+  "category": "weather",
+  "level": "K",
+  "phonics": {
+   "initial": "r",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ฝ",
+   "class": "สูง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_cloud",
+  "en": "cloud",
+  "th": "เมฆ",
+  "emoji": "☁️",
+  "category": "weather",
+  "level": "K",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_moon",
+  "en": "moon",
+  "th": "ดวงจันทร์",
+  "emoji": "🌙",
+  "category": "weather",
+  "level": "K",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ด",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_star",
+  "en": "star",
+  "th": "ดาว",
+  "emoji": "⭐",
+  "category": "weather",
+  "level": "P1",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ด",
+   "class": "กลาง",
+   "tone": "",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_wind",
+  "en": "wind",
+  "th": "ลม",
+  "emoji": "💨",
+  "category": "weather",
+  "level": "P1",
+  "phonics": {
+   "initial": "w",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ล",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_hot",
+  "en": "hot",
+  "th": "ร้อน",
+  "emoji": "🔥",
+  "category": "weather",
+  "level": "P1",
+  "phonics": {
+   "initial": "h",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_cold",
+  "en": "cold",
+  "th": "หนาว",
+  "emoji": "🧊",
+  "category": "weather",
+  "level": "P1",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_lightning",
+  "en": "lightning",
+  "th": "ฟ้าแลบ",
+  "emoji": "⚡",
+  "category": "weather",
+  "level": "P2",
+  "phonics": {
+   "initial": "l",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ฟ",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "กบ",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_storm",
+  "en": "storm",
+  "th": "พายุ",
+  "emoji": "🌪️",
+  "category": "weather",
+  "level": "P2",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "พ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_wave",
+  "en": "wave",
+  "th": "คลื่น",
+  "emoji": "🌊",
+  "category": "weather",
+  "level": "P2",
+  "phonics": {
+   "initial": "w",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ค",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กน",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_snow",
+  "en": "snow",
+  "th": "หิมะ",
+  "emoji": "❄️",
+  "category": "weather",
+  "level": "P3",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_fog",
+  "en": "fog",
+  "th": "หมอก",
+  "emoji": "🌫️",
+  "category": "weather",
+  "level": "P3",
+  "phonics": {
+   "initial": "f",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_mountain",
+  "en": "mountain",
+  "th": "ภูเขา",
+  "emoji": "⛰️",
+  "category": "weather",
+  "level": "P3",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ภ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_river",
+  "en": "river",
+  "th": "แม่น้ำ",
+  "emoji": "🏞️",
+  "category": "weather",
+  "level": "P4",
+  "phonics": {
+   "initial": "r",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_tree",
+  "en": "tree",
+  "th": "ต้นไม้",
+  "emoji": "🌳",
+  "category": "weather",
+  "level": "P4",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ต",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_flower",
+  "en": "flower",
+  "th": "ดอกไม้",
+  "emoji": "🌺",
+  "category": "weather",
+  "level": "P4",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ด",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_volcano",
+  "en": "volcano",
+  "th": "ภูเขาไฟ",
+  "emoji": "🌋",
+  "category": "weather",
+  "level": "P5",
+  "phonics": {
+   "initial": "v",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ภ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กบ",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_island",
+  "en": "island",
+  "th": "เกาะ",
+  "emoji": "🏝️",
+  "category": "weather",
+  "level": "P5",
+  "phonics": {
+   "initial": "i",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_temperature",
+  "en": "temperature",
+  "th": "อุณหภูมิ",
+  "emoji": "🌡️",
+  "category": "weather",
+  "level": "P6",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "อ",
+   "class": "กลาง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_desert",
+  "en": "desert",
+  "th": "ทะเลทราย",
+  "emoji": "🏜️",
+  "category": "weather",
+  "level": "P6",
+  "phonics": {
+   "initial": "d",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ท",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_doctor",
+  "en": "doctor",
+  "th": "หมอ",
+  "emoji": "👨‍⚕️",
+  "category": "jobs",
+  "level": "P1",
+  "phonics": {
+   "initial": "d",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_police-officer",
+  "en": "police officer",
+  "th": "ตำรวจ",
+  "emoji": "👮",
+  "category": "jobs",
+  "level": "P1",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ต",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_farmer",
+  "en": "farmer",
+  "th": "ชาวนา",
+  "emoji": "👨‍🌾",
+  "category": "jobs",
+  "level": "P1",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ช",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_nurse",
+  "en": "nurse",
+  "th": "พยาบาล",
+  "emoji": "👩‍⚕️",
+  "category": "jobs",
+  "level": "P2",
+  "phonics": {
+   "initial": "n",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "พ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_cook",
+  "en": "cook",
+  "th": "พ่อครัว",
+  "emoji": "👨‍🍳",
+  "category": "jobs",
+  "level": "P2",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "พ",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_firefighter",
+  "en": "firefighter",
+  "th": "นักดับเพลิง",
+  "emoji": "👩‍🚒",
+  "category": "jobs",
+  "level": "P2",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "น",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_soldier",
+  "en": "soldier",
+  "th": "ทหาร",
+  "emoji": "💂",
+  "category": "jobs",
+  "level": "P2",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ท",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_pilot",
+  "en": "pilot",
+  "th": "นักบิน",
+  "emoji": "👩‍✈️",
+  "category": "jobs",
+  "level": "P3",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "น",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_artist",
+  "en": "artist",
+  "th": "ศิลปิน",
+  "emoji": "👨‍🎨",
+  "category": "jobs",
+  "level": "P3",
+  "phonics": {
+   "initial": "a",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ศ",
+   "class": "สูง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_singer",
+  "en": "singer",
+  "th": "นักร้อง",
+  "emoji": "🎤",
+  "category": "jobs",
+  "level": "P3",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "น",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_fisherman",
+  "en": "fisherman",
+  "th": "ชาวประมง",
+  "emoji": "🎣",
+  "category": "jobs",
+  "level": "P3",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ช",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_builder",
+  "en": "builder",
+  "th": "ช่างก่อสร้าง",
+  "emoji": "👷",
+  "category": "jobs",
+  "level": "P4",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ช",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_mechanic",
+  "en": "mechanic",
+  "th": "ช่างซ่อม",
+  "emoji": "🧑‍🔧",
+  "category": "jobs",
+  "level": "P4",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ช",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_dentist",
+  "en": "dentist",
+  "th": "หมอฟัน",
+  "emoji": "🦷",
+  "category": "jobs",
+  "level": "P4",
+  "phonics": {
+   "initial": "d",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_astronaut",
+  "en": "astronaut",
+  "th": "นักบินอวกาศ",
+  "emoji": "🧑‍🚀",
+  "category": "jobs",
+  "level": "P5",
+  "phonics": {
+   "initial": "a",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "น",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_scientist",
+  "en": "scientist",
+  "th": "นักวิทยาศาสตร์",
+  "emoji": "🧑‍🔬",
+  "category": "jobs",
+  "level": "P5",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "น",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_judge",
+  "en": "judge",
+  "th": "ผู้พิพากษา",
+  "emoji": "⚖️",
+  "category": "jobs",
+  "level": "P5",
+  "phonics": {
+   "initial": "j",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ผ",
+   "class": "สูง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_programmer",
+  "en": "programmer",
+  "th": "นักเขียนโปรแกรม",
+  "emoji": "🧑‍💻",
+  "category": "jobs",
+  "level": "P6",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "น",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_reporter",
+  "en": "reporter",
+  "th": "นักข่าว",
+  "emoji": "📰",
+  "category": "jobs",
+  "level": "P6",
+  "phonics": {
+   "initial": "r",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "น",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_photographer",
+  "en": "photographer",
+  "th": "ช่างภาพ",
+  "emoji": "📷",
+  "category": "jobs",
+  "level": "P6",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ช",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กบ",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_hut",
+  "en": "hut",
+  "th": "กระท่อม",
+  "emoji": "🛖",
+  "category": "places",
+  "level": "K",
+  "phonics": {
+   "initial": "h",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "่",
+   "final": "กม",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_shop",
+  "en": "shop",
+  "th": "ร้านค้า",
+  "emoji": "🏪",
+  "category": "places",
+  "level": "P1",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_temple",
+  "en": "temple",
+  "th": "วัด",
+  "emoji": "🛕",
+  "category": "places",
+  "level": "P1",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ว",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_hospital",
+  "en": "hospital",
+  "th": "โรงพยาบาล",
+  "emoji": "🏥",
+  "category": "places",
+  "level": "P1",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_field",
+  "en": "field",
+  "th": "ทุ่งนา",
+  "emoji": "🌾",
+  "category": "places",
+  "level": "P1",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ท",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_beach",
+  "en": "beach",
+  "th": "ชายหาด",
+  "emoji": "🏖️",
+  "category": "places",
+  "level": "P2",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ช",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_forest",
+  "en": "forest",
+  "th": "ป่า",
+  "emoji": "🌲",
+  "category": "places",
+  "level": "P2",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ป",
+   "class": "กลาง",
+   "tone": "่",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_market",
+  "en": "market",
+  "th": "ตลาด",
+  "emoji": "🛒",
+  "category": "places",
+  "level": "P2",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ต",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กด",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_park",
+  "en": "park",
+  "th": "สวนสาธารณะ",
+  "emoji": "🏞️",
+  "category": "places",
+  "level": "P2",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_bank",
+  "en": "bank",
+  "th": "ธนาคาร",
+  "emoji": "🏦",
+  "category": "places",
+  "level": "P3",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ธ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_post-office",
+  "en": "post office",
+  "th": "ที่ทำการไปรษณีย์",
+  "emoji": "🏤",
+  "category": "places",
+  "level": "P3",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ท",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_station",
+  "en": "station",
+  "th": "สถานี",
+  "emoji": "🚉",
+  "category": "places",
+  "level": "P3",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_hotel",
+  "en": "hotel",
+  "th": "โรงแรม",
+  "emoji": "🏨",
+  "category": "places",
+  "level": "P3",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_airport",
+  "en": "airport",
+  "th": "สนามบิน",
+  "emoji": "🛫",
+  "category": "places",
+  "level": "P4",
+  "phonics": {
+   "initial": "a",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_museum",
+  "en": "museum",
+  "th": "พิพิธภัณฑ์",
+  "emoji": "🏛️",
+  "category": "places",
+  "level": "P4",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "พ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_cinema",
+  "en": "cinema",
+  "th": "โรงภาพยนตร์",
+  "emoji": "🎬",
+  "category": "places",
+  "level": "P4",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_castle",
+  "en": "castle",
+  "th": "ปราสาท",
+  "emoji": "🏰",
+  "category": "places",
+  "level": "P5",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ป",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กด",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_bridge",
+  "en": "bridge",
+  "th": "สะพาน",
+  "emoji": "🌉",
+  "category": "places",
+  "level": "P5",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_factory",
+  "en": "factory",
+  "th": "โรงงาน",
+  "emoji": "🏭",
+  "category": "places",
+  "level": "P6",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_city",
+  "en": "city",
+  "th": "เมือง",
+  "emoji": "🏙️",
+  "category": "places",
+  "level": "P6",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_eat",
+  "en": "eat",
+  "th": "กิน",
+  "emoji": "🍽",
+  "category": "actions",
+  "level": "K",
+  "phonics": {
+   "initial": "e",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_sleep",
+  "en": "sleep",
+  "th": "นอน",
+  "emoji": "😴",
+  "category": "actions",
+  "level": "K",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "น",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_walk",
+  "en": "walk",
+  "th": "เดิน",
+  "emoji": "🚶",
+  "category": "actions",
+  "level": "K",
+  "phonics": {
+   "initial": "w",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ด",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_run",
+  "en": "run",
+  "th": "วิ่ง",
+  "emoji": "🏃",
+  "category": "actions",
+  "level": "K",
+  "phonics": {
+   "initial": "r",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ว",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_drink",
+  "en": "drink",
+  "th": "ดื่ม",
+  "emoji": "🥤",
+  "category": "actions",
+  "level": "P1",
+  "phonics": {
+   "initial": "d",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ด",
+   "class": "กลาง",
+   "tone": "่",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_sit",
+  "en": "sit",
+  "th": "นั่ง",
+  "emoji": "🪑",
+  "category": "actions",
+  "level": "P1",
+  "phonics": {
+   "initial": "s",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "น",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_stand",
+  "en": "stand",
+  "th": "ยืน",
+  "emoji": "🧍",
+  "category": "actions",
+  "level": "P1",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ย",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_look",
+  "en": "look",
+  "th": "ดู",
+  "emoji": "👀",
+  "category": "actions",
+  "level": "P1",
+  "phonics": {
+   "initial": "l",
+   "cvc": false,
+   "sight": true
+  },
+  "thai": {
+   "initial": "ด",
+   "class": "กลาง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_read",
+  "en": "read",
+  "th": "อ่าน",
+  "emoji": "📖",
+  "category": "actions",
+  "level": "P1",
+  "phonics": {
+   "initial": "r",
+   "cvc": false,
+   "sight": true
+  },
+  "thai": {
+   "initial": "อ",
+   "class": "กลาง",
+   "tone": "่",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_write",
+  "en": "write",
+  "th": "เขียน",
+  "emoji": "✍️",
+  "category": "actions",
+  "level": "P1",
+  "phonics": {
+   "initial": "w",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ข",
+   "class": "สูง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_jump",
+  "en": "jump",
+  "th": "กระโดด",
+  "emoji": "🤸",
+  "category": "actions",
+  "level": "P2",
+  "phonics": {
+   "initial": "j",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กด",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_swim",
+  "en": "swim",
+  "th": "ว่ายน้ำ",
+  "emoji": "🏊",
+  "category": "actions",
+  "level": "P2",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ว",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_sing",
+  "en": "sing",
+  "th": "ร้องเพลง",
+  "emoji": "🎶",
+  "category": "actions",
+  "level": "P2",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_dance",
+  "en": "dance",
+  "th": "เต้น",
+  "emoji": "💃",
+  "category": "actions",
+  "level": "P2",
+  "phonics": {
+   "initial": "d",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ต",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_clap",
+  "en": "clap",
+  "th": "ตบมือ",
+  "emoji": "👏",
+  "category": "actions",
+  "level": "P3",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ต",
+   "class": "กลาง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_bathe",
+  "en": "bathe",
+  "th": "อาบน้ำ",
+  "emoji": "🚿",
+  "category": "actions",
+  "level": "P3",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "อ",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_climb",
+  "en": "climb",
+  "th": "ปีน",
+  "emoji": "🧗",
+  "category": "actions",
+  "level": "P3",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ป",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_listen",
+  "en": "listen",
+  "th": "ฟัง",
+  "emoji": "👂",
+  "category": "actions",
+  "level": "P3",
+  "phonics": {
+   "initial": "l",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ฟ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_think",
+  "en": "think",
+  "th": "คิด",
+  "emoji": "🤔",
+  "category": "actions",
+  "level": "P4",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": true
+  },
+  "thai": {
+   "initial": "ค",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_ask",
+  "en": "ask",
+  "th": "ถาม",
+  "emoji": "🙋",
+  "category": "actions",
+  "level": "P4",
+  "phonics": {
+   "initial": "a",
+   "cvc": false,
+   "sight": true
+  },
+  "thai": {
+   "initial": "ถ",
+   "class": "สูง",
+   "tone": "",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_buy",
+  "en": "buy",
+  "th": "ซื้อ",
+  "emoji": "🛍️",
+  "category": "actions",
+  "level": "P4",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ซ",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_explain",
+  "en": "explain",
+  "th": "อธิบาย",
+  "emoji": "🧑‍🏫",
+  "category": "actions",
+  "level": "P5",
+  "phonics": {
+   "initial": "e",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "อ",
+   "class": "กลาง",
+   "tone": "",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_give",
+  "en": "give",
+  "th": "ให้",
+  "emoji": "🤲",
+  "category": "actions",
+  "level": "P5",
+  "phonics": {
+   "initial": "g",
+   "cvc": false,
+   "sight": true
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_search",
+  "en": "search",
+  "th": "ค้นหา",
+  "emoji": "🔍",
+  "category": "actions",
+  "level": "P6",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ค",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_build",
+  "en": "build",
+  "th": "สร้าง",
+  "emoji": "🏗️",
+  "category": "actions",
+  "level": "P6",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "้",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_happy",
+  "en": "happy",
+  "th": "ดีใจ",
+  "emoji": "😀",
+  "category": "feelings",
+  "level": "K",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ด",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_sad",
+  "en": "sad",
+  "th": "เสียใจ",
+  "emoji": "😢",
+  "category": "feelings",
+  "level": "K",
+  "phonics": {
+   "initial": "s",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_angry",
+  "en": "angry",
+  "th": "โกรธ",
+  "emoji": "😠",
+  "category": "feelings",
+  "level": "K",
+  "phonics": {
+   "initial": "a",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กด",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_scared",
+  "en": "scared",
+  "th": "กลัว",
+  "emoji": "😨",
+  "category": "feelings",
+  "level": "P1",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "เกอว",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_sleepy",
+  "en": "sleepy",
+  "th": "ง่วง",
+  "emoji": "😪",
+  "category": "feelings",
+  "level": "P1",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ง",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_hungry",
+  "en": "hungry",
+  "th": "หิว",
+  "emoji": "😋",
+  "category": "feelings",
+  "level": "P1",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_thirsty",
+  "en": "thirsty",
+  "th": "กระหายน้ำ",
+  "emoji": "🥤",
+  "category": "feelings",
+  "level": "P2",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_tired",
+  "en": "tired",
+  "th": "เหนื่อย",
+  "emoji": "😫",
+  "category": "feelings",
+  "level": "P2",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "่",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_surprised",
+  "en": "surprised",
+  "th": "ตกใจ",
+  "emoji": "😲",
+  "category": "feelings",
+  "level": "P2",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ต",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_sick",
+  "en": "sick",
+  "th": "ป่วย",
+  "emoji": "🤒",
+  "category": "feelings",
+  "level": "P3",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ป",
+   "class": "กลาง",
+   "tone": "่",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_shy",
+  "en": "shy",
+  "th": "อาย",
+  "emoji": "😳",
+  "category": "feelings",
+  "level": "P3",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "อ",
+   "class": "กลาง",
+   "tone": "",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_love",
+  "en": "love",
+  "th": "รัก",
+  "emoji": "🥰",
+  "category": "feelings",
+  "level": "P3",
+  "phonics": {
+   "initial": "l",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_confident",
+  "en": "confident",
+  "th": "มั่นใจ",
+  "emoji": "😎",
+  "category": "feelings",
+  "level": "P4",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_worried",
+  "en": "worried",
+  "th": "กังวล",
+  "emoji": "😟",
+  "category": "feelings",
+  "level": "P4",
+  "phonics": {
+   "initial": "w",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_excited",
+  "en": "excited",
+  "th": "ตื่นเต้น",
+  "emoji": "🤩",
+  "category": "feelings",
+  "level": "P4",
+  "phonics": {
+   "initial": "e",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ต",
+   "class": "กลาง",
+   "tone": "่",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_relaxed",
+  "en": "relaxed",
+  "th": "ผ่อนคลาย",
+  "emoji": "😌",
+  "category": "feelings",
+  "level": "P5",
+  "phonics": {
+   "initial": "r",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ผ",
+   "class": "สูง",
+   "tone": "่",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_bored",
+  "en": "bored",
+  "th": "เบื่อ",
+  "emoji": "🥱",
+  "category": "feelings",
+  "level": "P5",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "บ",
+   "class": "กลาง",
+   "tone": "่",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_proud",
+  "en": "proud",
+  "th": "ภูมิใจ",
+  "emoji": "😤",
+  "category": "feelings",
+  "level": "P6",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ภ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_grateful",
+  "en": "grateful",
+  "th": "ขอบคุณ",
+  "emoji": "🙏",
+  "category": "feelings",
+  "level": "P6",
+  "phonics": {
+   "initial": "g",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ข",
+   "class": "สูง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_lonely",
+  "en": "lonely",
+  "th": "เหงา",
+  "emoji": "😔",
+  "category": "feelings",
+  "level": "P6",
+  "phonics": {
+   "initial": "l",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_morning",
+  "en": "morning",
+  "th": "ตอนเช้า",
+  "emoji": "🌅",
+  "category": "time",
+  "level": "P1",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ต",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_evening",
+  "en": "evening",
+  "th": "ตอนเย็น",
+  "emoji": "🌇",
+  "category": "time",
+  "level": "P1",
+  "phonics": {
+   "initial": "e",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ต",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_night",
+  "en": "night",
+  "th": "กลางคืน",
+  "emoji": "🌃",
+  "category": "time",
+  "level": "P1",
+  "phonics": {
+   "initial": "n",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กน",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_noon",
+  "en": "noon",
+  "th": "เที่ยง",
+  "emoji": "🕛",
+  "category": "time",
+  "level": "P2",
+  "phonics": {
+   "initial": "n",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ท",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_today",
+  "en": "today",
+  "th": "วันนี้",
+  "emoji": "📆",
+  "category": "time",
+  "level": "P2",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ว",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_tomorrow",
+  "en": "tomorrow",
+  "th": "พรุ่งนี้",
+  "emoji": "⏭️",
+  "category": "time",
+  "level": "P2",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "พ",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "ก กา",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_yesterday",
+  "en": "yesterday",
+  "th": "เมื่อวาน",
+  "emoji": "⏮️",
+  "category": "time",
+  "level": "P2",
+  "phonics": {
+   "initial": "y",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_hour",
+  "en": "hour",
+  "th": "ชั่วโมง",
+  "emoji": "🕐",
+  "category": "time",
+  "level": "P3",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ช",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_minute",
+  "en": "minute",
+  "th": "นาที",
+  "emoji": "⏱️",
+  "category": "time",
+  "level": "P3",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "น",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_week",
+  "en": "week",
+  "th": "สัปดาห์",
+  "emoji": "📅",
+  "category": "time",
+  "level": "P3",
+  "phonics": {
+   "initial": "w",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_monday",
+  "en": "Monday",
+  "th": "วันจันทร์",
+  "emoji": "🟨",
+  "category": "time",
+  "level": "P3",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ว",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_sunday",
+  "en": "Sunday",
+  "th": "วันอาทิตย์",
+  "emoji": "🟥",
+  "category": "time",
+  "level": "P3",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ว",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_month",
+  "en": "month",
+  "th": "เดือน",
+  "emoji": "🗓️",
+  "category": "time",
+  "level": "P4",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ด",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_year",
+  "en": "year",
+  "th": "ปี",
+  "emoji": "🎆",
+  "category": "time",
+  "level": "P4",
+  "phonics": {
+   "initial": "y",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ป",
+   "class": "กลาง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_clock",
+  "en": "clock",
+  "th": "นาฬิกา",
+  "emoji": "🕰️",
+  "category": "time",
+  "level": "P4",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "น",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_rainy-season",
+  "en": "rainy season",
+  "th": "ฤดูฝน",
+  "emoji": "☔",
+  "category": "time",
+  "level": "P5",
+  "phonics": {
+   "initial": "r",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ฤ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_summer",
+  "en": "summer",
+  "th": "ฤดูร้อน",
+  "emoji": "🥵",
+  "category": "time",
+  "level": "P5",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ฤ",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_winter",
+  "en": "winter",
+  "th": "ฤดูหนาว",
+  "emoji": "🧣",
+  "category": "time",
+  "level": "P5",
+  "phonics": {
+   "initial": "w",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ฤ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_birthday",
+  "en": "birthday",
+  "th": "วันเกิด",
+  "emoji": "🎂",
+  "category": "time",
+  "level": "P6",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ว",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_century",
+  "en": "century",
+  "th": "ศตวรรษ",
+  "emoji": "⌛",
+  "category": "time",
+  "level": "P6",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ศ",
+   "class": "สูง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_wai",
+  "en": "wai",
+  "th": "ไหว้",
+  "emoji": "🙏",
+  "category": "culture",
+  "level": "K",
+  "phonics": {
+   "initial": "w",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "้",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_songkran",
+  "en": "Songkran",
+  "th": "สงกรานต์",
+  "emoji": "💦",
+  "category": "culture",
+  "level": "P1",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_sticky-rice",
+  "en": "sticky rice",
+  "th": "ข้าวเหนียว",
+  "emoji": "🍚",
+  "category": "culture",
+  "level": "P1",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ข",
+   "class": "สูง",
+   "tone": "้",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_lotus",
+  "en": "lotus",
+  "th": "ดอกบัว",
+  "emoji": "🪷",
+  "category": "culture",
+  "level": "P2",
+  "phonics": {
+   "initial": "l",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ด",
+   "class": "กลาง",
+   "tone": "",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_loy-krathong",
+  "en": "Loy Krathong",
+  "th": "ลอยกระทง",
+  "emoji": "🪔",
+  "category": "culture",
+  "level": "P2",
+  "phonics": {
+   "initial": "l",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ล",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_papaya-salad",
+  "en": "papaya salad",
+  "th": "ส้มตำ",
+  "emoji": "🥗",
+  "category": "culture",
+  "level": "P2",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_thai-boxing",
+  "en": "Thai boxing",
+  "th": "มวยไทย",
+  "emoji": "🥊",
+  "category": "culture",
+  "level": "P2",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_thai-elephant",
+  "en": "Thai elephant",
+  "th": "ช้างไทย",
+  "emoji": "🐘",
+  "category": "culture",
+  "level": "P3",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ช",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_flag",
+  "en": "flag",
+  "th": "ธงชาติ",
+  "emoji": "🇹🇭",
+  "category": "culture",
+  "level": "P3",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ธ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_kite",
+  "en": "kite",
+  "th": "ว่าว",
+  "emoji": "🪁",
+  "category": "culture",
+  "level": "P3",
+  "phonics": {
+   "initial": "k",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ว",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_drum",
+  "en": "drum",
+  "th": "กลอง",
+  "emoji": "🥁",
+  "category": "culture",
+  "level": "P3",
+  "phonics": {
+   "initial": "d",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กง",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_pagoda",
+  "en": "pagoda",
+  "th": "เจดีย์",
+  "emoji": "🛕",
+  "category": "culture",
+  "level": "P4",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "จ",
+   "class": "กลาง",
+   "tone": "",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_monk",
+  "en": "monk",
+  "th": "พระสงฆ์",
+  "emoji": "🧘",
+  "category": "culture",
+  "level": "P4",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "พ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กก",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_floating-market",
+  "en": "floating market",
+  "th": "ตลาดน้ำ",
+  "emoji": "🛶",
+  "category": "culture",
+  "level": "P4",
+  "phonics": {
+   "initial": "f",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ต",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_masked-dance",
+  "en": "masked dance",
+  "th": "โขน",
+  "emoji": "🎭",
+  "category": "culture",
+  "level": "P5",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ข",
+   "class": "สูง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_silk",
+  "en": "silk",
+  "th": "ผ้าไหม",
+  "emoji": "👘",
+  "category": "culture",
+  "level": "P5",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ผ",
+   "class": "สูง",
+   "tone": "้",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_bamboo",
+  "en": "bamboo",
+  "th": "ไม้ไผ่",
+  "emoji": "🎋",
+  "category": "culture",
+  "level": "P5",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_pottery",
+  "en": "pottery",
+  "th": "เครื่องปั้นดินเผา",
+  "emoji": "🏺",
+  "category": "culture",
+  "level": "P6",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ค",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "ก กา",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_anthem",
+  "en": "anthem",
+  "th": "เพลงชาติ",
+  "emoji": "🎼",
+  "category": "culture",
+  "level": "P6",
+  "phonics": {
+   "initial": "a",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "พ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_handicraft",
+  "en": "handicraft",
+  "th": "หัตถกรรม",
+  "emoji": "🧺",
+  "category": "culture",
+  "level": "P6",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_ball",
+  "en": "ball",
+  "th": "ลูกบอล",
+  "emoji": "⚽",
+  "category": "things",
+  "level": "K",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ล",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_balloon",
+  "en": "balloon",
+  "th": "ลูกโป่ง",
+  "emoji": "🎈",
+  "category": "things",
+  "level": "K",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ล",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_toy",
+  "en": "toy",
+  "th": "ของเล่น",
+  "emoji": "🪁",
+  "category": "things",
+  "level": "K",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ข",
+   "class": "สูง",
+   "tone": "่",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_doll",
+  "en": "doll",
+  "th": "ตุ๊กตา",
+  "emoji": "🧸",
+  "category": "things",
+  "level": "K",
+  "phonics": {
+   "initial": "d",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ต",
+   "class": "กลาง",
+   "tone": "๊",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_box",
+  "en": "box",
+  "th": "กล่อง",
+  "emoji": "📦",
+  "category": "things",
+  "level": "P1",
+  "phonics": {
+   "initial": "b",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "่",
+   "final": "กง",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_umbrella",
+  "en": "umbrella",
+  "th": "ร่ม",
+  "emoji": "☂️",
+  "category": "things",
+  "level": "P1",
+  "phonics": {
+   "initial": "u",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_bell",
+  "en": "bell",
+  "th": "กระดิ่ง",
+  "emoji": "🔔",
+  "category": "things",
+  "level": "P1",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "่",
+   "final": "กง",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_net",
+  "en": "net",
+  "th": "ตาข่าย",
+  "emoji": "🥅",
+  "category": "things",
+  "level": "P1",
+  "phonics": {
+   "initial": "n",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ต",
+   "class": "กลาง",
+   "tone": "่",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_gift",
+  "en": "gift",
+  "th": "ของขวัญ",
+  "emoji": "🎁",
+  "category": "things",
+  "level": "P2",
+  "phonics": {
+   "initial": "g",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ข",
+   "class": "สูง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_letter",
+  "en": "letter",
+  "th": "จดหมาย",
+  "emoji": "💌",
+  "category": "things",
+  "level": "P2",
+  "phonics": {
+   "initial": "l",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "จ",
+   "class": "กลาง",
+   "tone": "",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_torch",
+  "en": "torch",
+  "th": "ไฟฉาย",
+  "emoji": "🔦",
+  "category": "things",
+  "level": "P2",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ฟ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_compass",
+  "en": "compass",
+  "th": "เข็มทิศ",
+  "emoji": "🧭",
+  "category": "things",
+  "level": "P3",
+  "phonics": {
+   "initial": "c",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ข",
+   "class": "สูง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_hammer",
+  "en": "hammer",
+  "th": "ค้อน",
+  "emoji": "🔨",
+  "category": "things",
+  "level": "P3",
+  "phonics": {
+   "initial": "h",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ค",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_magnet",
+  "en": "magnet",
+  "th": "แม่เหล็ก",
+  "emoji": "🧲",
+  "category": "things",
+  "level": "P3",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_guitar",
+  "en": "guitar",
+  "th": "กีตาร์",
+  "emoji": "🎸",
+  "category": "things",
+  "level": "P4",
+  "phonics": {
+   "initial": "g",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_piano",
+  "en": "piano",
+  "th": "เปียโน",
+  "emoji": "🎹",
+  "category": "things",
+  "level": "P4",
+  "phonics": {
+   "initial": "p",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ป",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_telescope",
+  "en": "telescope",
+  "th": "กล้องโทรทรรศน์",
+  "emoji": "🔭",
+  "category": "things",
+  "level": "P5",
+  "phonics": {
+   "initial": "t",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "้",
+   "final": "กน",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_battery",
+  "en": "battery",
+  "th": "แบตเตอรี่",
+  "emoji": "🔋",
+  "category": "things",
+  "level": "P5",
+  "phonics": {
+   "initial": "b",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "บ",
+   "class": "กลาง",
+   "tone": "่",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_satellite",
+  "en": "satellite",
+  "th": "ดาวเทียม",
+  "emoji": "🛰️",
+  "category": "things",
+  "level": "P6",
+  "phonics": {
+   "initial": "s",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ด",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_machine",
+  "en": "machine",
+  "th": "เครื่องจักร",
+  "emoji": "⚙️",
+  "category": "things",
+  "level": "P6",
+  "phonics": {
+   "initial": "m",
+   "cvc": false,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ค",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กน",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_cat-2",
+  "en": "cat",
+  "th": "แมว",
+  "emoji": "🐈",
+  "category": "cvc",
+  "level": "K",
+  "phonics": {
+   "initial": "c",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_bat",
+  "en": "bat",
+  "th": "ค้างคาว",
+  "emoji": "🦇",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "b",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ค",
+   "class": "ต่ำ",
+   "tone": "้",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_cap",
+  "en": "cap",
+  "th": "หมวกแก๊ป",
+  "emoji": "🧢",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "c",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "๊",
+   "final": "กบ",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_bed-2",
+  "en": "bed",
+  "th": "เตียง",
+  "emoji": "🛏",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "b",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ต",
+   "class": "กลาง",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_pen-2",
+  "en": "pen",
+  "th": "ปากกา",
+  "emoji": "🖊",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "p",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ป",
+   "class": "กลาง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_ten-2",
+  "en": "ten",
+  "th": "สิบ",
+  "emoji": "🔟",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "t",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กบ",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_leg-2",
+  "en": "leg",
+  "th": "ขา",
+  "emoji": "🦵",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "l",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ข",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_pig-2",
+  "en": "pig",
+  "th": "หมู",
+  "emoji": "🐖",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "p",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_pin",
+  "en": "pin",
+  "th": "เข็มหมุด",
+  "emoji": "📌",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "p",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ข",
+   "class": "สูง",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_dog-2",
+  "en": "dog",
+  "th": "หมา",
+  "emoji": "🐕",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "d",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_box-2",
+  "en": "box",
+  "th": "กล่อง",
+  "emoji": "📦",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "b",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ก",
+   "class": "กลาง",
+   "tone": "่",
+   "final": "กง",
+   "cluster": true
+  }
+ },
+ {
+  "id": "w_fox",
+  "en": "fox",
+  "th": "สุนัขจิ้งจอก",
+  "emoji": "🦊",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "f",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "้",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_log",
+  "en": "log",
+  "th": "ท่อนไม้",
+  "emoji": "🪵",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "l",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ท",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_sun-2",
+  "en": "sun",
+  "th": "ดวงอาทิตย์",
+  "emoji": "🌞",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "s",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ด",
+   "class": "กลาง",
+   "tone": "",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_bus-2",
+  "en": "bus",
+  "th": "รถเมล์",
+  "emoji": "🚌",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "b",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ร",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_nut",
+  "en": "nut",
+  "th": "ถั่ว",
+  "emoji": "🥜",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "n",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ถ",
+   "class": "สูง",
+   "tone": "่",
+   "final": "เกอว",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_bug",
+  "en": "bug",
+  "th": "แมลง",
+  "emoji": "🐛",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "b",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_cup",
+  "en": "cup",
+  "th": "ถ้วย",
+  "emoji": "🥤",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "c",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ถ",
+   "class": "สูง",
+   "tone": "้",
+   "final": "เกย",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_map-2",
+  "en": "map",
+  "th": "แผนที่",
+  "emoji": "🗺",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "m",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ผ",
+   "class": "สูง",
+   "tone": "่",
+   "final": "ก กา",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_red-2",
+  "en": "red",
+  "th": "สีแดง",
+  "emoji": "🔴",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "r",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ส",
+   "class": "สูง",
+   "tone": "",
+   "final": "กง",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_hen",
+  "en": "hen",
+  "th": "แม่ไก่",
+  "emoji": "🐔",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "h",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ม",
+   "class": "ต่ำ",
+   "tone": "่",
+   "final": "กก",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_web",
+  "en": "web",
+  "th": "ใยแมงมุม",
+  "emoji": "🕸️",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "w",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ย",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กม",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_jar",
+  "en": "jar",
+  "th": "โหล",
+  "emoji": "🫙",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "j",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "ห",
+   "class": "สูง",
+   "tone": "",
+   "final": "กน",
+   "cluster": false
+  }
+ },
+ {
+  "id": "w_fan",
+  "en": "fan",
+  "th": "พัด",
+  "emoji": "🪭",
+  "category": "cvc",
+  "level": "P1",
+  "phonics": {
+   "initial": "f",
+   "cvc": true,
+   "sight": false
+  },
+  "thai": {
+   "initial": "พ",
+   "class": "ต่ำ",
+   "tone": "",
+   "final": "กด",
+   "cluster": false
+  }
+ }
+]

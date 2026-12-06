@@ -1,0 +1,28 @@
+@import '@fontsource/andika/400.css';
+@import '@fontsource/andika/700.css';
+@import '@fontsource/noto-sans-thai-looped/thai-400.css';
+@import '@fontsource/noto-sans-thai-looped/thai-700.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-cream font-kid text-ink; -webkit-tap-highlight-color: transparent; overscroll-behavior: none; }
+button { touch-action: manipulation; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 4px solid #c2366b; outline-offset: 2px; }
+
+@layer components {
+  .btn { @apply inline-flex min-h-12 min-w-12 select-none items-center justify-center gap-2 rounded-2xl border-2 border-ink/20 bg-white px-4 py-2 text-lg font-bold shadow-[0_4px_0_rgba(23,51,43,.25)] active:translate-y-[3px] active:shadow-none disabled:opacity-40; }
+  .btn-main { @apply btn border-ink/30 bg-sun text-2xl; }
+  .card { @apply rounded-3xl border-2 border-ink/10 bg-white p-4 shadow-sm; }
+  .tile { @apply btn min-h-16 min-w-16 text-3xl; }
+  .field { @apply min-h-12 w-full rounded-xl border-2 border-ink/20 bg-white px-3 text-base; }
+}
+.kinder .btn, .kinder .tile { min-height: 64px; min-width: 64px; }
+.wobble { animation: wobble 0.5s; }
+.bob { animation: bob 2.4s ease-in-out infinite; }
+.pop-in { animation: pop 0.4s; }
+@keyframes wobble { 25% { transform: translateX(-8px) rotate(-4deg); } 75% { transform: translateX(8px) rotate(4deg); } }
+@keyframes bob { 50% { transform: translateY(-10px); } }
+@keyframes pop { from { transform: scale(0.4); opacity: 0; } 70% { transform: scale(1.1); } }
+@media (prefers-reduced-motion: reduce) { .wobble, .bob, .pop-in { animation: none; } }
+@media print { .no-print { display: none !important; } body { background: #fff; } }
