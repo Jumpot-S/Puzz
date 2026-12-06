@@ -21,6 +21,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const [notice, setNotice] = useState('');
   const loaded = useLiveQuery(async () => ({ forId: id, profile: id ? await db.profiles.get(id) : undefined }), [id]);
   // ระหว่างสลับผู้เล่น ค่าที่อ่านได้ยังเป็นของคนเก่า จึงถือว่ายังไม่พร้อม
+  const [stuck, setStuck] = useState(false);
+  // ฐานข้อมูลบน iOS บางครั้งตอบช้า/ไม่ตอบ: รอ 4 วินาทีแล้วเข้าหน้าเลือกผู้เล่นพร้อมข้อความ
+  useEffect(() => { const t = setTimeout(() => setStuck(true), 4000); return () => clearTimeout(t); }, []);
   const current = loaded?.forId === id;
   const profile = current ? (loaded.profile as App['profile']) : undefined;
   const custom = useLiveQuery(() => db.customWords.toArray(), []) ?? [];
@@ -55,7 +58,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     }));
 
   return (
-    <Ctx.Provider value={{ ready: current, profile, customWords, select }}>
+    <Ctx.Provider value={{ ready: current || stuck, profile, customWords, select }}>
       {children}
       {notice && (
         <div role="status" className="pointer-events-none fixed inset-x-3 top-20 z-50 rounded-2xl border-4 border-berry bg-white p-3 text-center">

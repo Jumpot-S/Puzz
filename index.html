@@ -13,6 +13,22 @@
     <div id="root">
       <div style="display:grid;place-items:center;height:100vh;font-size:5rem">🐘</div>
     </div>
+    <script>
+      // แสดงข้อผิดพลาดบนจอ เพื่อถ่ายภาพส่งกลับมาแก้ได้ (iOS เก่าไม่มีคอนโซล)
+      (function () {
+        function show(m) {
+          var r = document.getElementById('root');
+          if (!r || document.getElementById('err')) return;
+          var d = document.createElement('pre');
+          d.id = 'err';
+          d.style.cssText = 'white-space:pre-wrap;font:12px monospace;padding:12px;color:#900';
+          d.textContent = 'เกิดข้อผิดพลาด (ถ่ายภาพหน้านี้ส่งให้ผู้พัฒนา)\n' + m;
+          r.appendChild(d);
+        }
+        window.addEventListener('error', function (e) { show(String(e.message) + ' @' + String(e.filename).split('/').pop() + ':' + e.lineno); });
+        window.addEventListener('unhandledrejection', function (e) { show('promise: ' + String(e.reason && (e.reason.stack || e.reason.message || e.reason))); });
+      })();
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

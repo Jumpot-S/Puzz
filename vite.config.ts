@@ -18,6 +18,7 @@ const kinderAudio = Object.entries(json('audio-manifest.json') as Record<string,
 
 export default defineConfig({
   base,
+  build: { target: ['es2019', 'safari13'] },
   plugins: [
     react(),
     VitePWA({
