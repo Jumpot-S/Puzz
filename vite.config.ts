@@ -46,6 +46,10 @@ export default defineConfig({
         globIgnores: ['**/*-{cyrillic,vietnamese}*'],
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         cleanupOutdatedCaches: true,
+        // ย้ายจากแอปเวอร์ชันเก่า: ให้ตัวใหม่เข้าควบคุมทันที (ถอดสองบรรทัดนี้ได้เมื่อไม่มีเครื่องที่ใช้ของเก่าแล้ว)
+        skipWaiting: true,
+        clientsClaim: true,
+        importScripts: ['cleanup-old-cache.js'],
         runtimeCaching: [
           {
             urlPattern: ({ url }) => url.pathname.includes('/audio/'),
