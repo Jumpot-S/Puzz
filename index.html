@@ -11,15 +11,46 @@
   </head>
   <body>
     <div id="root">
-      <div style="display:grid;place-items:center;height:100vh;font-size:5rem">🐘</div>
+      <div id="boot" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;height:100vh;font-family:sans-serif;text-align:center;padding:0 24px">
+        <div style="font-size:5rem">🐘</div>
+        <div style="width:70%;max-width:280px;height:12px;border-radius:6px;background:#e5e0cc;overflow:hidden"><div id="bootbar" style="height:100%;width:8%;background:#12664f;transition:width .4s"></div></div>
+        <div id="bootmsg" style="font-size:16px">กำลังเปิดแอป…</div>
+        <button id="bootfix" hidden style="font-size:18px;padding:12px 20px;border-radius:12px;border:2px solid #12664f;background:#fff">ล้างข้อมูลแอปแล้วโหลดใหม่</button>
+      </div>
     </div>
+    <script>
+      // แถบสถานะการเปิดแอป: ถ้าค้างจะบอกว่าค้างตรงไหน
+      window.__boot = { step: 'html', t: Date.now() };
+      window.bootStep = function (step, pct, msg) {
+        window.__boot.step = step;
+        var bar = document.getElementById('bootbar'), m = document.getElementById('bootmsg');
+        if (bar) bar.style.width = pct + '%';
+        if (m && msg) m.textContent = msg;
+      };
+      setTimeout(function () { window.bootStep('html', 20, 'กำลังโหลดโปรแกรม…'); }, 600);
+      setTimeout(function () {
+        if (!document.getElementById('boot')) return;
+        var st = window.__boot.step;
+        var m = document.getElementById('bootmsg');
+        m.textContent = 'โหลดนานผิดปกติ (ค้างที่: ' + st + ' · iOS ' + (navigator.userAgent.match(/OS ([\d_]+)/) || [,'?'])[1].replace(/_/g, '.') + ') ลองกดปุ่มด้านล่าง หรือถ่ายภาพหน้านี้ส่งให้ผู้พัฒนา';
+        var f = document.getElementById('bootfix');
+        f.hidden = false;
+        f.onclick = function () {
+          var jobs = [];
+          if (navigator.serviceWorker) jobs.push(navigator.serviceWorker.getRegistrations().then(function (r) { return Promise.all(r.map(function (x) { return x.unregister(); })); }));
+          if (window.caches) jobs.push(caches.keys().then(function (k) { return Promise.all(k.map(function (x) { return caches.delete(x); })); }));
+          Promise.all(jobs).catch(function () {}).then(function () { location.reload(); });
+        };
+      }, 8000);
+      document.addEventListener('DOMContentLoaded', function () { window.bootStep('dom', 35, 'กำลังโหลดโปรแกรม…'); });
+    </script>
     <script>
       // แสดงข้อผิดพลาดบนจอ เพื่อถ่ายภาพส่งกลับมาแก้ได้ (iOS เก่าไม่มีคอนโซล)
       (function () {
         function show(m) {
           var r = document.getElementById('root');
           if (!r || document.getElementById('err')) return;
-          var d = document.createElement('pre');
+          var d = document.createElement('pre'); window.bootStep && window.bootStep('error', 100);
           d.id = 'err';
           d.style.cssText = 'white-space:pre-wrap;font:12px monospace;padding:12px;color:#900';
           d.textContent = 'เกิดข้อผิดพลาด (ถ่ายภาพหน้านี้ส่งให้ผู้พัฒนา)\n' + m;
@@ -29,6 +60,6 @@
         window.addEventListener('unhandledrejection', function (e) { show('promise: ' + String(e.reason && (e.reason.stack || e.reason.message || e.reason))); });
       })();
     </script>
-    <script type="module" src="/src/main.tsx"></script>
+    <script type="module" src="/src/main.tsx" onerror="window.bootStep('script-failed',20,'โหลดไฟล์โปรแกรมไม่สำเร็จ')"></script>
   </body>
 </html>

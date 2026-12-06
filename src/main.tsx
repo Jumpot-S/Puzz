@@ -18,6 +18,7 @@ db.open().catch((e: unknown) => {
 });
 void navigator.storage?.persist?.().catch(() => {});
 
+window.bootStep?.('rendering', 80, 'กำลังเปิดหน้าแรก…');
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <MotionConfig reducedMotion="user">

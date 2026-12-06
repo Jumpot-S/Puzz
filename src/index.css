@@ -26,3 +26,4 @@ button:focus-visible, input:focus-visible, select:focus-visible { outline: 4px s
 @keyframes pop { from { transform: scale(0.4); opacity: 0; } 70% { transform: scale(1.1); } }
 @media (prefers-reduced-motion: reduce) { .wobble, .bob, .pop-in { animation: none; } }
 @media print { .no-print { display: none !important; } body { background: #fff; } }
+@keyframes slide { 0% { margin-left: -33%; } 100% { margin-left: 100%; } }

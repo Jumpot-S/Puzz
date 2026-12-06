@@ -25,6 +25,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
   // ฐานข้อมูลบน iOS บางครั้งตอบช้า/ไม่ตอบ: รอ 4 วินาทีแล้วเข้าหน้าเลือกผู้เล่นพร้อมข้อความ
   useEffect(() => { const t = setTimeout(() => setStuck(true), 4000); return () => clearTimeout(t); }, []);
   const current = loaded?.forId === id;
+  useEffect(() => { window.bootStep?.(current ? 'db-ready' : 'db-wait', current ? 100 : 90, 'กำลังอ่านข้อมูลในเครื่อง…'); }, [current]);
   const profile = current ? (loaded.profile as App['profile']) : undefined;
   const custom = useLiveQuery(() => db.customWords.toArray(), []) ?? [];
 

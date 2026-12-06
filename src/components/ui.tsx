@@ -50,7 +50,13 @@ export const Page = ({ children, wide }: { children: ReactNode; wide?: boolean }
 );
 
 export const Loader = () => (
-  <div className="grid min-h-dvh place-items-center" role="status" aria-label="กำลังโหลด"><span className="bob text-7xl">🐘</span></div>
+  <div className="grid min-h-dvh place-items-center" role="status" aria-label="กำลังโหลด">
+    <div className="flex w-3/4 max-w-xs flex-col items-center gap-4">
+      <span className="bob text-7xl">🐘</span>
+      <div className="h-3 w-full overflow-hidden rounded-full bg-ink/10"><div className="h-full w-1/3 animate-[slide_1.2s_ease-in-out_infinite] rounded-full bg-leaf" /></div>
+      <p>กำลังโหลด…</p>
+    </div>
+  </div>
 );
 
 export function celebrate(big = false) {
